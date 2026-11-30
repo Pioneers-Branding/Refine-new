@@ -19,6 +19,336 @@ $slug = trim($slug, '/');
 // Complete Articles Dataset
 $articles = [
     // ----------------------------------------------------
+    // ARTICLE: HOW MUCH WEIGHT CAN YOU LOSE WITH THE ALLURION BALLOON?
+    // ----------------------------------------------------
+    'how-much-weight-can-you-lose-with-the-allurion-balloon' => [
+        'slug'          => 'how-much-weight-can-you-lose-with-the-allurion-balloon',
+        'title'         => 'How Much Weight Can You Lose With the Allurion Balloon?',
+        'meta_title'    => 'Allurion Balloon: Realistic Weight Loss | Refine Skin & Body',
+        'category'      => 'Medical Weight Loss',
+        'category_slug' => 'body',
+        'date'          => '30 November, 2026',
+        'author'        => 'Dr. Chirag Kotecha',
+        'author_role'   => 'Aesthetic Physician & Medical Director, Refine Clinic',
+        'read_time'     => '8 min',
+        'image'         => '/assets/imagesfromsite/services/allurion-02.png',
+        'excerpt'       => 'How much weight can you lose with the Allurion balloon? Honest averages, who it suits, first-week side effects, and how it compares with GLP-1s and surgery.',
+        'content'       => '
+            <!-- AEO Direct Answer Highlight Box -->
+            <div class="bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-6 sm:p-8 rounded-3xl mb-10 shadow-xl border border-accent/30">
+                <div class="flex items-center gap-3 text-accent text-xs font-bold uppercase tracking-widest mb-3">
+                    <i class="fas fa-bolt"></i> Clinical Quick Answer Summary
+                </div>
+                <h3 class="text-xl sm:text-2xl font-bold font-heading mb-4 text-white">How Much Weight Can You Lose With the Allurion Balloon?</h3>
+                <p class="text-white/90 text-sm sm:text-base font-light leading-relaxed mb-6">
+                    <strong>Direct answer:</strong> Allurion reports an average loss of about 10&ndash;15% of body weight over the balloon&rsquo;s roughly 16 weeks, a figure drawn mainly from studies without a comparison group. In the randomised US trial behind its 2026 approval, the average was lower: about 7% after two balloons over ten months, against about 3% with lifestyle support alone. Results vary widely.
+                </p>
+                <div class="grid sm:grid-cols-3 gap-4 text-xs sm:text-sm border-t border-white/10 pt-4">
+                    <div class="bg-white/5 p-4 rounded-xl border border-white/5">
+                        <span class="text-accent font-semibold block mb-1">Reported Average:</span>
+                        <p class="text-white/80 font-light text-xs">About 10&ndash;15% (Allurion&rsquo;s figure); about 7% in the US randomised trial.</p>
+                    </div>
+                    <div class="bg-white/5 p-4 rounded-xl border border-white/5">
+                        <span class="text-accent font-semibold block mb-1">Time in Stomach:</span>
+                        <p class="text-white/80 font-light text-xs">About 16 weeks, then it empties and passes naturally.</p>
+                    </div>
+                    <div class="bg-white/5 p-4 rounded-xl border border-white/5">
+                        <span class="text-accent font-semibold block mb-1">Placement:</span>
+                        <p class="text-white/80 font-light text-xs">Swallowed as a capsule; no surgery, endoscopy or anaesthesia.</p>
+                    </div>
+                </div>
+            </div>
+
+            <p class="text-lg leading-relaxed text-gray-700 mb-6 font-light">
+                The Allurion balloon starts as a capsule you swallow, then is filled with liquid inside the stomach.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                If you have tried diet after diet and the weight keeps coming back, a balloon you can swallow sounds like the answer you have been waiting for. It is also natural to worry: will it work for me, is it safe, and what happens when it comes out?
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                This guide gives you honest numbers: how the balloon works, how much weight people typically lose, who it suits, what the first days feel like, how to keep the weight off and how it compares with injections and surgery.
+            </p>
+
+            <!-- How the Allurion Balloon Works -->
+            <h2 class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-6 mt-10">How the Allurion Balloon Works</h2>
+            <p class="text-gray-700 leading-relaxed mb-5 font-light">
+                A gastric balloon is a soft balloon that sits in your stomach and takes up space, so you feel full sooner and eat less. The Allurion balloon is swallowed, so there is no endoscopy, no anaesthesia and no surgery. Endoscopy means passing a camera tube down the throat; older balloons needed one to go in and come out. According to Allurion, the process works like this:
+            </p>
+            <ul class="space-y-3 mb-6 pl-2">
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>You swallow a capsule attached to a thin tube.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>A quick imaging check confirms the capsule is in your stomach.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>The balloon is filled with about 550 ml of liquid through the tube, and the tube is removed.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>After about 16 weeks, a small valve opens, the balloon empties, and it passes out naturally through the bowel.</span>
+                </li>
+            </ul>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                The placement visit is short: at Refine it is a 15-minute appointment, part of our weight-loss service. The programme around the balloon, with nutrition support and check-ins, runs for several months.
+            </p>
+
+            <!-- How Much Weight Can You Realistically Lose? -->
+            <h2 class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-6 mt-10">How Much Weight Can You Realistically Lose?</h2>
+
+            <h3 class="text-xl font-bold text-brand-deeper font-heading mb-3 mt-6">The Headline Figure</h3>
+            <p class="text-gray-700 leading-relaxed mb-5 font-light">
+                Allurion reports an average of about 10&ndash;15% of total body weight over the programme, which is roughly 16 weeks. <strong>Ms Wendy Emyedu Ayayo</strong>, our nutritionist, explains it this way: &ldquo;The Allurion Program allows patients to lose an average of 10&ndash;15% of their total body weight in 16 weeks without undergoing surgery, endoscopy, or anesthesia.&rdquo;
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-8 font-light">
+                That range comes mainly from studies without a comparison group: a 2020 review of about 2,000 patients found an average loss of about 13% at four to six months. The randomised trial behind US approval found less. People who had two balloons over ten months, plus lifestyle support, lost about 7% on average at 48 weeks, against about 3% with lifestyle support alone, and 58% lost at least 5%.
+            </p>
+
+            <h3 class="text-xl font-bold text-brand-deeper font-heading mb-3 mt-6">What That Means in Kilograms</h3>
+            <p class="text-gray-700 leading-relaxed mb-4 font-light">At the quoted 10&ndash;15%:</p>
+            <ul class="space-y-2.5 mb-5 pl-2">
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-angle-right text-accent mt-1 flex-shrink-0"></i>
+                    <span>Starting at 80 kg: about <strong>8&ndash;12 kg</strong></span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-angle-right text-accent mt-1 flex-shrink-0"></i>
+                    <span>Starting at 100 kg: about <strong>10&ndash;15 kg</strong></span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-angle-right text-accent mt-1 flex-shrink-0"></i>
+                    <span>Starting at 120 kg: about <strong>12&ndash;18 kg</strong></span>
+                </li>
+            </ul>
+            <p class="text-gray-700 leading-relaxed mb-8 font-light">
+                At the trial&rsquo;s 7% average, the same 100 kg person would lose about 7 kg. Averages hide a wide spread, and Allurion itself notes that results vary from one patient to another and that some patients may not respond to treatment.
+            </p>
+
+            <h3 class="text-xl font-bold text-brand-deeper font-heading mb-3 mt-6">What Shapes Your Result</h3>
+            <ul class="space-y-3 mb-10 pl-2">
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>How closely you follow the nutrition plan and attend check-ins</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Your starting weight and body composition</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Daily activity, sleep and stress</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Medical factors, such as thyroid problems, polycystic ovary syndrome (PCOS) or medicines that affect weight</span>
+                </li>
+            </ul>
+
+            <!-- Who Is It For -->
+            <h2 class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-6 mt-10">Who Is It For, and Who Is It Not For?</h2>
+            <p class="text-gray-700 leading-relaxed mb-5 font-light">
+                Suitability is usually judged by body mass index (BMI): your weight in kilograms divided by your height in metres squared. Allurion&rsquo;s international website lists adults with a BMI of 27 or above, but regulators have been stricter. In the United States, where it was approved in 2026, and in France, its use is limited to adults with a BMI of 30 or more (30 to 40 in the United States) who have already tried a weight-loss programme. Your doctor decides what applies to you.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                Allurion says the balloon is not suitable if you are pregnant or breastfeeding, or have had stomach, oesophageal (food pipe), bariatric or bowel surgery. Doctors also commonly screen for a large hiatus hernia, stomach ulcers, inflammatory bowel disease, swallowing problems, regular use of blood thinners or anti-inflammatory painkillers, eating disorders and alcohol or drug dependence.
+            </p>
+
+            <!-- The First Few Days -->
+            <h2 class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-6 mt-10">The First Few Days</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                Your stomach needs time to adjust. Allurion says some people have nausea, stomach cramping and occasional vomiting, usually well controlled with commonly prescribed medicines, and that most people return to normal activities within one to two days, though some have symptoms for longer. Small, frequent sips of fluid help you stay hydrated.
+            </p>
+            <div class="bg-red-50 border border-red-200 rounded-2xl p-6 mb-10">
+                <p class="text-red-700 font-semibold text-sm mb-2">
+                    <i class="fas fa-triangle-exclamation mr-2"></i>When to Seek Urgent Care
+                </p>
+                <p class="text-red-800 text-sm font-light leading-relaxed">
+                    Serious problems are rare, but they happen. The most important is a blockage in the bowel as the empty balloon passes; more rarely, the stomach wall can be damaged. Both can need an operation. Contact us urgently if you have severe or worsening stomach pain, vomiting that will not stop, cannot keep fluids down, have a swollen belly, vomit blood or pass black stools. Out of hours, call the doctor on the personal number they give you at your placement appointment, or go to the nearest hospital emergency department. Do not wait to see if it settles.
+                </p>
+            </div>
+
+            <!-- Keeping the Weight Off -->
+            <h2 class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-6 mt-10">Keeping the Weight Off After the Balloon Passes</h2>
+            <img src="/assets/imagesfromsite/allurion-nutrition-body2.jpg"
+                 alt="A bowl of beans, cooked leafy greens and a small portion of rice"
+                 class="w-full rounded-2xl shadow-lg mb-8 object-cover max-h-80"
+                 loading="lazy">
+            <p class="text-gray-700 leading-relaxed mb-5 font-light">
+                The balloon is temporary; the habits are meant to last. That is where nutrition support matters. <strong>Ms Wendy Emyedu Ayayo</strong>, a certified clinical nutritionist, focuses on gut health, balancing hormones through diet and reducing inflammation, and builds plans around your lifestyle. Practical habits that help after the balloon:
+            </p>
+            <ul class="space-y-3 mb-6 pl-2">
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Regular meals, with protein at each one: beans, fish, eggs, chicken or groundnuts</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Half the plate as vegetables, such as sukuma wiki or dodo</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Smaller portions of matooke, posho, rice and chapati</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Water instead of sodas and sweetened juices</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>A daily walk, plus some strength exercise to protect muscle</span>
+                </li>
+            </ul>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                Some regain is common after any weight-loss method, so keep your check-ins after the balloon passes. If emotional eating is part of the picture, our team includes psychotherapist <strong>Alison Gallagher</strong>, whose work includes emotional eating and weight loss.
+            </p>
+
+            <!-- Comparison Table -->
+            <h2 class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">Allurion vs Weight-Loss Injections vs Surgery</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                At Refine we also offer semaglutide (Ozempic&reg;) injections and consultations for gastric sleeve and bypass surgery. None of these is &ldquo;best&rdquo; for everyone. Here is how they broadly compare:
+            </p>
+            <div class="overflow-x-auto rounded-2xl shadow-md mb-6 border border-brand/10">
+                <table class="w-full text-sm text-left">
+                    <thead class="bg-gradient-to-r from-brand to-brand-deeper text-white">
+                        <tr>
+                            <th class="px-4 py-4 font-semibold">Feature</th>
+                            <th class="px-4 py-4 font-semibold">Allurion Balloon</th>
+                            <th class="px-4 py-4 font-semibold">GLP-1 Injections (Semaglutide, Tirzepatide)</th>
+                            <th class="px-4 py-4 font-semibold">Surgery (Sleeve or Bypass)</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-brand/5">
+                        <tr class="bg-white hover:bg-brand-pale/40 transition-colors">
+                            <td class="px-4 py-4 font-semibold text-brand-deeper">How it works</td>
+                            <td class="px-4 py-4 text-gray-600">Fills part of the stomach so you feel full</td>
+                            <td class="px-4 py-4 text-gray-600">Weekly injections that reduce appetite</td>
+                            <td class="px-4 py-4 text-gray-600">Makes the stomach smaller; bypass also reroutes the gut</td>
+                        </tr>
+                        <tr class="bg-surface-warm hover:bg-brand-pale/40 transition-colors">
+                            <td class="px-4 py-4 font-semibold text-brand-deeper">Procedure</td>
+                            <td class="px-4 py-4 text-gray-600">Swallowed capsule; no surgery or anaesthesia</td>
+                            <td class="px-4 py-4 text-gray-600">Self-injected after a medical assessment</td>
+                            <td class="px-4 py-4 text-gray-600">Keyhole surgery under general anaesthetic</td>
+                        </tr>
+                        <tr class="bg-white hover:bg-brand-pale/40 transition-colors">
+                            <td class="px-4 py-4 font-semibold text-brand-deeper">Typical reported loss</td>
+                            <td class="px-4 py-4 text-gray-600">About 10&ndash;15% (Allurion&rsquo;s figure); ~7% in US trial</td>
+                            <td class="px-4 py-4 text-gray-600">~15% (semaglutide) and ~20%+ (tirzepatide) in trials over ~16 months</td>
+                            <td class="px-4 py-4 text-gray-600">Often 25&ndash;30% in the first 1&ndash;2 years</td>
+                        </tr>
+                        <tr class="bg-surface-warm hover:bg-brand-pale/40 transition-colors">
+                            <td class="px-4 py-4 font-semibold text-brand-deeper">Common downsides</td>
+                            <td class="px-4 py-4 text-gray-600">Nausea, cramping and vomiting in the first days</td>
+                            <td class="px-4 py-4 text-gray-600">Nausea, constipation or diarrhoea, especially as doses rise</td>
+                            <td class="px-4 py-4 text-gray-600">Surgical risks and lifelong vitamin supplements</td>
+                        </tr>
+                        <tr class="bg-white hover:bg-brand-pale/40 transition-colors">
+                            <td class="px-4 py-4 font-semibold text-brand-deeper">Longer term</td>
+                            <td class="px-4 py-4 text-gray-600">Habits must carry the result</td>
+                            <td class="px-4 py-4 text-gray-600">Weight often returns if the medicine stops</td>
+                            <td class="px-4 py-4 text-gray-600">Lasting change, though some regain is possible</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                For more on the injections, read <a href="/blog/how-quickly-do-you-lose-weight-on-mounjaro" class="text-brand font-semibold hover:text-accent underline underline-offset-2">How Quickly Do You Lose Weight on Mounjaro?</a>.
+            </p>
+
+            <!-- When to See a Specialist -->
+            <h2 class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-6 mt-10">When to See a Specialist at Refine</h2>
+            <p class="text-gray-700 leading-relaxed mb-5 font-light">
+                Start with a consultation. A doctor reviews your medical history, weight, BMI and any medicines, and checks that the balloon is safe for you. Nutrition support comes from <strong>Ms Wendy Emyedu Ayayo</strong>, the nutritionist on our Allurion programme. See a doctor promptly if your weight changes suddenly without explanation.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                Refine has Refine Skin &amp; Body Clinic branches in Kampala (Lugogo, Kabalagala and Bukoto) and Refine Skin &amp; Body Centre in Juba; ask which branch handles Allurion placement when you <a href="/book-appointment" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">book your consultation</a>.
+            </p>
+
+            <!-- Frequently Asked Questions -->
+            <h2 class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-8 mt-10">Frequently Asked Questions</h2>
+            <div class="space-y-5 mb-10">
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">How Much Weight Can You Lose With the Allurion Balloon?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Allurion reports an average of about 10&ndash;15% of body weight over about 16 weeks. The randomised US trial found a lower average, about 7% at 48 weeks after two balloons. Results vary, and depend heavily on the nutrition and follow-up support you use.
+                    </p>
+                </div>
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">How Long Does the Allurion Balloon Stay in the Stomach?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> About 16 weeks, or roughly four months. A small valve then opens, the balloon empties, and it passes naturally through the bowel without a procedure to remove it.
+                    </p>
+                </div>
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">Does It Hurt to Swallow the Allurion Capsule?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Most people swallow it with water, like a large tablet, and there is no anaesthesia. If swallowing is difficult, the clinician can help during the short appointment.
+                    </p>
+                </div>
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">What BMI Do You Need for the Allurion Balloon?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Allurion&rsquo;s international website lists a BMI of 27 or above, but regulators in the United States and France limit it to a BMI of 30 or more in people who have already tried a weight-loss programme. Your doctor will assess whether it suits you.
+                    </p>
+                </div>
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">What Are the Side Effects of the Allurion Balloon?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Nausea, stomach cramping and vomiting are common in the first few days and usually settle with medicine. Rarely, the empty balloon can block the bowel as it passes, which needs urgent care.
+                    </p>
+                </div>
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">Will I Regain Weight After the Allurion Balloon?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Some regain is possible after any weight-loss method. Keeping the eating habits, activity and check-ins you built during the programme gives you the best chance of holding on to your result.
+                    </p>
+                </div>
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">Is Allurion Better Than Ozempic?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Neither is better for everyone. The balloon is a short programme with no ongoing injections, while GLP-1 injections tend to produce larger losses but usually need to continue. Your doctor can help you choose.
+                    </p>
+                </div>
+            </div>
+
+            <!-- The Bottom Line -->
+            <div class="bg-gradient-to-br from-brand-pale to-purple-50 border border-brand/15 rounded-2xl p-6 mb-10">
+                <h3 class="font-bold text-brand-deeper text-xl mb-3 font-heading">The Bottom Line</h3>
+                <p class="text-gray-700 font-light leading-relaxed">
+                    The Allurion balloon can help people lose weight without surgery, but expect a range: Allurion quotes about 10&ndash;15% on average, while the US randomised trial found about 7%. The balloon only opens the door. The nutrition support, habits and follow-up around it decide how much you lose and how much you keep. <strong>Book a consultation at Refine to find out whether it suits you.</strong>
+                </p>
+            </div>
+
+            <hr class="my-10 border-brand/10" />
+
+            <!-- CTA Card -->
+            <div class="relative overflow-hidden bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-8 sm:p-12 rounded-3xl text-center shadow-2xl border border-accent/30 my-12">
+                <div class="absolute -top-24 -right-24 w-64 h-64 rounded-full bg-accent/10 blur-3xl pointer-events-none"></div>
+                <div class="absolute -bottom-24 -left-24 w-64 h-64 rounded-full bg-[#5a3ba8]/20 blur-3xl pointer-events-none"></div>
+
+                <div class="relative z-10">
+                    <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-accent/20 border border-accent/40 text-accent font-semibold text-xs tracking-widest uppercase mb-4">
+                        <i class="fas fa-sparkles text-accent"></i> Medical Weight Loss Programme
+                    </span>
+                    <h3 class="text-2xl sm:text-4xl font-display font-bold text-white mb-4">Start Your Guided Weight-Loss Journey</h3>
+                    <p class="text-white/90 max-w-2xl mx-auto mb-8 font-light text-sm sm:text-base leading-relaxed">
+                        Find out whether the swallowable Allurion balloon, GLP-1 injections or surgical options fit your health profile at <strong class="text-accent font-semibold">Refine Skin &amp; Body Clinic</strong> in Kampala or Juba.
+                    </p>
+                    <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                        <a href="/book-appointment" class="inline-flex items-center justify-center px-9 py-4 rounded-full bg-accent text-[#1a0f3c] font-bold text-sm tracking-wide uppercase hover:bg-white hover:text-brand-dark transition-all duration-300 shadow-xl hover:shadow-2xl hover:-translate-y-0.5">
+                            Book Your Consultation
+                        </a>
+                        <a href="/contact" class="inline-flex items-center justify-center px-8 py-4 rounded-full bg-white/10 text-white font-medium text-sm tracking-wide border border-white/20 hover:bg-white/20 transition-all duration-300">
+                            Speak to Our Specialists
+                        </a>
+                    </div>
+                </div>
+            </div>
+',
+    ],    // ----------------------------------------------------
     // ARTICLE: MOMMY MAKEOVER: SURGICAL AND NON-SURGICAL OPTIONS AFTER PREGNANCY
     // ----------------------------------------------------
     'mommy-makeover-surgical-and-non-surgical-options-after-pregnancy' => [
