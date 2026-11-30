@@ -19,6 +19,314 @@ $slug = trim($slug, '/');
 // Complete Articles Dataset
 $articles = [
     // ----------------------------------------------------
+    // ARTICLE: MOMMY MAKEOVER: SURGICAL AND NON-SURGICAL OPTIONS AFTER PREGNANCY
+    // ----------------------------------------------------
+    'mommy-makeover-surgical-and-non-surgical-options-after-pregnancy' => [
+        'slug'          => 'mommy-makeover-surgical-and-non-surgical-options-after-pregnancy',
+        'title'         => 'Mommy Makeover: Surgical and Non-Surgical Options After Pregnancy',
+        'meta_title'    => 'Mommy Makeover After Pregnancy | Refine Skin & Body',
+        'category'      => 'Body Contouring & Surgical Aesthetics',
+        'category_slug' => 'body-surgery',
+        'date'          => '27 November, 2026',
+        'author'        => 'Dr. William Lubega',
+        'author_role'   => 'Plastic & Reconstructive Surgeon, Refine Clinic',
+        'read_time'     => '8 min',
+        'image'         => '/assets/imagesfromsite/mommy-makeover-hero.jpg',
+        'excerpt'       => 'What a mommy makeover combines, when to have one, why contouring is not weight loss, and the surgical and non-surgical options available at Refine.',
+        'content'       => '
+            <!-- AEO Direct Answer Highlight Box -->
+            <div class="bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-6 sm:p-8 rounded-3xl mb-10 shadow-xl border border-accent/30">
+                <div class="flex items-center gap-3 text-accent text-xs font-bold uppercase tracking-widest mb-3">
+                    <i class="fas fa-bolt"></i> Clinical Quick Answer Summary
+                </div>
+                <h3 class="text-xl sm:text-2xl font-bold font-heading mb-4 text-white">Mommy Makeover: Surgical and Non-Surgical Options After Pregnancy</h3>
+                <p class="text-white/90 text-sm sm:text-base font-light leading-relaxed mb-6">
+                    <strong>Direct answer:</strong> A mommy makeover is not a single operation. It is a personalised combination of procedures for body changes after pregnancy, most often a tummy tuck, liposuction and breast surgery. At Refine there is no set package or price: any surgery is planned individually at a consultation, and some concerns can be improved with non-surgical treatments instead.
+                </p>
+                <div class="grid sm:grid-cols-3 gap-4 text-xs sm:text-sm border-t border-white/10 pt-4">
+                    <div class="bg-white/5 p-4 rounded-xl border border-white/5">
+                        <span class="text-accent font-semibold block mb-1">Usually Combines:</span>
+                        <p class="text-white/80 font-light text-xs">Tummy tuck, liposuction and breast surgery, chosen for you.</p>
+                    </div>
+                    <div class="bg-white/5 p-4 rounded-xl border border-white/5">
+                        <span class="text-accent font-semibold block mb-1">Best Timing:</span>
+                        <p class="text-white/80 font-light text-xs">At least 6&ndash;12 months after birth, after breastfeeding, at a stable weight.</p>
+                    </div>
+                    <div class="bg-white/5 p-4 rounded-xl border border-white/5">
+                        <span class="text-accent font-semibold block mb-1">Recovery:</span>
+                        <p class="text-white/80 font-light text-xs">Major body contouring such as a tummy tuck typically needs 2&ndash;4 weeks of structured rest.</p>
+                    </div>
+                </div>
+            </div>
+
+            <p class="text-lg leading-relaxed text-gray-700 mb-6 font-light">
+                Body changes after pregnancy are normal, and treating them is always a personal choice.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                Pregnancy and breastfeeding change the body. Skin stretches, stretch marks appear, the tummy may not flatten however much you exercise, and the breasts can lose volume or sit lower. These changes are normal and nothing to be ashamed of. Some women are happy to live with them; others want to feel more like themselves again, and that is a personal choice too.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                &ldquo;Mommy makeover&rdquo; is the popular name for combining procedures to address several of these changes. It is often marketed as a single package, which makes it sound simpler than it is. In reality it can mean anything from one operation to several, and some concerns respond to non-surgical treatment.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                This guide explains what a mommy makeover usually involves, what diastasis recti is, when the timing is right, and what is actually available at Refine, both surgical and non-surgical.
+            </p>
+
+            <!-- What a Mommy Makeover Usually Combines -->
+            <h2 class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-6 mt-10">What a Mommy Makeover Usually Combines</h2>
+            <p class="text-gray-700 leading-relaxed mb-5 font-light">
+                There is no standard recipe. A plan is built around your body and goals, and often includes some of the following:
+            </p>
+            <ul class="space-y-4 mb-6 pl-2">
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span><strong>Tummy tuck (abdominoplasty):</strong> removes loose skin and fat from the lower abdomen and tightens the stretched abdominal muscles. The scar sits low, often near where a caesarean section scar would be.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span><strong>Liposuction:</strong> removes stubborn pockets of fat through small tubes, for example from the waist, back or thighs.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span><strong>Breast surgery:</strong> a breast lift (mastopexy) raises and reshapes the breasts, augmentation adds volume, and reduction makes large breasts smaller and lighter.</span>
+                </li>
+            </ul>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light italic border-l-4 border-accent pl-5">
+                Combining procedures means a longer operation, which raises the risk of complications such as blood clots, so surgeons sometimes split a plan into two stages.
+            </p>
+
+            <!-- Contouring Is Not Weight Loss -->
+            <h2 class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-6 mt-10">Contouring Is Not Weight Loss</h2>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                Body contouring reshapes the body; it is not a way to lose weight. Liposuction and a tummy tuck remove a limited amount of fat and skin, so the change on the scale is small. The best results come when you are already at, or close to, a healthy weight you can maintain, because weight gained later can change the result. Our article on <a href="/blog/body-contouring-vs-weight-loss-whats-the-difference" class="text-brand font-semibold hover:text-accent underline underline-offset-2">body contouring vs weight loss</a> explains the difference in more detail.
+            </p>
+
+            <!-- Diastasis Recti -->
+            <h2 class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-6 mt-10">Diastasis Recti: The Tummy Gap Exercise May Not Close</h2>
+            <p class="text-gray-700 leading-relaxed mb-5 font-light">
+                During pregnancy, the two long &ldquo;six-pack&rdquo; muscles down the front of the abdomen (the rectus abdominis) stretch apart to make room for the baby, and the band of tissue between them thins and widens. This separation is called diastasis recti, and it is very common.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                For many women the gap narrows in the months after birth. When it does not, it can leave a tummy that bulges or &ldquo;domes&rdquo; along the middle when you sit up, even at a healthy weight.
+            </p>
+            <ul class="space-y-4 mb-10 pl-2">
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span><strong>First step:</strong> assessment by a doctor or physiotherapist, and a targeted core exercise programme.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span><strong>Surgical repair:</strong> If a large gap remains after about a year, especially with loose skin, a tummy tuck can stitch the muscles back together, a repair called plication. Exercise cannot remove stretched, loose skin.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-triangle-exclamation text-amber-500 mt-1 flex-shrink-0"></i>
+                    <span><strong>When to check sooner:</strong> See a doctor sooner if you notice a painful lump near the belly button or along the gap, which can be a hernia. If the lump turns hard and very painful, or comes with vomiting, get emergency care.</span>
+                </li>
+            </ul>
+
+            <!-- When Is the Right Time? -->
+            <h2 class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-6 mt-10">When Is the Right Time?</h2>
+            <ul class="space-y-4 mb-10 pl-2">
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>At least <strong>6&ndash;12 months after giving birth</strong>, so your body, hormones and weight have had time to settle.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span><strong>After you have finished breastfeeding</strong>, ideally with a gap of a few months before breast surgery, because breast size and shape keep changing during and after nursing.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>At a <strong>stable weight</strong> for several months.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Ideally when you have <strong>finished having children</strong>. A later pregnancy can stretch the muscles and skin again and undo part of the result.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>When you have <strong>help at home</strong>. After a tummy tuck you should not lift heavy things, including small children, for several weeks.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>When you are <strong>medically well</strong>. Anaemia after pregnancy, diabetes and high blood pressure should be treated first, and smokers should stop.</span>
+                </li>
+            </ul>
+
+            <!-- Surgical and Non-Surgical Options at Refine -->
+            <h2 class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-6 mt-10">Surgical and Non-Surgical Options at Refine</h2>
+
+            <h3 class="text-xl font-bold text-brand-deeper font-heading mb-3 mt-6">Surgical: Tummy Tuck</h3>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                A tummy tuck surgically removes excess skin and fat from the abdomen and tightens the underlying muscles. Most patients return to normal activities within a few weeks, and complete healing takes a few months.
+            </p>
+
+            <h3 class="text-xl font-bold text-brand-deeper font-heading mb-3 mt-6">Other Surgery</h3>
+            <p class="text-gray-700 leading-relaxed mb-8 font-light">
+                Our plastic surgery service also offers liposuction, breast lift, reduction and augmentation, and mommy makeovers. There is no set mommy makeover package or price. Whether any surgery suits you, and which parts, is decided at a surgical consultation.
+            </p>
+
+            <h3 class="text-xl font-bold text-brand-deeper font-heading mb-4 mt-6">Non-Surgical Options</h3>
+            <div class="space-y-5 mb-6">
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h4 class="font-bold text-brand-deeper text-base mb-2 font-heading">PCDC Fat Dissolving</h4>
+                    <p class="text-gray-600 text-sm font-light leading-relaxed">
+                        PCDC fat dissolving is a non-surgical alternative to liposuction, using injections of phosphatidylcholine deoxycholate into localised fat. It suits small, stubborn pockets; it does not tighten loose skin. Evidence for body areas is limited, several sessions are usually needed, and swelling and tenderness for some days are common. At Refine in Kampala, PCDC starts from <strong>US$450</strong> for 20 ml (<strong>US$750</strong> for 40 ml, <strong>US$1,000</strong> for 60 ml); your exact cost is confirmed at consultation.
+                    </p>
+                </div>
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h4 class="font-bold text-brand-deeper text-base mb-2 font-heading">PRP Breast Lift</h4>
+                    <p class="text-gray-600 text-sm font-light leading-relaxed">
+                        A non-surgical treatment that uses your own platelet-rich plasma to improve firmness and the look of the breasts and chest. The PRP Breast Lift is not a substitute for surgical augmentation: for a significant increase in volume, surgery may be needed. It usually involves 2&ndash;3 sessions a month apart, with results that typically last 1&ndash;2 years. Published evidence for PRP in the breast is limited, so expect a modest change.
+                    </p>
+                </div>
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h4 class="font-bold text-brand-deeper text-base mb-2 font-heading">Stretch Marks (Dermapen Microneedling)</h4>
+                    <p class="text-gray-600 text-sm font-light leading-relaxed">
+                        We treat stretch marks with collagen-stimulating treatment such as Dermapen microneedling, which uses fine needles to trigger the skin&rsquo;s own repair. It can soften and improve stretch marks, but it will not erase them. At Refine in Kampala, stretch-mark treatment starts from <strong>US$500</strong> for a small area; your exact cost is confirmed at consultation.
+                    </p>
+                </div>
+            </div>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light italic border-l-4 border-accent pl-5">
+                Like surgery, these non-surgical treatments are generally done after you have finished breastfeeding.
+            </p>
+
+            <!-- Comparison Table -->
+            <h2 class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-6 mt-10">Which Option for Which Concern?</h2>
+            <div class="overflow-x-auto rounded-2xl shadow-md mb-10 border border-brand/10">
+                <table class="w-full text-sm text-left">
+                    <thead class="bg-gradient-to-r from-brand to-brand-deeper text-white">
+                        <tr>
+                            <th class="px-5 py-4 font-semibold">Concern</th>
+                            <th class="px-5 py-4 font-semibold">Surgical Option</th>
+                            <th class="px-5 py-4 font-semibold">Non-Surgical Option at Refine</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-brand/5">
+                        <tr class="bg-white hover:bg-brand-pale/40 transition-colors">
+                            <td class="px-5 py-4 font-semibold text-brand-deeper">Loose skin and separated muscles</td>
+                            <td class="px-5 py-4 text-gray-600">Tummy tuck</td>
+                            <td class="px-5 py-4 text-gray-600">None; no non-surgical treatment removes loose skin or repairs a wide muscle gap</td>
+                        </tr>
+                        <tr class="bg-surface-warm hover:bg-brand-pale/40 transition-colors">
+                            <td class="px-5 py-4 font-semibold text-brand-deeper">Stubborn fat pockets</td>
+                            <td class="px-5 py-4 text-gray-600">Liposuction</td>
+                            <td class="px-5 py-4 text-gray-600">PCDC fat dissolving</td>
+                        </tr>
+                        <tr class="bg-white hover:bg-brand-pale/40 transition-colors">
+                            <td class="px-5 py-4 font-semibold text-brand-deeper">Breasts lower or emptier</td>
+                            <td class="px-5 py-4 text-gray-600">Breast lift or augmentation</td>
+                            <td class="px-5 py-4 text-gray-600">PRP Breast Lift, for firmness rather than volume</td>
+                        </tr>
+                        <tr class="bg-surface-warm hover:bg-brand-pale/40 transition-colors">
+                            <td class="px-5 py-4 font-semibold text-brand-deeper">Stretch marks</td>
+                            <td class="px-5 py-4 text-gray-600">A tummy tuck removes the marked skin below the belly button</td>
+                            <td class="px-5 py-4 text-gray-600">Dermapen microneedling to soften their appearance</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- When to See a Specialist -->
+            <h2 class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-6 mt-10">When to See a Specialist at Refine</h2>
+            <p class="text-gray-700 leading-relaxed mb-5 font-light">
+                For surgery, including a tummy tuck, the specialist is <strong>Dr William Lubega</strong>, Plastic Surgeon, whose specialties include abdominoplasty, liposuction and mommy makeovers. For non-surgical options such as PCDC fat dissolving, the PRP Breast Lift and microneedling, you will see our non-surgical team, led by <strong>Dr Chirag Kotecha</strong>, Aesthetic Physician. All our doctors can perform PRP treatments, including Dr Chirag Kotecha, Dr Henry Owiny, Dr Fouzia and Dr Vicky.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-5 font-light">
+                A good consultation covers your pregnancies and births, including any caesarean scar, whether you are still breastfeeding, your weight history and your family plans, with an examination of your skin, abdominal muscles, fat and breasts. Tell the doctor if you have ever had keloids or thick scars, and mention any breast lump or family history of breast cancer. You should come away knowing which concerns really need surgery, which do not, and what recovery would mean for your family.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                Refine Skin &amp; Body Clinic has three branches in Kampala: Lugogo (Forest Mall), Kabalagala (Palm Village Mall) and Bukoto (UMC Victoria Hospital Annex). In South Sudan, Refine Skin &amp; Body Centre is on Airport Road in Juba. <a href="/book-appointment" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">Book a consultation to talk it through</a>.
+            </p>
+
+            <!-- Frequently Asked Questions -->
+            <h2 class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-8 mt-10">Frequently Asked Questions</h2>
+            <div class="space-y-5 mb-10">
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">What Does a Mommy Makeover Include?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> It usually combines some of a tummy tuck, liposuction and breast surgery, chosen to suit your body. It is not one fixed operation, and some women need only one part of it, or a non-surgical treatment instead.
+                    </p>
+                </div>
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">How Soon After Having a Baby Can I Have a Mommy Makeover?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Wait at least 6&ndash;12 months after birth, until you have finished breastfeeding and your weight has been stable for several months. This lets your body settle, so the result reflects your real shape.
+                    </p>
+                </div>
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">Can I Have a Mommy Makeover While Breastfeeding?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> No. Breast size and shape keep changing while you nurse and for some months after, and surgery and anaesthesia are best planned once breastfeeding has ended. Your surgeon will advise on timing.
+                    </p>
+                </div>
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">Will a Mommy Makeover Help Me Lose Weight?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> No. It reshapes the body rather than reducing weight, and the change on the scale is small. It works best when you are already at a healthy weight you can maintain.
+                    </p>
+                </div>
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">Does a Tummy Tuck Fix Diastasis Recti?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> It can. During a tummy tuck, the surgeon can stitch the separated muscles back together. Physiotherapy and targeted exercise are usually tried first, and surgery is considered if a large gap remains.
+                    </p>
+                </div>
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">What Happens If I Get Pregnant After a Tummy Tuck?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> A later pregnancy can stretch the muscles and skin again and undo part of the result. That is why it is generally best to wait until you have finished having children. Tell your surgeon about your family plans.
+                    </p>
+                </div>
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">Is There a Non-Surgical Mommy Makeover?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Non-surgical treatments such as PCDC fat dissolving, the PRP Breast Lift and Dermapen microneedling can improve some concerns. They cannot remove loose skin or repair a wide muscle gap, which need surgery.
+                    </p>
+                </div>
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">How Long Is Recovery From a Mommy Makeover?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Major body contouring such as a tummy tuck typically needs 2&ndash;4 weeks of structured rest, and complete healing takes a few months. Combined procedures can take longer, and you will need help with lifting children for several weeks.
+                    </p>
+                </div>
+            </div>
+
+            <!-- The Bottom Line -->
+            <div class="bg-gradient-to-br from-brand-pale to-purple-50 border border-brand/15 rounded-2xl p-6 mb-10">
+                <h3 class="font-bold text-brand-deeper text-xl mb-3 font-heading">The Bottom Line</h3>
+                <p class="text-gray-700 font-light leading-relaxed">
+                    A mommy makeover is a tailored plan, not a product. For loose skin and separated muscles, surgery is the main answer; for smaller concerns such as stubborn fat pockets, breast firmness or stretch marks, non-surgical treatments may help. The right time is after you have finished breastfeeding, at a stable weight and ideally when your family is complete, and contouring should never be mistaken for weight loss. <strong>If you are ready to explore your options, book a consultation at Refine for an honest assessment.</strong>
+                </p>
+            </div>
+
+            <hr class="my-10 border-brand/10" />
+
+            <!-- CTA Card -->
+            <div class="relative overflow-hidden bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-8 sm:p-12 rounded-3xl text-center shadow-2xl border border-accent/30 my-12">
+                <div class="absolute -top-24 -right-24 w-64 h-64 rounded-full bg-accent/10 blur-3xl pointer-events-none"></div>
+                <div class="absolute -bottom-24 -left-24 w-64 h-64 rounded-full bg-[#5a3ba8]/20 blur-3xl pointer-events-none"></div>
+
+                <div class="relative z-10">
+                    <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-accent/20 border border-accent/40 text-accent font-semibold text-xs tracking-widest uppercase mb-4">
+                        <i class="fas fa-sparkles text-accent"></i> Post-Pregnancy Body &amp; Surgical Care
+                    </span>
+                    <h3 class="text-2xl sm:text-4xl font-display font-bold text-white mb-4">Design a Tailored Post-Pregnancy Plan</h3>
+                    <p class="text-white/90 max-w-2xl mx-auto mb-8 font-light text-sm sm:text-base leading-relaxed">
+                        Whether you are considering surgical body contouring with <strong class="text-accent font-semibold">Dr William Lubega</strong> or non-surgical tightening and stretch-mark care with our aesthetic physicians, get an honest, individual assessment at Refine Skin &amp; Body Clinic.
+                    </p>
+                    <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                        <a href="/book-appointment" class="inline-flex items-center justify-center px-9 py-4 rounded-full bg-accent text-[#1a0f3c] font-bold text-sm tracking-wide uppercase hover:bg-white hover:text-brand-dark transition-all duration-300 shadow-xl hover:shadow-2xl hover:-translate-y-0.5">
+                            Book Your Consultation
+                        </a>
+                        <a href="/contact" class="inline-flex items-center justify-center px-8 py-4 rounded-full bg-white/10 text-white font-medium text-sm tracking-wide border border-white/20 hover:bg-white/20 transition-all duration-300">
+                            Speak to Our Specialists
+                        </a>
+                    </div>
+                </div>
+            </div>
+',
+    ],    // ----------------------------------------------------
     // ARTICLE: HOW MANY SESSIONS DOES LASER TATTOO REMOVAL TAKE?
     // ----------------------------------------------------
     'how-many-sessions-does-laser-tattoo-removal-take' => [
