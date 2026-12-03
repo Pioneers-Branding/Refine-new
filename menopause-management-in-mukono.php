@@ -3,6 +3,9 @@ $pageCategory = "Wellness & Hormones";
 $pageTitle = "Menopause <i class='text-brand font-light'>Management.</i>";
 $pageDescription = "Comprehensive, doctor-led menopause care — combining bio-identical hormones, lifestyle medicine, and wellness therapies to thrive through the transition.";
 
+$metaTitle = "Menopause Management in Mukono | Refine Skin & Body Clinic";
+$metaDescription = $pageDescription;
+
 $canonicalUrl = "https://refineskinandbody.com/menopause-management-in-mukono";
 ?>
 <?php include 'includes/head.php'; ?>

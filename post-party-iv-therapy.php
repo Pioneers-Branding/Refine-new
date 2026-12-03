@@ -2,6 +2,10 @@
 $pageCategory = "Refine IV Lounge";
 $pageTitle = "Post-Party <i class='text-brand font-light'>IV Therapy.</i>";
 $pageDescription = "The ultimate hangover cure — rehydrate, replenish electrolytes, and detox your liver to bounce back fast after a big night out.";
+
+$metaTitle = "Post-Party IV Therapy | Refine Skin & Body Clinic";
+$metaDescription = $pageDescription;
+$canonicalUrl = "https://refineskinandbody.com/post-party-iv-therapy";
 ?>
 <?php include 'includes/head.php'; ?>
 <?php include 'includes/header.php'; ?>

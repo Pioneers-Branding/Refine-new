@@ -3,6 +3,9 @@ $pageCategory = "Wellness & Hormones";
 $pageTitle = "Testosterone <i class='text-brand font-light'>Replacement Therapy.</i>";
 $pageDescription = "Restore healthy testosterone levels with doctor-supervised TRT — for improved energy, mood, muscle mass, libido, and overall vitality.";
 
+$metaTitle = "Testosterone Replacement Therapy in Mpigi | Refine Skin & Body Clinic";
+$metaDescription = $pageDescription;
+
 $canonicalUrl = "https://refineskinandbody.com/testosterone-therapy-in-mpigi";
 ?>
 <?php include 'includes/head.php'; ?>
