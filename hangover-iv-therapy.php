@@ -1,7 +1,7 @@
 <?php
 $pageCategory = "Refine IV Lounge";
 $pageTitle = "Hangover <i class='text-brand font-light'>Relief.</i>";
-$pageDescription = "Fast-acting IV therapy to cure hangover symptoms, rehydrate, and replenish lost nutrients.";
+$pageDescription = "Fast-acting IV therapy to relieve hangover symptoms, rehydrate, and replenish lost nutrients.";
 
 $metaTitle = "Hangover IV Therapy | Refine Skin & Body Clinic";
 $metaDescription = $pageDescription;
@@ -248,7 +248,7 @@ include 'includes/head.php'; ?>
                                     <i class="fas fa-times-circle text-lg"></i>
                                     <span class="font-body text-xs tracking-[0.2em] uppercase font-bold">The Myth</span>
                                 </div>
-                                <p class="font-heading text-xl font-light text-white/80 italic">"Drinking water and coffee is enough to cure a hangover."</p>
+                                <p class="font-heading text-xl font-light text-white/80 italic">"Drinking water and coffee is enough to relieve a hangover."</p>
                             </div>
                             
                             <div class="relative py-2">
