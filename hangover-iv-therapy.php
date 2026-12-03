@@ -398,7 +398,6 @@ include 'includes/head.php'; ?>
         });
     </script>
     
-<?php include 'includes/locations-selector.php'; ?>
     <?php include 'includes/appointment-form.php'; ?>
 </main>
 
