@@ -84,7 +84,7 @@ $canonicalUrl = "https://refineskinandbody.com/menopause-management-in-mpigi";
                                 <h4 class="font-heading font-semibold text-brand-deeper text-xl mb-3 flex items-center gap-3">
                                     <span class="sm:hidden text-accent font-display text-2xl">2.</span> Preparation
                                 </h4>
-                                <p class="text-brand-muted font-body text-sm leading-relaxed">We prioritize your comfort. A premium topical numbing cream is applied to ensure a completely painless and relaxing experience.</p>
+                                <p class="text-brand-muted font-body text-sm leading-relaxed">A thorough hormone and health evaluation reviews your symptoms, medical history, and baseline blood work.</p>
                             </div>
                         </div>
 
@@ -97,7 +97,7 @@ $canonicalUrl = "https://refineskinandbody.com/menopause-management-in-mpigi";
                                 <h4 class="font-heading font-semibold text-brand-deeper text-xl mb-3 flex items-center gap-3">
                                     <span class="sm:hidden text-accent font-display text-2xl">3.</span> Procedure
                                 </h4>
-                                <p class="text-brand-muted font-body text-sm leading-relaxed">Strategic, micro-precise injections of dermal filler are administered by Dr. Chirag to reshape, elevate, and contour your nose.</p>
+                                <p class="text-brand-muted font-body text-sm leading-relaxed">Dr. Chirag creates a personalised menopause plan combining bio-identical hormone options, lifestyle medicine, and targeted therapies.</p>
                             </div>
                         </div>
 
@@ -110,7 +110,7 @@ $canonicalUrl = "https://refineskinandbody.com/menopause-management-in-mpigi";
                                 <h4 class="font-heading font-semibold text-brand-deeper text-xl mb-3 flex items-center gap-3">
                                     <span class="sm:hidden text-accent font-display text-2xl">4.</span> Post-Treatment
                                 </h4>
-                                <p class="text-brand-muted font-body text-sm leading-relaxed">Receive personalized guidance to ensure lasting results. Walk out immediately with your stunning, refined new profile.</p>
+                                <p class="text-brand-muted font-body text-sm leading-relaxed">Receive ongoing follow-up care to keep symptoms like hot flushes, mood shifts, and fatigue comfortably managed.</p>
                             </div>
                         </div>
 

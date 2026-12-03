@@ -83,7 +83,7 @@ $metaKeywords = "Psoriasis Treatment in Jinja, Psoriasis Treatment treatment in 
                                 <h4 class="font-heading font-semibold text-brand-deeper text-xl mb-3 flex items-center gap-3">
                                     <span class="sm:hidden text-accent font-display text-2xl">2.</span> Preparation
                                 </h4>
-                                <p class="text-brand-muted font-body text-sm leading-relaxed">We prioritize your comfort. A premium topical numbing cream is applied to ensure a completely painless and relaxing experience.</p>
+                                <p class="text-brand-muted font-body text-sm leading-relaxed">Your skin is carefully assessed to identify plaque type, triggers, and severity before starting therapy.</p>
                             </div>
                         </div>
 
@@ -96,7 +96,7 @@ $metaKeywords = "Psoriasis Treatment in Jinja, Psoriasis Treatment treatment in 
                                 <h4 class="font-heading font-semibold text-brand-deeper text-xl mb-3 flex items-center gap-3">
                                     <span class="sm:hidden text-accent font-display text-2xl">3.</span> Procedure
                                 </h4>
-                                <p class="text-brand-muted font-body text-sm leading-relaxed">Strategic, micro-precise injections of dermal filler are administered by Dr. Chirag to reshape, elevate, and contour your nose.</p>
+                                <p class="text-brand-muted font-body text-sm leading-relaxed">Dr. Chirag designs a personalised medical plan combining targeted topical therapies, phototherapy, or systemic care to calm flare-ups.</p>
                             </div>
                         </div>
 
@@ -109,7 +109,7 @@ $metaKeywords = "Psoriasis Treatment in Jinja, Psoriasis Treatment treatment in 
                                 <h4 class="font-heading font-semibold text-brand-deeper text-xl mb-3 flex items-center gap-3">
                                     <span class="sm:hidden text-accent font-display text-2xl">4.</span> Post-Treatment
                                 </h4>
-                                <p class="text-brand-muted font-body text-sm leading-relaxed">Receive personalized guidance to ensure lasting results. Walk out immediately with your stunning, refined new profile.</p>
+                                <p class="text-brand-muted font-body text-sm leading-relaxed">Receive ongoing skin-barrier maintenance guidance and follow-up support to keep psoriasis symptoms well controlled.</p>
                             </div>
                         </div>
 

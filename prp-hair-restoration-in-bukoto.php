@@ -78,7 +78,7 @@ $metaKeywords = "PRP Hair Restoration in Bukoto, PRP Hair Restoration treatment 
                                 <h4 class="font-heading font-semibold text-brand-deeper text-xl mb-3 flex items-center gap-3">
                                     <span class="sm:hidden text-accent font-display text-2xl">3.</span> Procedure
                                 </h4>
-                                <p class="text-brand-muted font-body text-sm leading-relaxed">Strategic, micro-precise injections of dermal filler are administered by Dr. Chirag to reshape, elevate, and contour your nose.</p>
+                                <p class="text-brand-muted font-body text-sm leading-relaxed">Your customised treatment is carefully performed by Dr. Chirag using clinical-grade protocols tailored to your specific goals and skin or body needs.</p>
                             </div>
                         </div>
 
