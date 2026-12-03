@@ -63,6 +63,7 @@ $blogSlugs = [
     'wedding-ready-skin-realistic-timeline-before-your-big-day',
     'meet-dr-william-lubega-plastic-surgery-at-refine',
     'rosacea-vs-acne-how-to-tell-the-difference',
+    'what-is-the-best-age-for-microneedling',
     'why-does-eczema-get-worse-in-the-dry-season',
     'can-stretch-marks-be-removed',
     'how-long-do-prp-results-last',
