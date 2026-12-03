@@ -15,6 +15,9 @@ if (!empty($_GET['slug'])) {
     $slug = substr($pathClean, 10);
 }
 $slug = trim($slug, '/');
+if ($slug === 'iv-drip-therapy-explained-myers-cocktail-and-nad') {
+    $slug = 'iv-drip-therapy-explained';
+}
 
 // Complete Articles Dataset
 $articles = [
