@@ -86,7 +86,7 @@ $articles = [
                 If you have ever looked in the mirror and wondered whether those lines can actually go away, you are not alone. Many creams promise to erase them overnight, while social media is full of mixed advice. In reality, knowing how stretch marks form makes it much easier to understand what can truly fade them and what only wastes your money.
             </p>
             <p class="text-gray-700 leading-relaxed mb-10 font-light">
-                Whether you are exploring <a href="https://refineskinandbody.com/stretch-marks" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">Stretch Marks Treatment in Delhi</a> or visiting a trusted <a href="https://refineskinandbody.com/" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">Skin Clinic in Kampala</a>, this simple guide explains everything you need to know in plain language.
+                Whether you are exploring <a href="https://refineskinandbody.com/stretch-marks" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">Stretch Marks Treatment in Kampala</a> or visiting a trusted <a href="https://refineskinandbody.com/" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">Skin Clinic in Kampala</a>, this simple guide explains everything you need to know in plain language.
             </p>
 
             <!-- Section 1 -->
