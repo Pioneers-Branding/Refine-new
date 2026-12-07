@@ -53,6 +53,7 @@ foreach ($pages as $page) {
 
 // Include Blog Articles in Sitemap
 $blogSlugs = [
+    'can-stretch-marks-be-removed',
     'how-much-weight-can-you-lose-with-the-allurion-balloon',
     'mommy-makeover-surgical-and-non-surgical-options-after-pregnancy',
     'how-many-sessions-does-laser-tattoo-removal-take',
@@ -65,7 +66,6 @@ $blogSlugs = [
     'rosacea-vs-acne-how-to-tell-the-difference',
     'what-is-the-best-age-for-microneedling',
     'why-does-eczema-get-worse-in-the-dry-season',
-    'can-stretch-marks-be-removed',
     'how-long-do-prp-results-last',
     'how-long-does-a-nose-job-last',
     'will-a-chemical-peel-lighten-your-skin',

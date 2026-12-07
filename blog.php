@@ -22,6 +22,343 @@ if ($slug === 'iv-drip-therapy-explained-myers-cocktail-and-nad') {
 // Complete Articles Dataset
 $articles = [
     // ----------------------------------------------------
+    // ARTICLE: CAN STRETCH MARKS BE REMOVED?
+    // ----------------------------------------------------
+    'can-stretch-marks-be-removed' => [
+        'slug'          => 'can-stretch-marks-be-removed',
+        'title'         => 'Can Stretch Marks Be Removed?',
+        'meta_title'    => 'Can Stretch Marks Be Removed?',
+        'category'      => 'Skin Rejuvenation & Scars',
+        'category_slug' => 'skin-rejuvenation',
+        'date'          => '6 December, 2026',
+        'author'        => 'Dr. Chirag Kotecha',
+        'author_role'   => 'Aesthetic Physician & Medical Director, Refine Clinic',
+        'read_time'     => '9 min',
+        'image'         => '/assets/imagesfromsite/can-stretch-marks-be-removed-african-hero.jpg',
+        'excerpt'       => 'Can stretch marks be removed? Learn how striae distensae form, red vs white marks, proven clinic treatments like Dermapen microneedling and laser, and safe care for darker skin.',
+        'content'       => '
+            <!-- AEO Direct Answer Highlight Box -->
+            <div class="bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-6 sm:p-8 rounded-3xl mb-10 shadow-xl border border-accent/30">
+                <div class="flex items-center gap-3 text-accent text-xs font-bold uppercase tracking-widest mb-3">
+                    <i class="fas fa-bolt"></i> Quick Answer Summary
+                </div>
+                <h3 class="text-xl sm:text-2xl font-bold font-heading mb-4 text-white">Can Stretch Marks Be Removed?</h3>
+                <p class="text-white/90 text-sm sm:text-base font-light leading-relaxed mb-6">
+                    <strong>Direct answer:</strong> Stretch marks cannot be completely erased 100% because they are scars inside the deeper layer of your skin. However, modern clinic treatments can fade them by 60% to 85%, smooth out the dips in your skin, and blend the colour closer to your natural skin tone so they become much harder to see.
+                </p>
+                <div class="grid sm:grid-cols-3 gap-4 text-xs sm:text-sm border-t border-white/10 pt-4">
+                    <div class="bg-white/5 p-4 rounded-xl border border-white/5">
+                        <span class="text-accent font-semibold block mb-1">Early Red or Purple Marks:</span>
+                        <p class="text-white/80 font-light text-xs">Respond fastest because blood vessels are still active and healing is ongoing.</p>
+                    </div>
+                    <div class="bg-white/5 p-4 rounded-xl border border-white/5">
+                        <span class="text-accent font-semibold block mb-1">Older Silver or White Marks:</span>
+                        <p class="text-white/80 font-light text-xs">Need deeper collagen-building treatments like microneedling or laser.</p>
+                    </div>
+                    <div class="bg-white/5 p-4 rounded-xl border border-white/5">
+                        <span class="text-accent font-semibold block mb-1">Best Results:</span>
+                        <p class="text-white/80 font-light text-xs">Combining medical procedures over 3 to 6 sessions with sun protection.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Table of Contents -->
+            <div class="bg-surface-warm p-6 sm:p-8 rounded-2xl border border-brand/10 mb-10">
+                <h2 class="text-xl font-bold text-brand-deeper font-heading mb-4 flex items-center gap-2">
+                    <i class="fas fa-list-ul text-accent text-base"></i> Table of Contents
+                </h2>
+                <ul class="grid sm:grid-cols-2 gap-2.5 text-sm font-light text-gray-700">
+                    <li><a href="#what-are-stretch-marks" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> What Are Stretch Marks?</a></li>
+                    <li><a href="#why-do-stretch-marks-form" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> Why Do Stretch Marks Form?</a></li>
+                    <li><a href="#red-vs-white" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> Red vs White Stretch Marks</a></li>
+                    <li><a href="#can-they-be-removed" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> Can They Really Be Removed?</a></li>
+                    <li><a href="#clinical-treatments" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> Clinical Treatments That Work</a></li>
+                    <li><a href="#home-remedies-vs-clinic" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> Do Creams and Oils Work?</a></li>
+                    <li><a href="#darker-skin-safety" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> Treating Darker Skin Safely</a></li>
+                    <li><a href="#faqs" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> Frequently Asked Questions</a></li>
+                </ul>
+            </div>
+
+            <p class="text-lg leading-relaxed text-gray-700 mb-6 font-light">
+                Stretch marks are one of the most common skin concerns in the world. Almost everyone gets them at some point in life—on the tummy after pregnancy, on the thighs or hips during teenage growth, or on the arms and shoulders after building muscle or gaining weight quickly.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                If you have ever looked in the mirror and wondered whether those lines can actually go away, you are not alone. Many creams promise to erase them overnight, while social media is full of mixed advice. In reality, knowing how stretch marks form makes it much easier to understand what can truly fade them and what only wastes your money.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                Whether you are exploring <a href="https://refineskinandbody.com/stretch-marks" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">Stretch Marks Treatment in Delhi</a> or visiting a trusted <a href="https://refineskinandbody.com/" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">Skin Clinic in Kampala</a>, this simple guide explains everything you need to know in plain language.
+            </p>
+
+            <!-- Section 1 -->
+            <h2 id="what-are-stretch-marks" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">What Are Stretch Marks?</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                In medical terms, stretch marks are called <a href="https://en.wikipedia.org/wiki/Stretch_marks" target="_blank" rel="noopener noreferrer" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">striae distensae</a>. Simply put, they are thin lines or bands that appear when the middle layer of your skin—called the dermis—stretches faster than it can grow.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                Your skin gets its strength and bounce from two natural proteins: collagen and elastin fibres. When your body grows quickly, those supportive fibres can snap or tear slightly underneath the surface. The top layer of skin stays intact, while the deeper dermis heals with a thin, flat, or slightly sunken scar.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                They are completely harmless and do not cause any physical danger. However, because they change the texture and colour of the skin, many people look for ways to soften and fade them.
+            </p>
+
+            <!-- Section 2 -->
+            <h2 id="why-do-stretch-marks-form" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">Why Do Stretch Marks Form?</h2>
+            <p class="text-gray-700 leading-relaxed mb-5 font-light">
+                Stretch marks happen whenever skin elasticity is pushed beyond its limit in a short time. Common triggers include:
+            </p>
+            <ul class="space-y-3 mb-6 pl-2">
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Pregnancy: Post-pregnancy stretch marks commonly appear across the tummy, breasts, and hips during the second and third trimesters. If you are planning recovery after childbirth, you can also read about <a href="/blog/mommy-makeover-surgical-and-non-surgical-options-after-pregnancy" class="text-brand font-medium hover:text-accent underline underline-offset-2">post-pregnancy body options</a>.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Puberty growth spurts: Teenagers often get lines on the thighs, lower back, hips, or chest as their bodies grow rapidly.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Rapid weight gain or weight loss: Putting on weight quickly stretches the dermis, and losing weight can make existing lines more visible.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Gym and muscle growth: Fast muscle gain in the upper arms, chest, or shoulders can cause dermis tearing.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Steroid creams and medicines: Strong over-the-counter steroid creams (including hidden steroids in some skin-lightening creams) thin the skin and cause wide, dark stretch marks even without weight gain.</span>
+                </li>
+            </ul>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                Genetics also play a big role. If your parents or siblings have stretch marks, your skin is more likely to develop them too.
+            </p>
+
+            <!-- Section 3 -->
+            <h2 id="red-vs-white" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">Red vs White Stretch Marks: Why Age Matters</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                Doctors divide stretch marks into two main stages. Knowing which stage yours are in helps predict how well they will respond to treatment.
+            </p>
+            <div class="overflow-x-auto rounded-2xl shadow-md mb-10 border border-brand/10">
+                <table class="w-full text-sm text-left">
+                    <thead class="bg-gradient-to-r from-brand to-brand-deeper text-white">
+                        <tr>
+                            <th class="px-5 py-4 font-semibold">Feature</th>
+                            <th class="px-5 py-4 font-semibold">New Marks (Striae Rubrae)</th>
+                            <th class="px-5 py-4 font-semibold">Older Marks (Striae Albae)</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-brand/5">
+                        <tr class="bg-white hover:bg-brand-pale/40 transition-colors">
+                            <td class="px-5 py-4 font-semibold text-brand-deeper">Colour</td>
+                            <td class="px-5 py-4 text-gray-600">Pink, red, purple, or dark brown</td>
+                            <td class="px-5 py-4 text-gray-600">Faded white, silver, or pale grey</td>
+                        </tr>
+                        <tr class="bg-surface-warm hover:bg-brand-pale/40 transition-colors">
+                            <td class="px-5 py-4 font-semibold text-brand-deeper">How they feel</td>
+                            <td class="px-5 py-4 text-gray-600">Slightly raised, warm, or mildly itchy</td>
+                            <td class="px-5 py-4 text-gray-600">Flat, slightly sunken, and smooth or wrinkled</td>
+                        </tr>
+                        <tr class="bg-white hover:bg-brand-pale/40 transition-colors">
+                            <td class="px-5 py-4 font-semibold text-brand-deeper">Age</td>
+                            <td class="px-5 py-4 text-gray-600">Recent (under 6 to 12 months)</td>
+                            <td class="px-5 py-4 text-gray-600">Mature (over 1 year old)</td>
+                        </tr>
+                        <tr class="bg-surface-warm hover:bg-brand-pale/40 transition-colors">
+                            <td class="px-5 py-4 font-semibold text-brand-deeper">Treatment response</td>
+                            <td class="px-5 py-4 text-gray-600">Responds faster and fades more easily</td>
+                            <td class="px-5 py-4 text-gray-600">Needs deeper collagen-building treatments</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Section 4 -->
+            <h2 id="can-they-be-removed" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">Can They Really Be Removed? The Honest Answer</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                <strong>Direct answer:</strong> No clinic or cream can erase stretch marks 100% back to untouched skin. Because stretch marks are scars formed below the surface, they behave much like other scars on the body.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                However, &ldquo;cannot be erased completely&rdquo; does not mean nothing works. With the right medical care, stretch marks can be faded significantly—often by 60% to 85%—so they look smoother, narrower, and much closer to your surrounding skin tone.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                Think of stretch mark treatment like repairing a small tear in fabric: you want to tighten the weave, smooth the dip, and match the colour so the mark blends naturally into the background.
+            </p>
+
+            <!-- Section 5 -->
+            <h2 id="clinical-treatments" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-6 mt-10">Clinical Treatments That Actually Work</h2>
+            <p class="text-gray-700 leading-relaxed mb-8 font-light">
+                Effective treatment focuses on waking up your skin&rsquo;s repair system so it builds fresh collagen and elastin fibres inside the thinned area. At a qualified medical clinic, doctors choose from proven options depending on the age of your marks and your skin tone:
+            </p>
+
+            <div class="space-y-6 mb-10">
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="text-lg font-bold text-brand-deeper font-heading mb-2">1. Dermapen Microneedling</h3>
+                    <p class="text-gray-600 text-sm font-light leading-relaxed">
+                        Dermapen microneedling uses tiny, sterile needles to create controlled micro-channels across each stretch mark. This triggers natural wound healing, thickening the thinned dermis and smoothing sunken texture over 3 to 6 sessions. It is one of the safest, most effective treatments for brown and Black skin. Learn more about the <a href="/blog/what-is-the-best-age-for-microneedling" class="text-brand font-medium hover:text-accent underline underline-offset-2">best age for microneedling</a> and how sessions are spaced.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="text-lg font-bold text-brand-deeper font-heading mb-2">2. Platelet-Rich Plasma (PRP) Therapy</h3>
+                    <p class="text-gray-600 text-sm font-light leading-relaxed">
+                        Platelet-rich plasma is made from a small sample of your own blood, which is rich in natural growth factors. Doctors often pair platelet-rich plasma with microneedling so those growth factors travel deep into the stretch mark to speed up collagen repair and improve skin texture.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="text-lg font-bold text-brand-deeper font-heading mb-2">3. Fractional CO2 Laser &amp; Non-Ablative Lasers</h3>
+                    <p class="text-gray-600 text-sm font-light leading-relaxed">
+                        A fractional CO2 laser delivers tiny columns of light energy deep into the scar tissue to remodel old collagen and firm up crepey skin inside older marks. On darker skin tones, laser settings must be chosen carefully by an experienced doctor to avoid dark marks afterwards.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="text-lg font-bold text-brand-deeper font-heading mb-2">4. Medical Chemical Peels</h3>
+                    <p class="text-gray-600 text-sm font-light leading-relaxed">
+                        Controlled medical peels remove dull surface layers and gently stimulate cell turnover. They work best when combined with microneedling or prescription creams to help blend uneven colour.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="text-lg font-bold text-brand-deeper font-heading mb-2">5. Tummy Tuck (Abdominoplasty) for Lower-Belly Marks</h3>
+                    <p class="text-gray-600 text-sm font-light leading-relaxed">
+                        If your stretch marks sit below your belly button alongside loose, hanging skin after pregnancy or major weight loss, a surgical tummy tuck physically removes that lower-abdominal skin altogether.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Section 6 -->
+            <h2 id="home-remedies-vs-clinic" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">Do Creams, Shea Butter, and Oils Work?</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                <strong>Direct answer:</strong> Moisturisers like shea butter, cocoa butter, coconut oil, and bio-oil keep your skin soft and reduce itching while your tummy or hips are stretching, but they cannot repair torn collagen in the deep dermis once stretch marks have formed.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                The only home products with mild clinical evidence are prescription topical retinoids (such as tretinoin) used early on new red or purple marks. Even then, topical retinoids are not safe during pregnancy or breastfeeding and must be prescribed by a doctor.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                Also avoid harsh scrubs, lemon juice, or unlabelled &ldquo;whitening&rdquo; creams. Those products irritate the skin barrier and often leave darker marks behind without fixing the stretch marks at all.
+            </p>
+
+            <!-- Section 7 -->
+            <h2 id="darker-skin-safety" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">Treating Stretch Marks Safely on Darker Skin</h2>
+            <p class="text-gray-700 leading-relaxed mb-5 font-light">
+                Across Uganda, East Africa, and South Asia, most people have medium to deep brown skin (Fitzpatrick skin types IV to VI). Darker skin has more active pigment cells, which means any harsh burn or aggressive peel can trigger post-inflammatory hyperpigmentation—leaving dark patches around the treated area.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-5 font-light">
+                To keep your skin safe while fading stretch marks:
+            </p>
+            <ul class="space-y-3 mb-8 pl-2">
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Choose pigment-safe treatments first, such as Dermapen microneedling paired with growth factors and gentle skin barrier repair.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Tell your doctor if you have ever formed raised scars. If you are worried about raised scarring, read our guide on <a href="/blog/keloids-why-they-form-and-can-they-be-removed" class="text-brand font-medium hover:text-accent underline underline-offset-2">treating raised skin scars</a>.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Protect healing areas from strong sunlight using broad-spectrum sunscreen (SPF 30 or higher) and breathable clothing. Good habits for <a href="/blog/how-to-prevent-post-acne-dark-marks" class="text-brand font-medium hover:text-accent underline underline-offset-2">preventing dark skin marks</a> apply to healing stretch marks too.</span>
+                </li>
+            </ul>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                At Refine Skin &amp; Body Clinic in Kampala (Lugogo at Forest Mall, Kabalagala at Palm Village Mall, and Bukoto at UMC Victoria Hospital Annex) and Juba, Dr Chirag Kotecha tailors every scar and stretch mark plan to your exact skin tone so results look smooth and even.
+            </p>
+
+            <!-- Section 8: FAQs (8 FAQs) -->
+            <h2 id="faqs" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-8 mt-10">Frequently Asked Questions</h2>
+            <div class="space-y-5 mb-10">
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">Can stretch marks go away on their own?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Stretch marks fade naturally over time from bright red or purple to pale white or silver, making them less noticeable, but they rarely disappear completely without treatment.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">What is the fastest way to fade stretch marks?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Treating new red or purple marks early with Dermapen microneedling, platelet-rich plasma, or targeted laser therapy gives the fastest and clearest improvement.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">Can old white stretch marks be treated?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Yes. Older silver or white marks take more patience than fresh ones, but a course of microneedling with PRP or fractional CO2 laser can noticeably smooth their texture and narrow the lines.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">How many clinic sessions are usually needed?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Most people need 3 to 6 sessions spaced 4 to 6 weeks apart. Your skin builds new collagen slowly over several months, so results continue improving even after your final session.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">Does stretch mark treatment hurt?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> No. Clinics apply a strong numbing cream before microneedling or laser sessions, so most patients feel only mild warmth or light prickling.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">Is stretch mark treatment safe during pregnancy or breastfeeding?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Procedures like lasers, microneedling, and retinoid creams are usually postponed until after pregnancy and breastfeeding. During pregnancy, stick to gentle moisturisers to keep skin comfortable.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">Can weight loss or exercise remove stretch marks?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Exercise tones the muscles underneath and improves circulation, which helps skin look firmer, but neither exercise nor weight loss can repair torn dermis fibres or erase existing stretch marks.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">How much does stretch mark treatment cost?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Cost depends on the size of the area, how old the marks are, and how many sessions you need. A short consultation with a specialist gives you an exact treatment plan and price.
+                    </p>
+                </div>
+            </div>
+
+            <!-- The Bottom Line -->
+            <div class="bg-gradient-to-br from-brand-pale to-purple-50 border border-brand/15 rounded-2xl p-6 mb-10">
+                <h3 class="font-bold text-brand-deeper text-xl mb-3 font-heading">The Bottom Line</h3>
+                <p class="text-gray-700 font-light leading-relaxed">
+                    While stretch marks cannot be wiped away 100%, you do not have to settle for deep, noticeable lines. Modern medical treatments—especially Dermapen microneedling, PRP, and carefully selected lasers—can dramatically soften texture, restore firmness, and blend stretch marks into your natural skin tone. <strong>Book a consultation at Refine to get an honest plan tailored to your skin.</strong>
+                </p>
+            </div>
+
+            <hr class="my-10 border-brand/10" />
+
+            <!-- CTA Card -->
+            <div class="relative overflow-hidden bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-8 sm:p-12 rounded-3xl text-center shadow-2xl border border-accent/30 my-12">
+                <div class="absolute -top-24 -right-24 w-64 h-64 rounded-full bg-accent/10 blur-3xl pointer-events-none"></div>
+                <div class="absolute -bottom-24 -left-24 w-64 h-64 rounded-full bg-[#5a3ba8]/20 blur-3xl pointer-events-none"></div>
+
+                <div class="relative z-10">
+                    <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-accent/20 border border-accent/40 text-accent font-semibold text-xs tracking-widest uppercase mb-4">
+                        <i class="fas fa-sparkles text-accent"></i> Physician-Led Skin Rejuvenation
+                    </span>
+                    <h3 class="text-2xl sm:text-4xl font-display font-bold text-white mb-4">Smooth and Fade Stretch Marks Safely</h3>
+                    <p class="text-white/90 max-w-2xl mx-auto mb-8 font-light text-sm sm:text-base leading-relaxed">
+                        Get a personalised, pigment-safe stretch mark plan with <strong class="text-accent font-semibold">Dr. Chirag Kotecha</strong> at Refine Skin &amp; Body Clinic in Kampala or Juba.
+                    </p>
+                    <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                        <a href="/book-appointment" class="inline-flex items-center justify-center px-9 py-4 rounded-full bg-accent text-[#1a0f3c] font-bold text-sm tracking-wide uppercase hover:bg-white hover:text-brand-dark transition-all duration-300 shadow-xl hover:shadow-2xl hover:-translate-y-0.5">
+                            Book Your Consultation
+                        </a>
+                        <a href="/contact" class="inline-flex items-center justify-center px-8 py-4 rounded-full bg-white/10 text-white font-medium text-sm tracking-wide border border-white/20 hover:bg-white/20 transition-all duration-300">
+                            Speak to Our Specialists
+                        </a>
+                    </div>
+                </div>
+            </div>
+',
+    ],    // ----------------------------------------------------
     // ARTICLE: HOW MUCH WEIGHT CAN YOU LOSE WITH THE ALLURION BALLOON?
     // ----------------------------------------------------
     'how-much-weight-can-you-lose-with-the-allurion-balloon' => [
@@ -3769,315 +4106,6 @@ $articles = [
                     <h3 class="text-2xl sm:text-4xl font-display font-bold text-white mb-4">Soothe Itchy, Inflamed Skin This Dry Season</h3>
                     <p class="text-white/90 max-w-2xl mx-auto mb-8 font-light text-sm sm:text-base leading-relaxed">
                         You do not have to struggle through dry weather with uncomfortable, itchy skin. Schedule an expert consultation with our dermatology physicians at <strong class="text-accent font-semibold">Refine Skin &amp; Body Clinic</strong> in Kampala or Juba for a personalized eczema treatment and barrier repair plan.
-                    </p>
-                    <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
-                        <a href="/book-appointment" class="inline-flex items-center justify-center px-9 py-4 rounded-full bg-accent text-[#1a0f3c] font-bold text-sm tracking-wide uppercase hover:bg-white hover:text-brand-dark transition-all duration-300 shadow-xl hover:shadow-2xl hover:-translate-y-0.5">
-                            Book Your Consultation
-                        </a>
-                        <a href="/contact" class="inline-flex items-center justify-center px-8 py-4 rounded-full bg-white/10 text-white font-medium text-sm tracking-wide border border-white/20 hover:bg-white/20 transition-all duration-300">
-                            Speak to Our Specialists
-                        </a>
-                    </div>
-                </div>
-            </div>
-        ',
-    ],
-    // ----------------------------------------------------
-    // ARTICLE: CAN STRETCH MARKS BE REMOVED?
-    // ----------------------------------------------------
-    'can-stretch-marks-be-removed' => [
-        'slug' => 'can-stretch-marks-be-removed',
-        'title' => 'Can Stretch Marks Be Removed?',
-        'meta_title' => 'Can Stretch Marks Be Removed?',
-        'category' => 'Skin Rejuvenation & Scars',
-        'category_slug' => 'skin-rejuvenation',
-        'date' => '24 October, 2026',
-        'author' => 'Dr. Chirag Kotecha',
-        'author_role' => 'Aesthetic Physician, Refine Clinic',
-        'read_time' => '9 min',
-        'image' => '/assets/images/services/skincare_general/stretch_marks_treatment_1.png',
-        'excerpt' => 'Can stretch marks be removed completely? Discover the medical facts, the difference between red and white marks, advanced clinical solutions, and honest answers.',
-        'content' => '
-            <!-- AEO Direct Answer Highlight Box -->
-            <div class="bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-6 sm:p-8 rounded-3xl mb-10 shadow-xl border border-accent/30">
-                <div class="flex items-center gap-3 text-accent text-xs font-bold uppercase tracking-widest mb-3">
-                    <i class="fas fa-bolt"></i> Clinical Quick Answer Summary
-                </div>
-                <h3 class="text-xl sm:text-2xl font-bold font-heading mb-4 text-white">Can Stretch Marks Be Removed?</h3>
-                <p class="text-white/90 text-sm sm:text-base font-light leading-relaxed mb-6">
-                    <strong>Direct answer:</strong> No, stretch marks cannot be wiped away 100% without a trace because they are permanent tears in the deep dermal layer of the skin. However, modern medical aesthetic treatments can fade them by 60% to 90%, significantly smoothing indented texture, tightening loose skin, and restoring natural pigment so they become barely noticeable to the naked eye.
-                </p>
-                <div class="grid sm:grid-cols-3 gap-4 text-xs sm:text-sm border-t border-white/10 pt-4">
-                    <div class="bg-white/5 p-4 rounded-xl border border-white/5">
-                        <span class="text-accent font-semibold block mb-1">Early Red / Purple Marks:</span>
-                        <p class="text-white/80 font-light text-xs">High vascularity; highly responsive to microneedling and non-ablative lasers.</p>
-                    </div>
-                    <div class="bg-white/5 p-4 rounded-xl border border-white/5">
-                        <span class="text-accent font-semibold block mb-1">Mature White / Silver Marks:</span>
-                        <p class="text-white/80 font-light text-xs">Healed scar tissue; best remodeled with RF microneedling, fractional CO2, and PRP.</p>
-                    </div>
-                    <div class="bg-white/5 p-4 rounded-xl border border-white/5">
-                        <span class="text-accent font-semibold block mb-1">Realistic Improvement:</span>
-                        <p class="text-white/80 font-light text-xs">60% to 90% texture and color blending over 3 to 6 clinical sessions.</p>
-                    </div>
-                </div>
-            </div>
-
-            <p class="text-lg leading-relaxed text-gray-700 mb-6 font-light">
-                Almost everyone has looked in the mirror at some point and noticed narrow bands, stripes, or streaks running across their stomach, thighs, hips, breasts, buttocks, or upper arms. Whether they appeared after a sudden teenage growth spurt, pregnancy, intense gym training, or rapid weight fluctuations, stretch marks are one of the most common skin concerns shared across the world.
-            </p>
-
-            <p class="text-gray-700 leading-relaxed mb-6 font-light">
-                Because they are so common, they are also surrounded by endless claims from cosmetic brands selling miracle creams, oils, and lotions that promise to erase them within days. If you are wondering whether stretch marks can truly be removed, this comprehensive medical guide separates marketing hype from clinical reality. Below, we explain what causes these marks, why some are red while others are white, which professional treatments genuinely work, and how modern medical technology can help you achieve smooth, confident skin.
-            </p>
-
-            <hr class="my-10 border-brand/10" />
-
-            <h2 class="text-2xl sm:text-3xl font-display text-brand-deeper font-bold mt-10 mb-6 font-heading">What Exactly Are Stretch Marks?</h2>
-            <p class="text-gray-700 leading-relaxed mb-6 font-light">
-                To understand whether stretch marks can disappear, it helps to understand what they actually are beneath the surface. In dermatology, stretch marks are clinically referred to as <a href="https://en.wikipedia.org/wiki/Striae_distensae" target="_blank" rel="noopener noreferrer" class="text-brand font-semibold hover:text-accent transition-colors underline decoration-accent/40 underline-offset-4">striae distensae</a>. Your skin is composed of three primary anatomical layers: the superficial epidermis, the structural dermis, and the deeper subcutaneous hypodermis.
-            </p>
-            <p class="text-gray-700 leading-relaxed mb-6 font-light">
-                The dermis contains a rich, interwoven mesh of collagen and elastin fibers. Collagen gives your skin structural strength and firmness, while elastin provides elasticity, allowing your skin to expand and bounce back smoothly during everyday physical motion.
-            </p>
-            <p class="text-gray-700 leading-relaxed mb-8 font-light">
-                However, when your body expands faster than your skin can manufacture new cells, the connective scaffolding in the dermis is placed under extreme mechanical tension. When that tension exceeds the skin natural elastic threshold, the collagen and elastin fibers rupture internally. As the dermal layer pulls apart, the overlying epidermis thins out over the tear. What you observe on the surface as a stretch mark is essentially an internal dermal scar showing through thin skin.
-            </p>
-
-            <h2 class="text-2xl sm:text-3xl font-display text-brand-deeper font-bold mt-10 mb-6 font-heading">Why Do Stretch Marks Form? Common Triggers</h2>
-            <p class="text-gray-700 leading-relaxed mb-6 font-light">
-                Stretch marks do not occur due to poor hygiene or neglected skincare. They happen whenever the body undergoes rapid physical transformation or hormonal changes that weaken skin elasticity. Common causes include:
-            </p>
-            <ul class="space-y-4 mb-8 text-gray-700 font-light">
-                <li class="flex items-start gap-3">
-                    <i class="fas fa-check-circle text-accent mt-1 flex-shrink-0"></i>
-                    <span><strong>Puberty and Growth Spurts:</strong> Rapid bone elongation and muscle growth during teenage years frequently cause horizontal bands across the lower back, hips, thighs, and knees.</span>
-                </li>
-                <li class="flex items-start gap-3">
-                    <i class="fas fa-check-circle text-accent mt-1 flex-shrink-0"></i>
-                    <span><strong>Pregnancy Stretch Marks:</strong> Over 80% of pregnant women develop marks across the abdomen, hips, and breasts due to mechanical stretching paired with high estrogen and relaxin levels, which soften pelvic ligaments and dermal proteins.</span>
-                </li>
-                <li class="flex items-start gap-3">
-                    <i class="fas fa-check-circle text-accent mt-1 flex-shrink-0"></i>
-                    <span><strong>Rapid Weight Gain or Loss:</strong> Sudden weight gain stretches the skin rapidly, while subsequent weight loss leaves behind visible lines where skin laxity has increased.</span>
-                </li>
-                <li class="flex items-start gap-3">
-                    <i class="fas fa-check-circle text-accent mt-1 flex-shrink-0"></i>
-                    <span><strong>Intense Bodybuilding and Weightlifting:</strong> Rapid muscle hypertrophy stretches the skin over biceps, shoulders, and chest muscles.</span>
-                </li>
-                <li class="flex items-start gap-3">
-                    <i class="fas fa-check-circle text-accent mt-1 flex-shrink-0"></i>
-                    <span><strong>Hormonal Imbalances & Corticosteroids:</strong> Elevated cortisol levels from stress, medical conditions, or long-term topical steroid creams inhibit fibroblasts from synthesizing collagen, making skin fragile and prone to tearing.</span>
-                </li>
-            </ul>
-
-            <h2 class="text-2xl sm:text-3xl font-display text-brand-deeper font-bold mt-10 mb-6 font-heading">Red vs. White Stretch Marks: Why Timing Determines Your Results</h2>
-            <p class="text-gray-700 leading-relaxed mb-6 font-light">
-                Not all stretch marks look or behave the same. Their age, color, and microscopic structure dramatically influence how well they respond to clinical care.
-            </p>
-
-            <div class="overflow-x-auto mb-8">
-                <table class="w-full text-left border-collapse border border-gray-200 rounded-2xl overflow-hidden shadow-sm">
-                    <thead>
-                        <tr class="bg-brand text-white text-xs sm:text-sm font-heading">
-                            <th class="p-4 border border-brand/20">Stage & Characteristic</th>
-                            <th class="p-4 border border-brand/20">Early Stage: Red / Purple Marks</th>
-                            <th class="p-4 border border-brand/20">Mature Stage: White / Silver Marks</th>
-                        </tr>
-                    </thead>
-                    <tbody class="text-xs sm:text-sm text-gray-700 divide-y divide-gray-200 font-light">
-                        <tr class="hover:bg-gray-50">
-                            <td class="p-4 font-semibold text-brand-deeper">Medical Name</td>
-                            <td class="p-4">Striae rubrae</td>
-                            <td class="p-4">Striae albae</td>
-                        </tr>
-                        <tr class="hover:bg-gray-50">
-                            <td class="p-4 font-semibold text-brand-deeper">Visual Appearance</td>
-                            <td class="p-4">Bright red, pink, purplish, or violaceous</td>
-                            <td class="p-4">Pale white, pearlescent silver, or light tan</td>
-                        </tr>
-                        <tr class="hover:bg-gray-50">
-                            <td class="p-4 font-semibold text-brand-deeper">Microscopic State</td>
-                            <td class="p-4">Active inflammation, dilated capillaries, fresh micro-tears</td>
-                            <td class="p-4">Avascular scar tissue, collapsed blood supply, lost pigment</td>
-                        </tr>
-                        <tr class="hover:bg-gray-50">
-                            <td class="p-4 font-semibold text-brand-deeper">Skin Texture</td>
-                            <td class="p-4">Flat or slightly raised, often itchy</td>
-                            <td class="p-4">Indented, depressed, crepey, or crinkled</td>
-                        </tr>
-                        <tr class="hover:bg-gray-50">
-                            <td class="p-4 font-semibold text-brand-deeper">Clinical Responsiveness</td>
-                            <td class="p-4 text-emerald-600 font-medium">Highest response rate; quickest to fade</td>
-                            <td class="p-4 text-amber-600 font-medium">Requires deeper remodeling & repigmentation</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
-
-            <p class="text-gray-700 leading-relaxed mb-6 font-light">
-                When a stretch mark first forms as striae rubrae, blood vessels beneath the torn dermis dilate as part of your body initial inflammatory healing response. During this active vascular phase, the tissue is still alive with cellular activity, making it far more receptive to treatment. Just as it is vital to <a href="/blog/how-to-prevent-post-acne-dark-marks" class="text-brand font-semibold hover:text-accent transition-colors underline decoration-accent/40 underline-offset-4">prevent post acne marks</a> during early inflammation, treating red stretch marks early produces the fastest and most dramatic clearance.
-            </p>
-            <p class="text-gray-700 leading-relaxed mb-8 font-light">
-                Over months and years, the initial inflammation subsides into striae albae. The dilated blood vessels constrict and recede, leaving behind an avascular band of mature scar tissue. Melanin-producing cells in the area often shut down, giving mature marks their signature chalky white or silvery look. While older white marks are much more stubborn, they can still be significantly remodeled.
-            </p>
-
-            <h2 class="text-2xl sm:text-3xl font-display text-brand-deeper font-bold mt-10 mb-6 font-heading">Can Stretch Marks Ever Be Removed Completely?</h2>
-            <p class="text-gray-700 leading-relaxed mb-6 font-light">
-                Let us address the honest clinical truth: <strong>no non-surgical treatment can erase mature stretch marks 100%.</strong>
-            </p>
-            <p class="text-gray-700 leading-relaxed mb-6 font-light">
-                Because a stretch mark represents a permanent physical break in the dermal architecture—identical in structure to an atrophic scar—the original cellular structure cannot be restored to its pre-stretch state without surgically cutting the damaged skin away (such as via an abdominoplasty or tummy tuck).
-            </p>
-            <p class="text-gray-700 leading-relaxed mb-8 font-light">
-                However, <strong>there is a massive difference between cannot be erased 100% and cannot be fixed.</strong> With modern aesthetic technology, you do not need 100% eradication to achieve skin that looks smooth, even, and natural. By using targeted clinical protocols, aesthetic doctors can thicken the thinned epidermis so the valley-like depression fills in flush with healthy skin, re-knit broken collagen and elastin cross-links, and restore natural melanin color to pale stripes. In practical terms, a successful clinical protocol typically delivers <strong>60% to 90% visible improvement</strong>, making the marks virtually invisible in everyday lighting and swimwear.
-            </p>
-
-            <h2 class="text-2xl sm:text-3xl font-display text-brand-deeper font-bold mt-10 mb-6 font-heading">Proven Clinical Treatments for Stretch Marks</h2>
-            <p class="text-gray-700 leading-relaxed mb-6 font-light">
-                If over-the-counter moisturizers cannot penetrate deep enough to remodel scar tissue, what actually works? Clinical aesthetic medicine relies on controlled cellular stimulation to force your body to build healthy new dermis. For patients seeking effective <a href="https://refineskinandbody.com/stretch-marks" class="text-brand font-semibold hover:text-accent transition-colors underline decoration-accent/40 underline-offset-4">Stretch Marks Treatment in Kampala</a>, a customized, multi-modality approach tailored to your specific skin tone and scar depth delivers the most reliable results.
-            </p>
-
-            <h3 class="text-xl sm:text-2xl font-bold font-heading mb-3 text-brand-deeper">1. Medical Microneedling (Collagen Induction Therapy)</h3>
-            <p class="text-gray-700 leading-relaxed mb-6 font-light">
-                Medical microneedling uses precision surgical-grade micro-needles to create thousands of controlled microscopic punctures into the dermis. This controlled micro-trauma triggers a powerful wound-healing cascade without burning or removing the epidermis. Fibroblasts immediately migrate to the micro-channels, synthesizing fresh, unorganized collagen into organized collagen fibers. Over a series of sessions, the sunken surface of the stretch mark rises, skin density thickens, and the crepey texture becomes remarkably smooth. Microneedling is exceptionally safe for darker skin types because it does not deliver heat that could cause post-inflammatory hyperpigmentation.
-            </p>
-
-            <h3 class="text-xl sm:text-2xl font-bold font-heading mb-3 text-brand-deeper">2. Radiofrequency (RF) Microneedling</h3>
-            <p class="text-gray-700 leading-relaxed mb-6 font-light">
-                RF microneedling elevates standard microneedling by releasing concentrated radiofrequency heat energy directly at the needle tips deep inside the dermis. While mechanical puncture breaks apart rigid scar bands, thermal energy causes immediate contraction of loose fibers and stimulates long-term neocollagenesis. This dual action tightens lax skin around stretch marks while lifting depressed lines.
-            </p>
-
-            <h3 class="text-xl sm:text-2xl font-bold font-heading mb-3 text-brand-deeper">3. Fractional Laser Skin Resurfacing</h3>
-            <p class="text-gray-700 leading-relaxed mb-6 font-light">
-                Fractional lasers emit micro-beams of light that penetrate columns of the dermis while leaving intervening tissue untouched. Non-ablative fractional lasers heat the dermis without peeling the surface, making them well-suited for early vascular marks and melanin-rich skin. Ablative fractional lasers, such as fractionated CO2, vaporize tiny columns of damaged scar tissue, forcing total cellular regeneration. Much like treating deep pitted skin using targeted <a href="/blog/acne-scars-treatment-options-that-really-work" class="text-brand font-semibold hover:text-accent transition-colors underline decoration-accent/40 underline-offset-4">acne scar treatment options</a>, fractional energy softens rigid scar borders so they blend seamlessly into surrounding skin.
-            </p>
-
-            <h3 class="text-xl sm:text-2xl font-bold font-heading mb-3 text-brand-deeper">4. Chemical Peels & Medical Exfoliation</h3>
-            <p class="text-gray-700 leading-relaxed mb-6 font-light">
-                Medium-depth chemical peels formulated with trichloroacetic acid (TCA), glycolic acid, or retinoic acid accelerate epidermal turnover and encourage mild dermal remodeling. While chemical peels alone cannot resolve deep dermal gouges, they are outstanding for smoothing surface roughness and fading dark borders around hyperpigmented marks. You can discover more about <a href="/blog/what-does-chemical-peel-do" class="text-brand font-semibold hover:text-accent transition-colors underline decoration-accent/40 underline-offset-4">how chemical peels work</a> to understand how superficial exfoliation supports deep skin renewal.
-            </p>
-
-            <h3 class="text-xl sm:text-2xl font-bold font-heading mb-3 text-brand-deeper">5. Platelet-Rich Plasma (PRP) Therapy</h3>
-            <p class="text-gray-700 leading-relaxed mb-8 font-light">
-                Often combined with microneedling or fractional laser resurfacing, PRP involves extracting a small vial of your own blood, concentrating the platelets in a centrifuge, and applying the growth-factor-rich plasma directly into the micro-channels. Growth factors stimulate cell division, accelerate vascular regeneration, and dramatically boost healing speed, turning stubborn mature marks into active remodeling zones.
-            </p>
-
-            <h2 class="text-2xl sm:text-3xl font-display text-brand-deeper font-bold mt-10 mb-6 font-heading">Why Home Remedies and Creams Fall Short</h2>
-            <p class="text-gray-700 leading-relaxed mb-6 font-light">
-                Walk down any beauty aisle and you will find shelves stocked with cocoa butter, shea butter, almond oil, coconut oil, and vitamin E serums promising to erase stretch marks in 14 days. Do these products actually work?
-            </p>
-            <p class="text-gray-700 leading-relaxed mb-6 font-light">
-                Quality plant butters and oils are wonderful moisturizers. They hydrate the stratum corneum (the top layer of your epidermis), improve surface softness, relieve itching, and make skin feel supple. However, moisturizers cannot cross the basement membrane in concentrations high enough to reconstruct snapped collagen bundles in the deep reticular dermis. Applying cocoa butter to a deep stretch mark is like putting lotion over a torn piece of leather—it conditions the surface, but it cannot re-stitch the tear underneath.
-            </p>
-            <p class="text-gray-700 leading-relaxed mb-8 font-light">
-                The only topical ingredient backed by rigorous clinical data is prescription tretinoin (retinoid). When applied consistently to fresh, red stretch marks under medical guidance, retinoids can boost collagen synthesis and noticeably shrink scar width. However, retinoids are strictly contraindicated during pregnancy and breastfeeding and have minimal effect on older, white marks.
-            </p>
-
-            <h2 class="text-2xl sm:text-3xl font-display text-brand-deeper font-bold mt-10 mb-6 font-heading">Supporting Your Skin From the Inside: Prevention & Lifestyle</h2>
-            <p class="text-gray-700 leading-relaxed mb-6 font-light">
-                While genetics and hormones dictate how elastic your skin naturally is, lifestyle choices play an essential supportive role in maintaining dermal integrity:
-            </p>
-            <ul class="space-y-4 mb-8 text-gray-700 font-light">
-                <li class="flex items-start gap-3">
-                    <i class="fas fa-check-circle text-accent mt-1 flex-shrink-0"></i>
-                    <span><strong>Steady, Gradual Body Changes:</strong> If you are actively bulking in the gym or pursuing weight loss, aim for steady, gradual shifts rather than drastic drops or spikes. To understand how targeted body shaping differs from systemic weight loss, explore our guide on <a href="/blog/body-contouring-vs-weight-loss-whats-the-difference" class="text-brand font-semibold hover:text-accent transition-colors underline decoration-accent/40 underline-offset-4">body contouring vs weight loss</a>.</span>
-                </li>
-                <li class="flex items-start gap-3">
-                    <i class="fas fa-check-circle text-accent mt-1 flex-shrink-0"></i>
-                    <span><strong>Nutritional Fuel for Collagen:</strong> Your fibroblasts require specific nutritional building blocks to assemble collagen helices. Make sure your diet includes adequate lean protein, vitamin C (essential for collagen synthesis), zinc, and omega-3 fatty acids.</span>
-                </li>
-                <li class="flex items-start gap-3">
-                    <i class="fas fa-check-circle text-accent mt-1 flex-shrink-0"></i>
-                    <span><strong>Consistent Hydration:</strong> Dehydrated skin has lower turgor and tears much more easily under stress. Drink 2 to 3 liters of clean water daily.</span>
-                </li>
-                <li class="flex items-start gap-3">
-                    <i class="fas fa-check-circle text-accent mt-1 flex-shrink-0"></i>
-                    <span><strong>Dedicated Daily Body Care:</strong> Incorporating a <a href="/blog/daily-skincare-routine-what-every-client-should-know" class="text-brand font-semibold hover:text-accent transition-colors underline decoration-accent/40 underline-offset-4">healthy daily skincare routine</a> that includes gentle body cleansing, regular barrier hydration, and broad-spectrum sun protection prevents UV rays from breaking down your existing collagen reserves.</span>
-                </li>
-            </ul>
-
-            <p class="text-gray-700 leading-relaxed mb-8 font-light">
-                For patients seeking clinical evaluation, personalized guidance, and state-of-the-art technology, consulting the dedicated medical team at <a href="https://refineskinandbody.com/" class="text-brand font-semibold hover:text-accent transition-colors underline decoration-accent/40 underline-offset-4">Refine Skin & Body Clinic</a> ensures you receive an honest, evidence-based roadmap tailored precisely to your skin goals.
-            </p>
-
-            <hr class="my-10 border-brand/10" />
-
-            <h2 class="text-2xl sm:text-3xl font-display text-brand-deeper font-bold mt-10 mb-8 font-heading">Frequently Asked Questions</h2>
-
-            <div class="space-y-6 mb-12">
-                <div class="bg-gray-50 border border-gray-200/80 rounded-2xl p-6 transition-all hover:border-brand/30">
-                    <h3 class="text-lg font-bold font-heading text-brand-deeper mb-2">1. Can stretch marks disappear entirely on their own without treatment?</h3>
-                    <p class="text-gray-700 font-light leading-relaxed">
-                        No, mature stretch marks do not disappear completely on their own. Because they are permanent structural tears in the dermal layer of your skin, the body treats them as healed scar tissue. Over several years, early red or purple marks will naturally fade to a lighter, silvery-white color, but the indented texture and compromised skin elasticity will remain unless medically stimulated.
-                    </p>
-                </div>
-
-                <div class="bg-gray-50 border border-gray-200/80 rounded-2xl p-6 transition-all hover:border-brand/30">
-                    <h3 class="text-lg font-bold font-heading text-brand-deeper mb-2">2. Does losing weight get rid of existing stretch marks?</h3>
-                    <p class="text-gray-700 font-light leading-relaxed">
-                        Losing weight does not remove stretch marks, and in some cases, it can make them appear more noticeable. Stretch marks form when skin is stretched; once the dermal tear occurs, shrinking the underlying fat layer does not erase the scar. In fact, if weight loss occurs rapidly, skin laxity can cause the marks to look more wrinkled or bunched together. Combining healthy weight management with skin-tightening treatments like RF microneedling provides the best aesthetic outcome.
-                    </p>
-                </div>
-
-                <div class="bg-gray-50 border border-gray-200/80 rounded-2xl p-6 transition-all hover:border-brand/30">
-                    <h3 class="text-lg font-bold font-heading text-brand-deeper mb-2">3. How many clinical treatment sessions will I need to see real results?</h3>
-                    <p class="text-gray-700 font-light leading-relaxed">
-                        Most patients require between 3 and 6 sessions spaced 4 to 6 weeks apart. Collagen remodeling is a biological process that unfolds gradually over several months. You will typically notice improved skin firmness and texture after your second session, with peak improvements continuing to build for up to 6 months after your final clinical appointment.
-                    </p>
-                </div>
-
-                <div class="bg-gray-50 border border-gray-200/80 rounded-2xl p-6 transition-all hover:border-brand/30">
-                    <h3 class="text-lg font-bold font-heading text-brand-deeper mb-2">4. Are medical stretch mark treatments painful?</h3>
-                    <p class="text-gray-700 font-light leading-relaxed">
-                        Treatments are generally very comfortable and well-tolerated. Before procedures such as medical microneedling, RF microneedling, or fractional laser resurfacing, a high-strength topical anesthetic numbing cream is applied to the treatment area for 30 to 45 minutes. Most clients report feeling mild vibration, gentle prickling, or localized warmth rather than sharp discomfort.
-                    </p>
-                </div>
-
-                <div class="bg-gray-50 border border-gray-200/80 rounded-2xl p-6 transition-all hover:border-brand/30">
-                    <h3 class="text-lg font-bold font-heading text-brand-deeper mb-2">5. Can stretch mark treatments be safely performed on darker skin tones?</h3>
-                    <p class="text-gray-700 font-light leading-relaxed">
-                        Yes, but choosing the right technology and experienced provider is essential. Melanin-rich skin is more prone to post-inflammatory hyperpigmentation if treated with aggressive, high-heat devices. Non-thermal modalities like medical microneedling, conservative radiofrequency, and specialized low-fluence lasers are exceptionally safe and effective for Fitzpatrick skin types IV through VI when performed by medical aesthetic doctors.
-                    </p>
-                </div>
-
-                <div class="bg-gray-50 border border-gray-200/80 rounded-2xl p-6 transition-all hover:border-brand/30">
-                    <h3 class="text-lg font-bold font-heading text-brand-deeper mb-2">6. When is the ideal time to start treating stretch marks?</h3>
-                    <p class="text-gray-700 font-light leading-relaxed">
-                        The absolute best time to start treatment is when marks are fresh, red, pink, or purple (striae rubrae). While blood vessels are still active and localized inflammation is present, the scar tissue is soft and highly responsive to therapy. Treating marks in their first 3 to 12 months allows for significantly faster clearance and fewer sessions than treating older, silvery-white marks.
-                    </p>
-                </div>
-
-                <div class="bg-gray-50 border border-gray-200/80 rounded-2xl p-6 transition-all hover:border-brand/30">
-                    <h3 class="text-lg font-bold font-heading text-brand-deeper mb-2">7. Does drinking water or taking collagen powders heal stretch marks?</h3>
-                    <p class="text-gray-700 font-light leading-relaxed">
-                        Hydration and collagen supplements support overall skin vitality, but they cannot erase existing dermal tears. Drinking plenty of water keeps skin supple and less vulnerable to future tears, while hydrolyzed collagen peptides supply amino acids that nourish healing tissue. However, systemic supplements cannot specifically target or repair an established localized scar band in your dermis.
-                    </p>
-                </div>
-
-                <div class="bg-gray-50 border border-gray-200/80 rounded-2xl p-6 transition-all hover:border-brand/30">
-                    <h3 class="text-lg font-bold font-heading text-brand-deeper mb-2">8. How soon after pregnancy can a new mother start stretch mark treatments?</h3>
-                    <p class="text-gray-700 font-light leading-relaxed">
-                        New mothers can typically begin non-invasive clinical treatments 6 to 12 weeks after childbirth, provided they have fully healed. If you had a caesarean section, complete incision healing must be verified first. If you are actively breastfeeding, oral medications and topical retinoids must be avoided, but gentle mechanical microneedling and non-invasive laser sessions are completely safe options.
-                    </p>
-                </div>
-            </div>
-
-            <hr class="my-10 border-brand/10" />
-
-            <!-- CTA Card with Corrected Premium Color Combination -->
-            <div class="relative overflow-hidden bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-8 sm:p-12 rounded-3xl text-center shadow-2xl border border-accent/30 my-12">
-                <!-- Subtle Background Glows -->
-                <div class="absolute -top-24 -right-24 w-64 h-64 rounded-full bg-accent/10 blur-3xl pointer-events-none"></div>
-                <div class="absolute -bottom-24 -left-24 w-64 h-64 rounded-full bg-[#5a3ba8]/20 blur-3xl pointer-events-none"></div>
-
-                <div class="relative z-10">
-                    <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-accent/20 border border-accent/40 text-accent font-semibold text-xs tracking-widest uppercase mb-4">
-                        <i class="fas fa-sparkles text-accent"></i> Personalised Aesthetic Care
-                    </span>
-                    <h3 class="text-2xl sm:text-4xl font-display font-bold text-white mb-4">Restore Smooth, Resilient Skin Today</h3>
-                    <p class="text-white/90 max-w-2xl mx-auto mb-8 font-light text-sm sm:text-base leading-relaxed">
-                        You do not have to accept deep stretch marks or crepey skin as permanent fixtures. Schedule a confidential consultation with our medical doctors at <strong class="text-accent font-semibold">Refine Skin &amp; Body Clinic</strong> in Kampala or Juba to begin your personalised scar remodeling plan.
                     </p>
                     <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
                         <a href="/book-appointment" class="inline-flex items-center justify-center px-9 py-4 rounded-full bg-accent text-[#1a0f3c] font-bold text-sm tracking-wide uppercase hover:bg-white hover:text-brand-dark transition-all duration-300 shadow-xl hover:shadow-2xl hover:-translate-y-0.5">
