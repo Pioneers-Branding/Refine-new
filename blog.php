@@ -22,6 +22,339 @@ if ($slug === 'iv-drip-therapy-explained-myers-cocktail-and-nad') {
 // Complete Articles Dataset
 $articles = [
     // ----------------------------------------------------
+    // ARTICLE: HOW DO YOU GET RID OF DARK CIRCLES UNDER THE EYES?
+    // ----------------------------------------------------
+    'how-do-you-get-rid-of-dark-circles-under-the-eyes' => [
+        'slug'          => 'how-do-you-get-rid-of-dark-circles-under-the-eyes',
+        'title'         => 'How Do You Get Rid of Dark Circles Under the Eyes?',
+        'meta_title'    => 'How Do You Get Rid of Dark Circles Under the Eyes?',
+        'category'      => 'Skin Rejuvenation & Scars',
+        'category_slug' => 'skin-rejuvenation',
+        'date'          => '6 December, 2026',
+        'author'        => 'Dr. Chirag Kotecha',
+        'author_role'   => 'Aesthetic Physician & Medical Director, Refine Clinic',
+        'read_time'     => '8 min',
+        'image'         => '/assets/imagesfromsite/dark-circles-african-hero.jpg',
+        'excerpt'       => 'How do you get rid of dark circles under the eyes? Learn the 3 main types, simple home care, pigment-safe clinic treatments like PRP and tear trough filler, and FAQs.',
+        'content'       => '
+            <!-- AEO Direct Answer Highlight Box -->
+            <div class="bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-6 sm:p-8 rounded-3xl mb-10 shadow-xl border border-accent/30">
+                <div class="flex items-center gap-3 text-accent text-xs font-bold uppercase tracking-widest mb-3">
+                    <i class="fas fa-bolt"></i> Quick Answer Summary
+                </div>
+                <h3 class="text-xl sm:text-2xl font-bold font-heading mb-4 text-white">How Do You Get Rid of Dark Circles Under the Eyes?</h3>
+                <p class="text-white/90 text-sm sm:text-base font-light leading-relaxed mb-6">
+                    <strong>Direct answer:</strong> You get rid of dark circles by treating the exact cause behind them. Brown or black pigment needs daily sunscreen and brightening creams or gentle chemical peels; sunken shadows need hyaluronic acid under-eye filler; and visible blood vessels or puffiness respond to cold compresses, caffeine eye creams, better sleep, and allergy control.
+                </p>
+                <div class="grid sm:grid-cols-3 gap-4 text-xs sm:text-sm border-t border-white/10 pt-4">
+                    <div class="bg-white/5 p-4 rounded-xl border border-white/5">
+                        <span class="text-accent font-semibold block mb-1">Pigment Dark Circles:</span>
+                        <p class="text-white/80 font-light text-xs">Common in brown and Black skin; treated with SPF, vitamin C, and gentle peels.</p>
+                    </div>
+                    <div class="bg-white/5 p-4 rounded-xl border border-white/5">
+                        <span class="text-accent font-semibold block mb-1">Hollow Tear Troughs:</span>
+                        <p class="text-white/80 font-light text-xs">Shadows from lost volume under the eyes; smoothed with dermal filler or PRP.</p>
+                    </div>
+                    <div class="bg-white/5 p-4 rounded-xl border border-white/5">
+                        <span class="text-accent font-semibold block mb-1">Puffiness &amp; Allergies:</span>
+                        <p class="text-white/80 font-light text-xs">Often linked to poor sleep, eye rubbing, or sinus allergies.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Table of Contents -->
+            <div class="bg-surface-warm p-6 sm:p-8 rounded-2xl border border-brand/10 mb-10">
+                <h2 class="text-xl font-bold text-brand-deeper font-heading mb-4 flex items-center gap-2">
+                    <i class="fas fa-list-ul text-accent text-base"></i> Table of Contents
+                </h2>
+                <ul class="grid sm:grid-cols-2 gap-2.5 text-sm font-light text-gray-700">
+                    <li><a href="#what-causes-dark-circles" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> What Causes Dark Circles Under the Eyes?</a></li>
+                    <li><a href="#types-of-dark-circles" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> The 3 Main Types of Dark Circles</a></li>
+                    <li><a href="#at-home-care" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> Simple At-Home Steps That Help</a></li>
+                    <li><a href="#clinic-treatments" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> Medical Treatments That Actually Work</a></li>
+                    <li><a href="#darker-skin-care" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> Why Dark Circles Look Different on Darker Skin</a></li>
+                    <li><a href="#what-to-avoid" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> Habits and Creams to Avoid</a></li>
+                    <li><a href="#when-to-see-a-doctor" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> When to Visit a Specialist</a></li>
+                    <li><a href="#faqs" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> Frequently Asked Questions</a></li>
+                </ul>
+            </div>
+
+            <p class="text-lg leading-relaxed text-gray-700 mb-6 font-light">
+                Waking up with dark circles under your eyes can make you look tired, stressed, or older than you feel—even when you slept well the night before. For many people, concealer only hides the shadow for a few hours before it settles into fine lines.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                The biggest mistake people make is buying random eye creams without knowing why their under-eye area looks dark in the first place. A cream made for puffiness will not fix a deep hollow, and sleeping longer will not clear inherited pigment.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                At <a href="https://refineskinandbody.com/" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">Refine Skin &amp; Body Clinic</a>, a leading <a href="https://refineskinandbody.com/" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">Skin Clinic in Uganda</a>, our doctors look closely at your skin, volume, and lifestyle before recommending a plan. This guide explains the real causes of dark circles and the simplest, safest ways to brighten your under-eye area.
+            </p>
+
+            <!-- Section 1 -->
+            <h2 id="what-causes-dark-circles" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">What Causes Dark Circles Under the Eyes?</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                Medically known as <a href="https://en.wikipedia.org/wiki/Periorbital_dark_circles" target="_blank" rel="noopener noreferrer" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">periorbital dark circles</a>, darkness under the eyes happens because the skin around your eyelids is the thinnest skin on your entire body. Because thin under-eye skin is so delicate, even small changes in pigment, blood flow, or facial fat show up quickly.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-5 font-light">Common everyday causes include:</p>
+            <ul class="space-y-3 mb-10 pl-2">
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Genetics and family traits: Some people naturally inherit darker periorbital hyperpigmentation or deeper eye sockets from their parents.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Sun exposure: Strong equatorial sunlight increases melanin production under the eyes, deepening brown shadows over time.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Allergies and eye rubbing: Seasonal dust, sinus congestion, and allergic shiners make blood vessels swell and cause people to rub their eyes, which creates post-inflammatory hyperpigmentation.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Ageing and volume loss: As we get older, fat pads and collagen under the eyes shrink, creating under-eye hollowing that casts a dark shadow.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Lack of sleep and dehydration: Poor rest makes skin look paler and duller, making dark blood vessels beneath the surface stand out more clearly.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Iron deficiency or thyroid issues: Low iron reduces oxygen delivery to tissues and can leave the under-eye area looking tired and shadowed.</span>
+                </li>
+            </ul>
+
+            <!-- Section 2 -->
+            <h2 id="types-of-dark-circles" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">The 3 Main Types of Dark Circles</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                You can often tell which type of dark circle you have using a quick mirror check in natural daylight. Gently pull the skin under your eye sideways: if the colour stays brown, it is pigment; if the shadow disappears when you tilt your head up toward a light, it is a hollow shadow.
+            </p>
+            <div class="overflow-x-auto rounded-2xl shadow-md mb-10 border border-brand/10">
+                <table class="w-full text-sm text-left">
+                    <thead class="bg-gradient-to-r from-brand to-brand-deeper text-white">
+                        <tr>
+                            <th class="px-5 py-4 font-semibold">Type</th>
+                            <th class="px-5 py-4 font-semibold">How It Looks</th>
+                            <th class="px-5 py-4 font-semibold">Best Approach</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-brand/5">
+                        <tr class="bg-white hover:bg-brand-pale/40 transition-colors">
+                            <td class="px-5 py-4 font-semibold text-brand-deeper">Pigmented (Brown or Black)</td>
+                            <td class="px-5 py-4 text-gray-600">Even brown or dark grey tone under both eyes</td>
+                            <td class="px-5 py-4 text-gray-600">Sunscreen, brightening serums, gentle chemical peels</td>
+                        </tr>
+                        <tr class="bg-surface-warm hover:bg-brand-pale/40 transition-colors">
+                            <td class="px-5 py-4 font-semibold text-brand-deeper">Vascular (Bluish or Purplish)</td>
+                            <td class="px-5 py-4 text-gray-600">Blue, purple, or dusky tint with morning puffiness</td>
+                            <td class="px-5 py-4 text-gray-600">Cold compresses, caffeine eye gel, allergy treatment, sleep</td>
+                        </tr>
+                        <tr class="bg-white hover:bg-brand-pale/40 transition-colors">
+                            <td class="px-5 py-4 font-semibold text-brand-deeper">Structural (Hollows or Bags)</td>
+                            <td class="px-5 py-4 text-gray-600">Dipped groove or shadow that changes under overhead light</td>
+                            <td class="px-5 py-4 text-gray-600">Tear trough filler or platelet-rich plasma therapy</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Section 3 -->
+            <h2 id="at-home-care" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">Simple At-Home Steps That Actually Help</h2>
+            <p class="text-gray-700 leading-relaxed mb-5 font-light">
+                Before booking a clinic procedure, simple daily habits can stop dark circles from getting darker and gently soften mild shadows:
+            </p>
+            <ul class="space-y-4 mb-10 pl-2">
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Wear broad-spectrum sun protection every morning: Apply SPF 30 or higher gently up to your orbital bone and wear UV-blocking sunglasses outdoors. This is one of the best <a href="/blog/top-10-daily-skincare-habits-healthy-glowing-skin" class="text-brand font-medium hover:text-accent underline underline-offset-2">daily skincare routine habits</a> you can build.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Use targeted active ingredients: Look for a gentle vitamin C serum in the morning to brighten pigment, hyaluronic acid to plump fine dehydration lines, or mild topical retinoids at night to slowly thicken thin under-eye skin.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Apply a cool compress for 5 to 10 minutes: Cool spoons, chilled cucumber slices, or a clean cool cloth shrink swollen blood vessels and calm morning puffiness.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Elevate your head slightly while sleeping: An extra pillow helps lymphatic drainage overnight so fluid does not pool beneath your eyes.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Treat nasal and eye allergies: If your eyes itch or water, ask a doctor about gentle antihistamines or nasal sprays so you stop rubbing the delicate skin.</span>
+                </li>
+            </ul>
+
+            <!-- Section 4 -->
+            <h2 id="clinic-treatments" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-6 mt-10">Medical Treatments That Actually Work</h2>
+            <p class="text-gray-700 leading-relaxed mb-8 font-light">
+                When home creams are not enough—especially for deep hollows or stubborn pigment—clinic treatments offer longer-lasting results. A specialist matches the procedure to your exact type of dark circle:
+            </p>
+
+            <div class="space-y-6 mb-10">
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="text-lg font-bold text-brand-deeper font-heading mb-2">1. Tear Trough Filler (Hyaluronic Acid Gel)</h3>
+                    <p class="text-gray-600 text-sm font-light leading-relaxed">
+                        If your dark circles come from deep grooves or under-eye hollowing, a soft hyaluronic acid tear trough filler gently lifts the sunken area so light reflects evenly instead of casting a dark shadow. Results are visible right away and typically last 9 to 12 months. You can compare injectables in our guide on <a href="/blog/botox-vs-dermal-fillers-which-one-should-you-choose" class="text-brand font-medium hover:text-accent underline underline-offset-2">Botox vs dermal fillers</a>.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="text-lg font-bold text-brand-deeper font-heading mb-2">2. Platelet-Rich Plasma (PRP) Under-Eye Therapy</h3>
+                    <p class="text-gray-600 text-sm font-light leading-relaxed">
+                        Platelet-rich plasma uses concentrated growth factors from your own blood to thicken thin under-eye skin, boost collagen, and improve dull colour naturally. Because it uses your body&rsquo;s own plasma, it is very safe for darker skin tones and pairs well with mild crepiness.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="text-lg font-bold text-brand-deeper font-heading mb-2">3. Gentle Chemical Peels for Pigment</h3>
+                    <p class="text-gray-600 text-sm font-light leading-relaxed">
+                        Specialised eye-safe chemical peels (such as low-strength lactic, mandelic, or arginine peels) gently lift excess melanin from the upper layers of skin without burning. They are done in a short series of 3 to 4 sessions.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="text-lg font-bold text-brand-deeper font-heading mb-2">4. Microneedling &amp; Pigment-Safe Laser Toning</h3>
+                    <p class="text-gray-600 text-sm font-light leading-relaxed">
+                        Carefully controlled microneedling or gentle Q-switched laser toning can stimulate collagen and break up stubborn pigment clusters. Read about the <a href="/blog/what-is-the-best-age-for-microneedling" class="text-brand font-medium hover:text-accent underline underline-offset-2">best age for microneedling</a> to see how collagen induction works across different stages of life.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Section 5 -->
+            <h2 id="darker-skin-care" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">Why Dark Circles Look Different on Darker Skin</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                On brown and Black skin (Fitzpatrick skin types IV to VI), dark circles are most often caused by extra melanin (periorbital hyperpigmentation) rather than visible blue veins. Because darker skin reacts strongly to irritation, even minor eczema, rubbing, or harsh cosmetics can leave lingering dark shadows.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                For this reason, aggressive peels or strong bleaching creams are risky under the eyes—they can trigger rebound darkening that looks worse than before. Always choose gentle, pigment-safe protocols guided by a doctor who regularly treats East African skin, and follow safe habits for <a href="/blog/how-to-prevent-post-acne-dark-marks" class="text-brand font-medium hover:text-accent underline underline-offset-2">preventing dark skin marks</a>.
+            </p>
+
+            <!-- Section 6 -->
+            <h2 id="what-to-avoid" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">Habits and Creams to Avoid</h2>
+            <div class="bg-red-50 border border-red-200 rounded-2xl p-6 mb-10">
+                <p class="text-red-700 font-semibold text-sm mb-3">
+                    <i class="fas fa-triangle-exclamation mr-2"></i>Protect Your Delicate Under-Eye Skin
+                </p>
+                <ul class="space-y-2.5 text-red-900 font-light text-sm pl-2">
+                    <li class="flex items-start gap-2.5">
+                        <i class="fas fa-circle-xmark text-red-500 mt-1 flex-shrink-0"></i>
+                        <span>Never use over-the-counter steroid or &ldquo;whitening&rdquo; creams near your eyes. They thin the eyelid skin, widen blood vessels, and can even harm eye pressure.</span>
+                    </li>
+                    <li class="flex items-start gap-2.5">
+                        <i class="fas fa-circle-xmark text-red-500 mt-1 flex-shrink-0"></i>
+                        <span>Avoid harsh lemon juice, baking soda, or abrasive scrubs, which burn thin under-eye skin and worsen pigment.</span>
+                    </li>
+                    <li class="flex items-start gap-2.5">
+                        <i class="fas fa-circle-xmark text-red-500 mt-1 flex-shrink-0"></i>
+                        <span>Stop sleeping in waterproof mascara or eye makeup, which irritates eyelids and causes rubbing.</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Section 7 -->
+            <h2 id="when-to-see-a-doctor" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">When to Visit a Specialist</h2>
+            <p class="text-gray-700 leading-relaxed mb-5 font-light">
+                If your dark circles have lasted for months despite good sleep and sunscreen, or if only one eye is suddenly dark or swollen, book a medical assessment. A doctor can check for underlying allergies, anaemia, or structural tear-trough hollows and recommend safe clinic care.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                At Refine Skin &amp; Body Clinic in Kampala (Forest Mall in Lugogo, Palm Village Mall in Kabalagala, and UMC Victoria Hospital Annex in Bukoto) and in Juba, Dr. Chirag Kotecha and our dermatology team provide tailored under-eye treatments including brightening protocols, PRP therapy, and tear trough filler. <a href="/book-appointment" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">Book your consultation online</a>.
+            </p>
+
+            <!-- Section 8: FAQs (8 FAQs) -->
+            <h2 id="faqs" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-8 mt-10">Frequently Asked Questions</h2>
+            <div class="space-y-5 mb-10">
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">Can dark circles under the eyes be removed permanently?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Dark circles can be significantly lightened and smoothed, though maintenance is usually needed. Treating allergies, wearing daily sunscreen, and periodic clinic touch-ups keep the under-eye area bright long term.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">What is the fastest way to reduce dark circles at home?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> A cold compress for 5 to 10 minutes, drinking water, sleeping with your head slightly raised, and using a caffeine or hyaluronic acid eye gel give the fastest short-term improvement for tired, puffy eyes.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">Which vitamin deficiency causes dark circles?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Low iron (anaemia) and vitamin B12 or vitamin D deficiencies are commonly linked to dull, shadowed under-eye skin. A simple blood test from your doctor can confirm whether you need supplements.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">Does drinking more water get rid of dark circles?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Staying hydrated plumps thin under-eye skin so shadows look less sunken, but water alone will not remove dark pigment or deep genetic hollows.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">Is under-eye filler safe for dark circles?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Yes, when performed by an experienced medical doctor using the right hyaluronic acid gel and careful technique. Filler works best for sunken tear troughs, not for flat brown pigment.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">How does PRP help dark circles under the eyes?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Platelet-rich plasma stimulates natural collagen and improves blood supply in thin under-eye skin, gradually thickening the tissue and brightening the area over 2 to 3 sessions.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">Do cucumber slices or tea bags really remove dark circles?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Chilled cucumber slices or cool green tea bags temporarily shrink swollen blood vessels and reduce puffiness, but they cannot fade deep pigment or fill hollow grooves.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">Why do I still have dark circles even when I sleep 8 hours?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Most persistent dark circles are caused by inherited pigment, sun exposure, allergies, or under-eye hollowing rather than lack of sleep alone.
+                    </p>
+                </div>
+            </div>
+
+            <!-- The Bottom Line -->
+            <div class="bg-gradient-to-br from-brand-pale to-purple-50 border border-brand/15 rounded-2xl p-6 mb-10">
+                <h3 class="font-bold text-brand-deeper text-xl mb-3 font-heading">The Bottom Line</h3>
+                <p class="text-gray-700 font-light leading-relaxed">
+                    Getting rid of dark circles starts with matching the treatment to the cause: daily sunscreen and gentle brighteners for pigment, volume support like tear trough filler or PRP for hollows, and allergy control and rest for puffiness. <strong>Book a consultation at Refine Skin &amp; Body Clinic to find out which type you have and start a safe, effective plan.</strong>
+                </p>
+            </div>
+
+            <hr class="my-10 border-brand/10" />
+
+            <!-- CTA Card -->
+            <div class="relative overflow-hidden bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-8 sm:p-12 rounded-3xl text-center shadow-2xl border border-accent/30 my-12">
+                <div class="absolute -top-24 -right-24 w-64 h-64 rounded-full bg-accent/10 blur-3xl pointer-events-none"></div>
+                <div class="absolute -bottom-24 -left-24 w-64 h-64 rounded-full bg-[#5a3ba8]/20 blur-3xl pointer-events-none"></div>
+
+                <div class="relative z-10">
+                    <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-accent/20 border border-accent/40 text-accent font-semibold text-xs tracking-widest uppercase mb-4">
+                        <i class="fas fa-sparkles text-accent"></i> Brighter, Refreshed Eyes
+                    </span>
+                    <h3 class="text-2xl sm:text-4xl font-display font-bold text-white mb-4">Say Goodbye to Tired-Looking Eyes</h3>
+                    <p class="text-white/90 max-w-2xl mx-auto mb-8 font-light text-sm sm:text-base leading-relaxed">
+                        Whether you need gentle pigment peels, PRP rejuvenation or tear trough filler, get a personalised, pigment-safe plan with <strong class="text-accent font-semibold">Dr. Chirag Kotecha</strong> in Kampala or Juba.
+                    </p>
+                    <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                        <a href="/book-appointment" class="inline-flex items-center justify-center px-9 py-4 rounded-full bg-accent text-[#1a0f3c] font-bold text-sm tracking-wide uppercase hover:bg-white hover:text-brand-dark transition-all duration-300 shadow-xl hover:shadow-2xl hover:-translate-y-0.5">
+                            Book Your Consultation
+                        </a>
+                        <a href="/contact" class="inline-flex items-center justify-center px-8 py-4 rounded-full bg-white/10 text-white font-medium text-sm tracking-wide border border-white/20 hover:bg-white/20 transition-all duration-300">
+                            Speak to Our Specialists
+                        </a>
+                    </div>
+                </div>
+            </div>
+',
+    ],    // ----------------------------------------------------
     // ARTICLE: CAN STRETCH MARKS BE REMOVED?
     // ----------------------------------------------------
     'can-stretch-marks-be-removed' => [

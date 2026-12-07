@@ -53,6 +53,7 @@ foreach ($pages as $page) {
 
 // Include Blog Articles in Sitemap
 $blogSlugs = [
+    'how-do-you-get-rid-of-dark-circles-under-the-eyes',
     'can-stretch-marks-be-removed',
     'how-much-weight-can-you-lose-with-the-allurion-balloon',
     'mommy-makeover-surgical-and-non-surgical-options-after-pregnancy',
