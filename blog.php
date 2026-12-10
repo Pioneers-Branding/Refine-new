@@ -22,6 +22,339 @@ if ($slug === 'iv-drip-therapy-explained-myers-cocktail-and-nad') {
 // Complete Articles Dataset
 $articles = [
     // ----------------------------------------------------
+    // ARTICLE: WHY DOES ECZEMA GET WORSE IN THE DRY SEASON?
+    // ----------------------------------------------------
+    'why-does-eczema-get-worse-in-the-dry-season' => [
+        'slug'          => 'why-does-eczema-get-worse-in-the-dry-season',
+        'title'         => 'Why Does Eczema Get Worse in the Dry Season?',
+        'meta_title'    => 'Why Does Eczema Get Worse in the Dry Season?',
+        'category'      => 'Medical Dermatology',
+        'category_slug' => 'medical',
+        'date'          => '9 December, 2026',
+        'author'        => 'Dr. Chirag Kotecha',
+        'author_role'   => 'Aesthetic Physician & Medical Director, Refine Clinic',
+        'read_time'     => '9 min',
+        'image'         => '/assets/imagesfromsite/eczema-dry-season-african-hero.jpg',
+        'excerpt'       => 'Why does eczema flare up in dry weather? Learn in simple terms how dry air weakens your skin barrier, what triggers itching, and safe ways to calm dry season flare-ups.',
+        'content'       => '
+            <!-- AEO Direct Answer Highlight Box -->
+            <div class="bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-6 sm:p-8 rounded-3xl mb-10 shadow-xl border border-accent/30">
+                <div class="flex items-center gap-3 text-accent text-xs font-bold uppercase tracking-widest mb-3">
+                    <i class="fas fa-bolt"></i> Quick Answer Summary
+                </div>
+                <h3 class="text-xl sm:text-2xl font-bold font-heading mb-4 text-white">Why Does Eczema Get Worse in the Dry Season?</h3>
+                <p class="text-white/90 text-sm sm:text-base font-light leading-relaxed mb-6">
+                    <strong>Direct answer:</strong> Eczema gets worse in the dry season because dry air pulls water out of your skin much faster than normal. People with eczema already have a weak outer skin barrier that lacks natural oils and ceramides. When humidity drops, tiny cracks open in the skin, letting moisture escape and letting dust, wind, and allergens get inside—triggering redness, dryness, and intense itching.
+                </p>
+                <div class="grid sm:grid-cols-3 gap-4 text-xs sm:text-sm border-t border-white/10 pt-4">
+                    <div class="bg-white/5 p-4 rounded-xl border border-white/5">
+                        <span class="text-accent font-semibold block mb-1">Moisture Loss:</span>
+                        <p class="text-white/80 font-light text-xs">Low humidity draws water out of the skin, leaving it tight, rough, and cracked.</p>
+                    </div>
+                    <div class="bg-white/5 p-4 rounded-xl border border-white/5">
+                        <span class="text-accent font-semibold block mb-1">Dust &amp; Dry Winds:</span>
+                        <p class="text-white/80 font-light text-xs">Airborne dust and pollen enter tiny skin cracks and spark sudden flare-ups.</p>
+                    </div>
+                    <div class="bg-white/5 p-4 rounded-xl border border-white/5">
+                        <span class="text-accent font-semibold block mb-1">Best Protection:</span>
+                        <p class="text-white/80 font-light text-xs">Short lukewarm baths, thick fragrance-free creams, and doctor-guided care.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Table of Contents -->
+            <div class="bg-surface-warm p-6 sm:p-8 rounded-2xl border border-brand/10 mb-10">
+                <h2 class="text-xl font-bold text-brand-deeper font-heading mb-4 flex items-center gap-2">
+                    <i class="fas fa-list-ul text-accent text-base"></i> Table of Contents
+                </h2>
+                <ul class="grid sm:grid-cols-2 gap-2.5 text-sm font-light text-gray-700">
+                    <li><a href="#how-dry-air-affects-skin" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> How Dry Air Weakens Your Skin Barrier</a></li>
+                    <li><a href="#why-eczema-skin-reacts-more" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> Why Eczema-Prone Skin Reacts More Strongly</a></li>
+                    <li><a href="#top-dry-season-triggers" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> 6 Everyday Dry Season Triggers</a></li>
+                    <li><a href="#itch-scratch-and-dark-marks" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> The Itch-Scratch Cycle and Dark Patches</a></li>
+                    <li><a href="#simple-daily-care" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> Simple Daily Steps to Calm Eczema</a></li>
+                    <li><a href="#medical-treatments" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> Medical Treatments That Bring Relief</a></li>
+                    <li><a href="#when-to-see-a-doctor" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> When to Visit a Skin Specialist</a></li>
+                    <li><a href="#faqs" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> Frequently Asked Questions</a></li>
+                </ul>
+            </div>
+
+            <p class="text-lg leading-relaxed text-gray-700 mb-6 font-light">
+                If you or your child live with eczema, you can often feel the weather changing before you even check a forecast. As the rains stop and the dry season settles across Uganda and East Africa, skin that felt calm for months can suddenly become tight, flaky, and painfully itchy.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                Patches inside the elbows, behind the knees, on the neck, or around the eyes can flare up almost overnight. Many people worry that they did something wrong with their soap or diet, or that their skin is not clean enough.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                In reality, dry weather eczema is one of the most common reasons patients visit <a href="https://refineskinandbody.com/" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">Refine Skin &amp; Body Clinic</a> for <a href="https://refineskinandbody.com/eczema" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">Eczema Treatment in Kampala</a>. Understanding what happens to your skin during dry months makes it much easier to stop flare-ups before they take over.
+            </p>
+
+            <!-- Section 1 -->
+            <h2 id="how-dry-air-affects-skin" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">How Dry Air Weakens Your Skin Barrier</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                Dry air pulls moisture out of the top layer of your skin through a process doctors call transepidermal water loss. The medical name for the most common type of eczema is <a href="https://en.wikipedia.org/wiki/Atopic_dermatitis" target="_blank" rel="noopener noreferrer" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">atopic dermatitis</a>, a long-term condition where the outer skin barrier does not hold water well.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                Think of healthy skin like a strong brick wall. The skin cells are the bricks, and natural fats called ceramides and oils act like the cement holding those bricks together. When the wall is solid, water stays inside your body and dust or germs stay outside.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                During the rainy season, moisture in the air helps keep that outer wall soft. When the dry season arrives and <a href="/blog/how-climate-and-humidity-affect-your-skin" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">climate and humidity changes</a> happen quickly, the thirsty air draws water right through the skin, causing the surface to shrink, feel tight, and form tiny cracks.
+            </p>
+
+            <!-- Section 2 -->
+            <h2 id="why-eczema-skin-reacts-more" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">Why Eczema-Prone Skin Reacts More Strongly</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                Eczema-prone skin reacts more strongly to dry weather because it naturally produces fewer ceramides and protective lipids than normal skin. Even when there is no visible rash, the skin barrier has tiny gaps in it.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-5 font-light">Here is what happens inside eczema-prone skin when humidity drops:</p>
+            <ul class="space-y-3 mb-10 pl-2">
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Faster moisture loss: Without enough natural oils to seal the surface, water evaporates rapidly, leaving skin dry, rough, and scaly.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Irritants get in easily: Dust, pollen, soap residue, and bacteria slip through the tiny cracks and wake up the skin immune system.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Sensitive nerve endings: Dry, cracked skin exposes nerve endings near the surface, making even light touches or warm clothes feel itchy.</span>
+                </li>
+            </ul>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                Because of this sensitive barrier, eczema is one of the most frequent <a href="/blog/what-are-common-skin-diseases-in-uganda" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">common skin diseases locally</a> seen by dermatologists during dry, dusty months.
+            </p>
+
+            <!-- Section 3 -->
+            <h2 id="top-dry-season-triggers" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">6 Everyday Dry Season Triggers That Make Eczema Flare</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                Dry air is only part of the problem. Daily habits and seasonal changes around your home also push sensitive skin into a flare-up.
+            </p>
+
+            <div class="overflow-x-auto mb-8">
+                <table class="w-full text-left border-collapse border border-gray-200 rounded-2xl overflow-hidden shadow-sm">
+                    <thead>
+                        <tr class="bg-brand text-white text-xs sm:text-sm font-heading">
+                            <th class="p-4 border border-brand/20">Dry Season Trigger</th>
+                            <th class="p-4 border border-brand/20">What It Does to Your Skin</th>
+                            <th class="p-4 border border-brand/20">Simple Fix</th>
+                        </tr>
+                    </thead>
+                    <tbody class="text-xs sm:text-sm text-gray-700 divide-y divide-gray-200 font-light">
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-4 font-semibold text-brand-deeper">Low Humidity &amp; Dry Winds</td>
+                            <td class="p-4">Pulls water out of the outer layer of skin</td>
+                            <td class="p-4">Apply thick ointment or cream twice a day</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-4 font-semibold text-brand-deeper">Road Dust &amp; Pollen</td>
+                            <td class="p-4">Settles into tiny skin cracks and triggers itching</td>
+                            <td class="p-4">Rinse off dust gently and moisturize right after</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-4 font-semibold text-brand-deeper">Hot Showers</td>
+                            <td class="p-4">Washes away the thin layer of protective natural oils</td>
+                            <td class="p-4">Switch to 5 to 10 minute lukewarm showers</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-4 font-semibold text-brand-deeper">Scented Bar Soaps</td>
+                            <td class="p-4">Strips moisture and stings cracked skin</td>
+                            <td class="p-4">Use a gentle, soap-free, fragrance-free cleanser</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-4 font-semibold text-brand-deeper">Dried Sweat Salts</td>
+                            <td class="p-4">Sweat evaporates fast in dry heat, leaving irritating salt</td>
+                            <td class="p-4">Dab sweat with a damp cloth and reapply lotion</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-4 font-semibold text-brand-deeper">Rough or Synthetic Fabrics</td>
+                            <td class="p-4">Rubs against dry patches and traps body heat</td>
+                            <td class="p-4">Wear loose, breathable cotton clothing</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                Hot baths deserve special attention. During cool dry-season mornings, a steaming hot shower feels comforting for a few minutes. However, hot water melts away the remaining natural oils on your skin. Once you step out into dry air, your skin becomes even tighter and itchier than before.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                Airborne dust is another big factor in cities and towns during dry months. Fine dust particles carry allergens that land on exposed arms, necks, and faces, causing sudden dry skin flare-ups even when you stay indoors with windows open.
+            </p>
+
+            <!-- Section 4 -->
+            <h2 id="itch-scratch-and-dark-marks" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">The Itch-Scratch Cycle and Dark Patches</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                Scratching gives a few seconds of relief, but it actually causes your skin to release more itch-triggering chemicals, making the rash much worse. Doctors call this the itch-scratch cycle.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                When fingernails scrape fragile, dry skin, they break open the surface barrier even further. Over weeks of scratching, the skin can become thick and leathery, and bacteria can enter the open scratches and cause an infection.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                On brown and Black skin, repeated inflammation and scratching also trigger extra pigment production, known as post-inflammatory hyperpigmentation. Even after the dry rash calms down, dark patches or uneven marks can linger for months. Stopping inflammation early is the best way to <a href="/blog/how-to-prevent-post-acne-dark-marks" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">prevent dark skin marks</a> from settling in.
+            </p>
+
+            <!-- Section 5 -->
+            <h2 id="simple-daily-care" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">Simple Daily Steps to Calm Dry Season Eczema</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                The most effective way to calm dry weather eczema at home is consistent skin barrier repair using the soak and seal method every single day. You do not need dozens of expensive products—just a gentle, steady routine.
+            </p>
+            <ul class="space-y-3 mb-8 pl-2">
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Take short lukewarm showers: Keep baths or showers to 5 or 10 minutes using warm, never hot, water.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Choose a mild cleanser: Skip harsh antiseptic bars and perfumed washes. Use a gentle, fragrance-free wash only where needed.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Seal moisture within 3 minutes: Pat your skin gently with a soft towel so it stays slightly damp, then apply a fragrance-free moisturizer right away to lock water in.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Switch to thicker creams or ointments: Thin watery lotions dry out quickly in dry air. Rich creams with ceramides, colloidal oatmeal, or plain petroleum jelly protect much longer.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Wear soft cotton and add room moisture: Choose breathable cotton clothing, use mild laundry detergent without strong perfume, and place a humidifier or a bowl of water in your bedroom if the air feels very dry.</span>
+                </li>
+            </ul>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                Building a steady <a href="/blog/daily-skincare-routine-what-every-client-should-know" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">daily skincare routine guide</a> alongside simple <a href="/blog/top-10-daily-skincare-habits-healthy-glowing-skin" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">healthy daily skin habits</a> helps your skin stay comfortable even during the dustiest weeks of the year.
+            </p>
+
+            <!-- Section 6 -->
+            <h2 id="medical-treatments" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">Medical Treatments That Bring Safe Relief</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                When skin is already red, swollen, cracked, or keeping you awake at night, moisturizers alone are not enough to stop the flare. A doctor can prescribe targeted treatments to calm the overactive immune response safely.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-5 font-light">Depending on your age and where the rash appears, medical <a href="https://refineskinandbody.com/eczema" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">Eczema Treatment in Kampala</a> may include:</p>
+            <ul class="space-y-3 mb-10 pl-2">
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Short courses of topical steroid creams: Matched carefully in strength to the body area (mild for the face and eyelids, stronger for thick patches on hands or legs) to calm redness and itching quickly.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Non-steroid anti-inflammatory creams: Gentle prescription creams safe for delicate areas like around the eyes, neck, and skin folds.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Medical barrier repair therapy: Prescription-grade emollients and soothing dressings that rebuild lost lipids and stop nighttime scratching.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Infection control and allergy checks: Targeted antibiotics if scratched skin becomes infected, plus guidance on dust or trigger avoidance.</span>
+                </li>
+            </ul>
+
+            <!-- Section 7 -->
+            <h2 id="when-to-see-a-doctor" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">When to Visit a Skin Specialist</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                You should see a skin doctor if your eczema does not calm down after one week of regular moisturizing, if itching stops you or your child from sleeping, or if you notice signs of infection such as yellow crusting, oozing fluid, warmth, or painful pus bumps.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                Avoid buying unlabelled or strong bleaching and steroid creams from markets, as these can thin the skin and cause rebound flare-ups. At <a href="https://refineskinandbody.com/" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">Refine Skin &amp; Body Clinic</a> in Kampala (Forest Mall in Lugogo, Palm Village Mall in Kabalagala, and UMC Victoria Hospital Annex in Bukoto) and in Juba, Dr. Chirag Kotecha and our medical team diagnose the exact trigger and create a safe, easy-to-follow plan for both children and adults.
+            </p>
+
+            <!-- Section 8: FAQs (8 FAQs) -->
+            <h2 id="faqs" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-8 mt-10">Frequently Asked Questions</h2>
+            <div class="space-y-5 mb-10">
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">1. Why does my eczema itch more at night during the dry season?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Eczema itches more at night because your natural anti-inflammatory hormone levels drop while you sleep, and body heat under blankets makes moisture evaporate faster. Applying a thick cream or ointment right before bed and wearing cool cotton sleepwear helps calm nighttime itching.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">2. Is plain petroleum jelly good for dry season eczema?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Yes, plain fragrance-free petroleum jelly is one of the safest and most effective ways to seal moisture into dry skin. Apply it over slightly damp skin right after a lukewarm bath so it traps water inside.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">3. Should I bathe less often when my eczema flares up?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> No, a quick daily lukewarm bath or shower is actually helpful because it washes away dust, pollen, and dried sweat that irritate eczema. Just keep it under 10 minutes, skip harsh soaps, and moisturize within 3 minutes.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">4. Can drinking more water cure dry season eczema?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Drinking water supports overall health, but water alone cannot fix eczema. Because the outer skin barrier has tiny cracks, moisture still escapes unless you seal the surface with a thick cream or ointment.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">5. Is natural shea butter enough to treat eczema?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Pure unrefined shea butter can soften mild dryness, but it often is not enough for active red or itchy flare-ups. Moderate or severe eczema usually needs a ceramide-rich cream and doctor-guided anti-inflammatory treatment.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">6. Are steroid creams safe for eczema?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Yes, when prescribed by a doctor and used for short periods as directed. Overusing strong over-the-counter steroid creams for months can thin the skin, so always follow a specialist plan.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">7. How can I stop eczema from leaving dark marks on my skin?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Treating flare-ups early and avoiding scratching are the best ways to prevent dark patches. Keep nails trimmed short, use a cool damp cloth when itching starts, and protect healing skin from direct sun.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">8. Can children outgrow dry season eczema?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Many children see their eczema improve significantly as they grow older, though some continue to have sensitive, dry skin in adulthood. Starting gentle daily care early keeps childhood flare-ups mild and manageable.
+                    </p>
+                </div>
+            </div>
+
+            <!-- The Bottom Line -->
+            <div class="bg-gradient-to-br from-brand-pale to-purple-50 border border-brand/15 rounded-2xl p-6 mb-10">
+                <h3 class="font-bold text-brand-deeper text-xl mb-3 font-heading">The Bottom Line</h3>
+                <p class="text-gray-700 font-light leading-relaxed">
+                    Eczema gets worse in the dry season because low humidity, dust, and hot showers strip moisture from an already fragile skin barrier. Short lukewarm baths, thick fragrance-free moisturizers, breathable cotton clothes, and timely medical care keep your skin calm and comfortable. <strong>Book a consultation at Refine Skin &amp; Body Clinic to get a personalized dry-season eczema plan for you or your child.</strong>
+                </p>
+            </div>
+
+            <hr class="my-10 border-brand/10" />
+
+            <!-- CTA Card -->
+            <div class="relative overflow-hidden bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-8 sm:p-12 rounded-3xl text-center shadow-2xl border border-accent/30 my-12">
+                <div class="absolute -top-24 -right-24 w-64 h-64 rounded-full bg-accent/10 blur-3xl pointer-events-none"></div>
+                <div class="absolute -bottom-24 -left-24 w-64 h-64 rounded-full bg-[#5a3ba8]/20 blur-3xl pointer-events-none"></div>
+
+                <div class="relative z-10">
+                    <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-accent/20 border border-accent/40 text-accent font-semibold text-xs tracking-widest uppercase mb-4">
+                        <i class="fas fa-sparkles text-accent"></i> Specialized Dermatological Care
+                    </span>
+                    <h3 class="text-2xl sm:text-4xl font-display font-bold text-white mb-4">Soothe Itchy, Dry Skin This Season</h3>
+                    <p class="text-white/90 max-w-2xl mx-auto mb-8 font-light text-sm sm:text-base leading-relaxed">
+                        You do not have to suffer through dry weather with uncomfortable, itchy skin. Schedule a consultation with <strong class="text-accent font-semibold">Dr. Chirag Kotecha</strong> and our dermatology team at Refine Skin &amp; Body Clinic in Kampala or Juba for a personalized eczema care plan.
+                    </p>
+                    <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                        <a href="/book-appointment" class="inline-flex items-center justify-center px-9 py-4 rounded-full bg-accent text-[#1a0f3c] font-bold text-sm tracking-wide uppercase hover:bg-white hover:text-brand-dark transition-all duration-300 shadow-xl hover:shadow-2xl hover:-translate-y-0.5">
+                            Book Your Consultation
+                        </a>
+                        <a href="/contact" class="inline-flex items-center justify-center px-8 py-4 rounded-full bg-white/10 text-white font-medium text-sm tracking-wide border border-white/20 hover:bg-white/20 transition-all duration-300">
+                            Speak to Our Specialists
+                        </a>
+                    </div>
+                </div>
+            </div>
+',
+    ],
+    // ----------------------------------------------------
     // ARTICLE: HOW DO YOU GET RID OF DARK CIRCLES UNDER THE EYES?
     // ----------------------------------------------------
     'how-do-you-get-rid-of-dark-circles-under-the-eyes' => [
@@ -4161,300 +4494,9 @@ $articles = [
                 </div>
             </div>
 ',
-    ],    // ----------------------------------------------------
-    // ARTICLE: WHY DOES ECZEMA GET WORSE IN THE DRY SEASON?
-    // ----------------------------------------------------
-    // ----------------------------------------------------
-    'why-does-eczema-get-worse-in-the-dry-season' => [
-        'slug' => 'why-does-eczema-get-worse-in-the-dry-season',
-        'title' => 'Why Does Eczema Get Worse in the Dry Season?',
-        'meta_title' => 'Why Does Eczema Get Worse in the Dry Season?',
-        'category' => 'Medical Dermatology',
-        'category_slug' => 'medical',
-        'date' => '27 October, 2026',
-        'author' => 'Dr. Chirag Kotecha',
-        'author_role' => 'Aesthetic Physician & Medical Director, Refine Clinic',
-        'read_time' => '9 min',
-        'image' => '/assets/images/services/skin/clear-pimples-african-woman.jpg',
-        'excerpt' => 'Why does eczema flare up during dry weather? Learn the science of skin barrier breakdown, environmental triggers, soothing remedies, and clinical eczema treatments.',
-        'content' => '
-            <!-- AEO Direct Answer Highlight Box -->
-            <div class="bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-6 sm:p-8 rounded-3xl mb-10 shadow-xl border border-accent/30">
-                <div class="flex items-center gap-3 text-accent text-xs font-bold uppercase tracking-widest mb-3">
-                    <i class="fas fa-bolt"></i> Clinical Quick Answer Summary
-                </div>
-                <h3 class="text-xl sm:text-2xl font-bold font-heading mb-4 text-white">Why Does Eczema Get Worse in the Dry Season?</h3>
-                <p class="text-white/90 text-sm sm:text-base font-light leading-relaxed mb-6">
-                    <strong>Direct answer:</strong> Eczema gets significantly worse in the dry season because low atmospheric humidity and dry air rapidly strip moisture from your outer skin layer, causing severe transepidermal water loss. In eczema-prone skin, an already compromised skin barrier lacks essential lipids and ceramides, allowing microscopic cracks to form. These cracks let vital hydration escape while letting airborne dust, pollens, and irritants penetrate deeply, triggering sudden inflammation, intense pruritus, and stubborn flare-ups.
-                </p>
-                <div class="grid sm:grid-cols-3 gap-4 text-xs sm:text-sm border-t border-white/10 pt-4">
-                    <div class="bg-white/5 p-4 rounded-xl border border-white/5">
-                        <span class="text-accent font-semibold block mb-1">Barrier Breakdown:</span>
-                        <p class="text-white/80 font-light text-xs">Drop in humidity drains natural moisture, weakening the lipid matrix.</p>
-                    </div>
-                    <div class="bg-white/5 p-4 rounded-xl border border-white/5">
-                        <span class="text-accent font-semibold block mb-1">Dust & Irritants:</span>
-                        <p class="text-white/80 font-light text-xs">Dry winds and dust particles enter micro-cracks, sparking acute inflammation.</p>
-                    </div>
-                    <div class="bg-white/5 p-4 rounded-xl border border-white/5">
-                        <span class="text-accent font-semibold block mb-1">Key Solution:</span>
-                        <p class="text-white/80 font-light text-xs">Rich medical emollients, lukewarm baths, and doctor-guided barrier repair.</p>
-                    </div>
-                </div>
-            </div>
-
-            <p class="text-lg leading-relaxed text-gray-700 mb-6 font-light">
-                If you or your child live with eczema, you probably know the exact calendar moment when the weather starts to shift. As the rains taper off and the dry season settles across Uganda and East Africa, skin that was calm for months suddenly turns tight, rough, scaly, and intensely itchy. Patches around the inner elbows, behind the knees, on the neck, or across the face become inflamed almost overnight.
-            </p>
-
-            <p class="text-gray-700 leading-relaxed mb-6 font-light">
-                This sudden seasonal worsening is not your imagination, nor is it a sign of failing personal hygiene. In dermatology, seasonal eczema surges are one of the most widely documented phenomena. The shift in atmospheric moisture places extraordinary physical stress on your body protective outer envelope.
-            </p>
-
-            <p class="text-gray-700 leading-relaxed mb-8 font-light">
-                In this detailed clinical guide, we explore why eczema flares up when the air turns dry, how environmental forces affect your cellular biology, and what concrete steps you can take to keep your skin supple, comfortable, and itch-free throughout the dry months.
-            </p>
-
-            <hr class="my-10 border-brand/10" />
-
-            <h2 class="text-2xl sm:text-3xl font-display text-brand-deeper font-bold mt-10 mb-6 font-heading">Understanding the Skin Barrier: The Brick-and-Mortar Wall</h2>
-            <p class="text-gray-700 leading-relaxed mb-6 font-light">
-                To understand why dry weather triggers eczema, you must first understand how healthy skin defends itself. In dermatology, eczema is most commonly known as <a href="https://en.wikipedia.org/wiki/Atopic_dermatitis" target="_blank" rel="noopener noreferrer" class="text-brand font-semibold hover:text-accent transition-colors underline decoration-accent/40 underline-offset-4">atopic dermatitis</a>.
-            </p>
-            <p class="text-gray-700 leading-relaxed mb-6 font-light">
-                Dermatologists frequently compare the outermost layer of your skin, the stratum corneum, to a sturdy brick wall:
-            </p>
-            <ul class="space-y-3 mb-6 text-gray-700 font-light">
-                <li class="flex items-start gap-3">
-                    <i class="fas fa-cube text-accent mt-1 flex-shrink-0"></i>
-                    <span><strong>The Bricks:</strong> Tough, flattened skin cells called corneocytes that form a protective physical shield.</span>
-                </li>
-                <li class="flex items-start gap-3">
-                    <i class="fas fa-layer-group text-accent mt-1 flex-shrink-0"></i>
-                    <span><strong>The Mortar:</strong> A specialized lipid matrix composed of ceramides, cholesterol, and free fatty acids that seals the spaces between the cells.</span>
-                </li>
-            </ul>
-            <p class="text-gray-700 leading-relaxed mb-8 font-light">
-                When this brick-and-mortar wall is intact, it serves two essential functions: it traps internal water so your body stays hydrated, and it blocks external threats such as bacteria, viruses, airborne allergens, and harsh chemicals. However, when <a href="/blog/how-climate-and-humidity-affect-your-skin" class="text-brand font-semibold hover:text-accent transition-colors underline decoration-accent/40 underline-offset-4">climate and humidity changes</a> occur, the rate of water evaporation dramatically accelerates, placing this natural shield under immense strain.
-            </p>
-
-            <h2 class="text-2xl sm:text-3xl font-display text-brand-deeper font-bold mt-10 mb-6 font-heading">Why Eczema-Prone Skin Is Uniquely Vulnerable</h2>
-            <p class="text-gray-700 leading-relaxed mb-6 font-light">
-                In people with eczema, the brick wall is structurally compromised from the start due to genetic skin barrier dysfunction. Many individuals produce lower levels of filaggrin protein, a vital structural compound required to bind keratin fibers within skin cells.
-            </p>
-            <p class="text-gray-700 leading-relaxed mb-6 font-light">
-                Additionally, eczema skin produces significantly fewer natural ceramides and natural moisturizing factor components. As a result, the mortar is thin, porous, and brittle even in pleasant weather.
-            </p>
-            <p class="text-gray-700 leading-relaxed mb-8 font-light">
-                During humid rainy seasons, high moisture levels in the air help compensate for this leaky barrier by slowing down water evaporation. But as soon as the dry season arrives, that external environmental buffer vanishes, making eczema one of the most prominent <a href="/blog/what-are-common-skin-diseases-in-uganda" class="text-brand font-semibold hover:text-accent transition-colors underline decoration-accent/40 underline-offset-4">common skin diseases in Uganda</a> diagnosed in dermatology clinics during low-humidity months.
-            </p>
-
-            <h2 class="text-2xl sm:text-3xl font-display text-brand-deeper font-bold mt-10 mb-6 font-heading">The 5 Primary Triggers of Dry Season Flare-Ups</h2>
-
-            <div class="overflow-x-auto mb-10">
-                <table class="w-full text-left border-collapse border border-gray-200 rounded-2xl overflow-hidden shadow-sm">
-                    <thead>
-                        <tr class="bg-brand text-white text-xs sm:text-sm font-heading">
-                            <th class="p-4 border border-brand/20">Dry Season Trigger</th>
-                            <th class="p-4 border border-brand/20">Biological Effect on Skin</th>
-                            <th class="p-4 border border-brand/20">Clinical Consequence</th>
-                        </tr>
-                    </thead>
-                    <tbody class="text-xs sm:text-sm text-gray-700 divide-y divide-gray-200 font-light">
-                        <tr class="hover:bg-gray-50">
-                            <td class="p-4 font-semibold text-brand-deeper">Plunging Ambient Humidity</td>
-                            <td class="p-4">Dramatically accelerates transepidermal water loss</td>
-                            <td class="p-4">Severe dryness, tight skin, and microscopic surface cracking</td>
-                        </tr>
-                        <tr class="hover:bg-gray-50">
-                            <td class="p-4 font-semibold text-brand-deeper">Airborne Dust & Pollen</td>
-                            <td class="p-4">Particulates breach micro-cracks in the stratum corneum</td>
-                            <td class="p-4">Immune response, histamine release, and unrelenting pruritus</td>
-                        </tr>
-                        <tr class="hover:bg-gray-50">
-                            <td class="p-4 font-semibold text-brand-deeper">Hot Water & Detergent Soaps</td>
-                            <td class="p-4">Dissolves remaining natural lipids and sebum reserves</td>
-                            <td class="p-4">Immediate burning sensation, redness, and peeling</td>
-                        </tr>
-                        <tr class="hover:bg-gray-50">
-                            <td class="p-4 font-semibold text-brand-deeper">Harmattan & Dry Winds</td>
-                            <td class="p-4">Continuous airflow strips moisture like an open hair dryer</td>
-                            <td class="p-4">Rough, ash-like scaly appearance on arms and lower legs</td>
-                        </tr>
-                        <tr class="hover:bg-gray-50">
-                            <td class="p-4 font-semibold text-brand-deeper">Coarse Fabric Friction</td>
-                            <td class="p-4">Mechanical abrasion rubs against exposed nerve endings</td>
-                            <td class="p-4">Compulsive itch-scratch cycle and thickened skin patches</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
-
-            <h3 class="text-xl sm:text-2xl font-bold font-heading mb-3 text-brand-deeper">1. Accelerated Transepidermal Water Loss</h3>
-            <p class="text-gray-700 leading-relaxed mb-6 font-light">
-                When relative humidity in the air drops below 50%, atmospheric air becomes thirsty. Because water naturally diffuses from areas of high concentration to low concentration, moisture is pulled right out of your skin into the thirsty surrounding atmosphere. For skin that already lacks protective ceramides, this causes profound dehydration within hours.
-            </p>
-
-            <h3 class="text-xl sm:text-2xl font-bold font-heading mb-3 text-brand-deeper">2. Airborne Dust and Harmattan Winds</h3>
-            <p class="text-gray-700 leading-relaxed mb-6 font-light">
-                Dry weather across East and Central Africa is synonymous with dusty breezes, dry harmattan winds, and road particulate matter. Because dry eczema skin is covered in microscopic fissures, airborne allergens and irritants easily bypass the surface. Once inside, they trigger immune cells (T-helper cells) to release pro-inflammatory cytokines, causing localized heat, swelling, and severe itchiness.
-            </p>
-
-            <h3 class="text-xl sm:text-2xl font-bold font-heading mb-3 text-brand-deeper">3. The Seductive Trap of Hot Baths and Harsh Soaps</h3>
-            <p class="text-gray-700 leading-relaxed mb-6 font-light">
-                When early morning temperatures feel chilly during the dry season, the natural temptation is to take long, steaming hot showers. While hot water can temporarily overload nerve endings and create a few seconds of relief from itching, it strips away the tiny remaining layer of protective sebum. Paired with alkaline bar soaps or perfumed body washes, hot showers leave the skin stripped, raw, and defenseless.
-            </p>
-
-            <h3 class="text-xl sm:text-2xl font-bold font-heading mb-3 text-brand-deeper">4. Allergen Exposure and Dry Sweat Residue</h3>
-            <p class="text-gray-700 leading-relaxed mb-6 font-light">
-                During warm afternoons, your body produces sweat to cool down. However, in low humidity, the water component of sweat evaporates in seconds, leaving behind concentrated sodium chloride and mineral salts on raw skin. This dried salt crust acts like an abrasive irritant, inducing a stinging sensation that triggers relentless scratching.
-            </p>
-
-            <h3 class="text-xl sm:text-2xl font-bold font-heading mb-3 text-brand-deeper">5. The Unconscious Itch-Scratch Cycle</h3>
-            <p class="text-gray-700 leading-relaxed mb-8 font-light">
-                Scratching feels satisfying in the moment because it sends a low-level pain signal to the brain that temporarily overrides the itch sensation. However, fingernails physically shred the fragile epidermis, releasing more histamine and inflammatory chemicals that amplify the urge to scratch. Over time, repeated chronic scratching leads to lichenification—thick, leathery, darkened plaques of skin that are difficult to treat.
-            </p>
-
-            <h2 class="text-2xl sm:text-3xl font-display text-brand-deeper font-bold mt-10 mb-6 font-heading">Post-Inflammatory Hyperpigmentation: The Dark Mark Challenge</h2>
-            <p class="text-gray-700 leading-relaxed mb-6 font-light">
-                One of the most frustrating aspects of eczema on melanin-rich skin is post-inflammatory hyperpigmentation. Whenever eczema becomes inflamed or scratched raw, melanocytes deep in the basal layer overproduce melanin in response to the injury.
-            </p>
-            <p class="text-gray-700 leading-relaxed mb-8 font-light">
-                Even after the active red, raw flare has healed, dark brown or greyish patches often remain behind for months. Adopting proactive strategies to soothe inflammation early helps <a href="/blog/how-to-prevent-post-acne-dark-marks" class="text-brand font-semibold hover:text-accent transition-colors underline decoration-accent/40 underline-offset-4">prevent post inflammatory marks</a> from settling permanently into your complexion.
-            </p>
-
-            <h2 class="text-2xl sm:text-3xl font-display text-brand-deeper font-bold mt-10 mb-6 font-heading">Dermatologist-Approved Strategies to Tame Dry Season Eczema</h2>
-            <p class="text-gray-700 leading-relaxed mb-6 font-light">
-                You do not have to endure months of itching and discomfort every time the dry season arrives. By shifting your skincare approach from light surface moisture to intensive barrier rehabilitation, you can shield your skin against harsh weather.
-            </p>
-            <p class="text-gray-700 leading-relaxed mb-6 font-light">
-                For patients seeking professional, medically directed <a href="https://refineskinandbody.com/eczema" class="text-brand font-semibold hover:text-accent transition-colors underline decoration-accent/40 underline-offset-4">Eczema Treatment in Uganda</a>, combining at-home barrier therapy with targeted dermatological care produces dramatic relief.
-            </p>
-
-            <h3 class="text-xl sm:text-2xl font-bold font-heading mb-3 text-brand-deeper">1. Master the "Soak and Seal" Method</h3>
-            <p class="text-gray-700 leading-relaxed mb-6 font-light">
-                Bathing correctly is the cornerstone of eczema care. Keep baths or showers lukewarm (never hot) and limit them to 5 to 10 minutes. Use a gentle, soap-free syndet cleanser only on areas that produce odor (underarms, groin, feet), avoiding foaming agents on dry limbs. When stepping out, pat your skin gently with a soft cotton towel—never rub. Within 3 minutes, while your skin is still visibly damp, apply a generous layer of moisturizer. This locks the bathwater directly into your stratum corneum before it can evaporate into the dry air.
-            </p>
-
-            <h3 class="text-xl sm:text-2xl font-bold font-heading mb-3 text-brand-deeper">2. Upgrade from Lotions to Ointments and Creams</h3>
-            <p class="text-gray-700 leading-relaxed mb-6 font-light">
-                The golden rule of dry season skincare is simple: <em>the thicker the moisturizer, the better the protection</em>. Thin, watery pump lotions contain high water content and alcohol preservatives that evaporate rapidly, leaving eczema-prone skin even drier. Instead, choose thick barrier creams packed with ceramides, cholesterol, and soothing colloidal oatmeal, or heavy ointments based in pure medical-grade petrolatum that create an impermeable physical barrier.
-            </p>
-
-            <h3 class="text-xl sm:text-2xl font-bold font-heading mb-3 text-brand-deeper">3. Safe Use of Medical Topicals Under Supervision</h3>
-            <p class="text-gray-700 leading-relaxed mb-6 font-light">
-                When an active flare-up produces red, raw, oozing, or unmanageably itchy skin, thick moisturizers alone cannot stop the inflammatory fire. Under medical guidance, a short burst of topical corticosteroids or non-steroidal topical calcineurin inhibitors (such as tacrolimus or pimecrolimus) is applied to quiet immune hyperactivity. Once inflammation subsides, you can transition back to maintenance emollients to preserve skin integrity.
-            </p>
-
-            <h3 class="text-xl sm:text-2xl font-bold font-heading mb-3 text-brand-deeper">4. Dress in Breathable, Non-Irritating Fabrics</h3>
-            <p class="text-gray-700 leading-relaxed mb-8 font-light">
-                Synthetic fibers such as polyester, nylon, and coarse wool can trigger mechanical friction and trap sweat salts against sensitive skin. Wear loose, 100% breathable cotton or bamboo clothing. Wash clothes with fragrance-free, dye-free laundry detergents and skip fabric softeners, which leave chemical coatings on textiles that irritate compromised skin barriers.
-            </p>
-
-            <h2 class="text-2xl sm:text-3xl font-display text-brand-deeper font-bold mt-10 mb-6 font-heading">Daily Habits and Lifestyle Adjustments</h2>
-            <p class="text-gray-700 leading-relaxed mb-6 font-light">
-                Consistent habits make the difference between a winter of misery and quiet, calm skin. Incorporating a dedicated <a href="/blog/daily-skincare-routine-what-every-client-should-know" class="text-brand font-semibold hover:text-accent transition-colors underline decoration-accent/40 underline-offset-4">daily healthy skincare routine</a> focused on gentle cleansing, continuous emollient replenishment, and diligent sun defense protects your skin around the clock.
-            </p>
-            <p class="text-gray-700 leading-relaxed mb-8 font-light">
-                Furthermore, practicing <a href="/blog/top-10-daily-skincare-habits-healthy-glowing-skin" class="text-brand font-semibold hover:text-accent transition-colors underline decoration-accent/40 underline-offset-4">healthy daily skin habits</a>—such as drinking 2 to 3 liters of water daily, running a room humidifier at bedtime, keeping fingernails clipped short and smooth, and wearing gloves during household chores—provides an impenetrable line of defense.
-            </p>
-            <p class="text-gray-700 leading-relaxed mb-8 font-light">
-                For persistent, painful, or recurring flare-ups that refuse to settle, the experienced medical team at <a href="https://refineskinandbody.com/" class="text-brand font-semibold hover:text-accent transition-colors underline decoration-accent/40 underline-offset-4">Refine Skin & Body Clinic</a> provides comprehensive dermatological diagnosis, allergy evaluation, and personalized therapy plans designed to restore your comfort and peace of mind.
-            </p>
-
-            <hr class="my-10 border-brand/10" />
-
-            <h2 class="text-2xl sm:text-3xl font-display text-brand-deeper font-bold mt-10 mb-8 font-heading">Frequently Asked Questions</h2>
-
-            <div class="space-y-6 mb-12">
-                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
-                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">1. Why does my eczema itch significantly more at night during dry months?</h3>
-                    <p class="text-sm text-gray-600 font-light leading-relaxed">
-                        <strong>Direct answer:</strong> Nighttime itching worsens because your body natural cortisol levels (which calm inflammation) drop while you sleep, and skin temperature rises slightly under blankets, accelerating moisture loss. Without daytime distractions, your awareness of itch signals increases, leading to unconscious scratching. Applying a rich ceramide ointment immediately before bed and sleeping in soft cotton pajamas helps prevent nocturnal scratching.
-                    </p>
-                </div>
-
-                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
-                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">2. Is pure petroleum jelly or Vaseline safe to use for dry season eczema?</h3>
-                    <p class="text-sm text-gray-600 font-light leading-relaxed">
-                        <strong>Direct answer:</strong> Yes, 100% white petroleum jelly is one of the safest and most effective occlusive barrier protectors available. Because it contains no preservatives, fragrances, or botanical irritants, its allergy risk is virtually zero. While it does not add water on its own, applying it over slightly damp skin locks in existing moisture and prevents up to 98% of transepidermal water loss.
-                    </p>
-                </div>
-
-                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
-                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">3. Can drinking more water cure my dry season eczema?</h3>
-                    <p class="text-sm text-gray-600 font-light leading-relaxed">
-                        <strong>Direct answer:</strong> Drinking water is vital for general health, but internal hydration alone cannot cure eczema. Eczema is caused by a damaged external skin barrier that cannot hold onto water. Even if you drink gallons of water, it will quickly evaporate through microscopic cracks in your stratum corneum unless you apply a thick, lipid-rich topical emollient to seal the surface.
-                    </p>
-                </div>
-
-                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
-                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">4. Should I stop bathing daily if my eczema is flaring up?</h3>
-                    <p class="text-sm text-gray-600 font-light leading-relaxed">
-                        <strong>Direct answer:</strong> No, you do not need to skip daily baths, but you must modify how you bathe. A daily 5-to-10-minute lukewarm bath hydrates the skin and washes away accumulated dust, sweat salts, and bacteria (such as Staphylococcus aureus) that trigger infections. The critical rule is to avoid harsh soaps, pat dry gently, and seal the skin with thick cream within 3 minutes of exiting the water.
-                    </p>
-                </div>
-
-                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
-                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">5. Are topical steroid creams safe to use throughout the entire dry season?</h3>
-                    <p class="text-sm text-gray-600 font-light leading-relaxed">
-                        <strong>Direct answer:</strong> Topical corticosteroids are highly effective for putting out acute inflammatory fires, but they should not be used continuously for months at a time without medical supervision. Prolonged daily use can lead to skin thinning (atrophy), broken capillaries, and rebound flares. Dermatologists recommend using them in short 1-to-2-week courses to calm flares, followed by maintenance with non-steroidal barrier repair creams.
-                    </p>
-                </div>
-
-                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
-                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">6. Can natural unrefined shea butter replace medical eczema creams?</h3>
-                    <p class="text-sm text-gray-600 font-light leading-relaxed">
-                        <strong>Direct answer:</strong> Pure shea butter is a rich natural emollient that can provide comfort for mild dryness, but it is often not sufficient on its own for moderate-to-severe eczema. Unrefined shea butter lacks the exact physiological ratio of ceramides, cholesterol, and fatty acids needed to reconstruct damaged cellular architecture, and some raw batches may contain natural plant impurities that irritate hypersensitive skin.
-                    </p>
-                </div>
-
-                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
-                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">7. How do I stop eczema from leaving dark marks on my skin?</h3>
-                    <p class="text-sm text-gray-600 font-light leading-relaxed">
-                        <strong>Direct answer:</strong> The single most effective way to prevent dark marks is to stop inflammation and scratching as quickly as possible. Every time you scratch or allow a flare to smolder, melanocytes produce excess pigment. Treat flares promptly under doctor guidance, keep nails short, apply cold compresses to soothe sudden itching, and protect healing skin with daily mineral sunscreen.
-                    </p>
-                </div>
-
-                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
-                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">8. When should I see a dermatologist for dry season eczema?</h3>
-                    <p class="text-sm text-gray-600 font-light leading-relaxed">
-                        <strong>Direct answer:</strong> You should consult a specialist if your eczema does not improve within a week of regular emollient use, if itching disrupts your sleep or daily life, or if you notice signs of secondary bacterial infection such as yellow honey-colored crusting, pus bumps, warmth, or sudden intense pain. A dermatologist can prescribe targeted medications and design a proactive seasonal management plan.
-                    </p>
-                </div>
-            </div>
-
-            <hr class="my-10 border-brand/10" />
-
-            <!-- CTA Card with Refined Luxury Color Combination -->
-            <div class="relative overflow-hidden bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-8 sm:p-12 rounded-3xl text-center shadow-2xl border border-accent/30 my-12">
-                <!-- Subtle Background Glows -->
-                <div class="absolute -top-24 -right-24 w-64 h-64 rounded-full bg-accent/10 blur-3xl pointer-events-none"></div>
-                <div class="absolute -bottom-24 -left-24 w-64 h-64 rounded-full bg-[#5a3ba8]/20 blur-3xl pointer-events-none"></div>
-
-                <div class="relative z-10">
-                    <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-accent/20 border border-accent/40 text-accent font-semibold text-xs tracking-widest uppercase mb-4">
-                        <i class="fas fa-sparkles text-accent"></i> Specialized Dermatological Care
-                    </span>
-                    <h3 class="text-2xl sm:text-4xl font-display font-bold text-white mb-4">Soothe Itchy, Inflamed Skin This Dry Season</h3>
-                    <p class="text-white/90 max-w-2xl mx-auto mb-8 font-light text-sm sm:text-base leading-relaxed">
-                        You do not have to struggle through dry weather with uncomfortable, itchy skin. Schedule an expert consultation with our dermatology physicians at <strong class="text-accent font-semibold">Refine Skin &amp; Body Clinic</strong> in Kampala or Juba for a personalized eczema treatment and barrier repair plan.
-                    </p>
-                    <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
-                        <a href="/book-appointment" class="inline-flex items-center justify-center px-9 py-4 rounded-full bg-accent text-[#1a0f3c] font-bold text-sm tracking-wide uppercase hover:bg-white hover:text-brand-dark transition-all duration-300 shadow-xl hover:shadow-2xl hover:-translate-y-0.5">
-                            Book Your Consultation
-                        </a>
-                        <a href="/contact" class="inline-flex items-center justify-center px-8 py-4 rounded-full bg-white/10 text-white font-medium text-sm tracking-wide border border-white/20 hover:bg-white/20 transition-all duration-300">
-                            Speak to Our Specialists
-                        </a>
-                    </div>
-                </div>
-            </div>
-        ',
     ],
     // ----------------------------------------------------
     // ARTICLE: HOW LONG DO PRP RESULTS LAST?
-    // ----------------------------------------------------
     'how-long-do-prp-results-last' => [
         'slug' => 'how-long-do-prp-results-last',
         'title' => 'How Long Do PRP Results Last?',
