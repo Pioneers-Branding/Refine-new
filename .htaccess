@@ -8,6 +8,13 @@ DirectoryIndex index.php index.html
     RewriteEngine On
     RewriteBase /
 
+    # BP 14 Dec 2026: one host; server logs and build scripts are not public
+    RewriteRule ^(logs|\.git)(/|$) - [R=404,L]
+    RewriteRule (^|/)(error_log|[^/]*\.log)$ - [R=404,L]
+    RewriteRule ^(build|router|generate_sitemap)(\.php)?$ - [R=404,L]
+    RewriteCond %{HTTP_HOST} ^www\. [NC]
+    RewriteRule ^(.*)$ https://refineskinandbody.com/$1 [R=301,L]
+
     # Handle 301 Redirects
     RewriteRule ^-kampala-juba/?$ / [NC,R=301,L]
     RewriteRule ^6d-green-laser-treatment-kampala-juba/?$ /6d-green-laser-in-juba [NC,R=301,L]

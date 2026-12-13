@@ -190,6 +190,31 @@ if (!headers_sent()) {
     }
 }
 ?>
+<?php
+// BP 14 Dec 2026: pages without their own meta get one built from their heading, never the home page's.
+$bpPath = '/' . trim((string) strtok($_SERVER['REQUEST_URI'] ?? '/', '?#'), '/');
+$bpPath = preg_replace('/\.php$/', '', $bpPath);
+if ($bpPath === '/index') { $bpPath = '/'; }
+if (!isset($canonicalUrl)) { $canonicalUrl = 'https://refineskinandbody.com' . htmlspecialchars($bpPath, ENT_QUOTES); }
+$bpCity = preg_match('/-in-([a-z]+)$/', $bpPath, $bpM) ? ucfirst($bpM[1]) : '';
+if ($bpPath !== '/' && !empty($pageTitle) && (!isset($metaTitle) || ($bpCity !== '' && stripos($metaTitle, $bpCity) === false))) {
+    $bpName = rtrim(trim(html_entity_decode(strip_tags($pageTitle), ENT_QUOTES, 'UTF-8')), '. ');
+    if ($bpCity !== '' && stripos($bpName, $bpCity) === false) { $bpName .= ' in ' . $bpCity; }
+    $metaTitle = htmlspecialchars($bpName . (strlen($bpName) > 36 ? ' | Refine Clinic' : ' | Refine Skin & Body Clinic'));
+}
+if (!isset($metaDescription) && !empty($pageDescription)) { $metaDescription = $pageDescription; }
+if (isset($metaTitle)) { $metaTitle = preg_replace('/\b(treatment)\s+\1\b/i', '$1', $metaTitle); }
+if (isset($metaDescription)) {
+    $metaDescription = preg_replace('/\b(treatment)\s+\1\b/i', '$1', $metaDescription);
+    $metaDescription = trim(html_entity_decode(strip_tags($metaDescription), ENT_QUOTES, 'UTF-8'));
+    if ($bpCity !== '' && stripos($metaDescription, $bpCity) === false) { $metaDescription = 'For patients from ' . $bpCity . ': ' . $metaDescription; }
+    if (mb_strlen($metaDescription) > 158) {
+        $bpCut = mb_substr($metaDescription, 0, 157);
+        $bpDot = mb_strrpos($bpCut, '. ');
+        $metaDescription = ($bpDot !== false && $bpDot > 80) ? mb_substr($bpCut, 0, $bpDot + 1) : rtrim(mb_substr($bpCut, 0, mb_strrpos($bpCut, ' ')), ' ,;:-') . '…';
+    }
+}
+?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -213,6 +238,9 @@ if (!headers_sent()) {
     <meta name="keywords" content="<?php echo isset($metaKeywords) ? htmlspecialchars($metaKeywords) : "Skin Care Clinic Kampala, Dermatology clinics in Kampala, Dermatologist in Kampala, Skin treatments Uganda, Refine clinic juba"; ?>">
     <link rel="canonical" href="<?php echo isset($canonicalUrl) ? $canonicalUrl : "https://refineskinandbody.com"; ?>">
 
+    <?php if ($bpPath === '/'): ?>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MedicalClinic", "name": "Refine Skin & Body Clinic", "url": "https://refineskinandbody.com/", "logo": "https://refineskinandbody.com/assets/imagesfromsite/refine-logo.webp", "image": "https://refineskinandbody.com/assets/imagesfromsite/refine-logo.webp", "telephone": "+256758232889", "email": "info@refineskinandbody.com", "medicalSpecialty": "Dermatology", "address": {"@type": "PostalAddress", "streetAddress": "Forest Mall Block B, Lugogo Bypass", "addressLocality": "Kampala", "addressCountry": "UG"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Wednesday", "Friday"], "opens": "09:00", "closes": "18:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Thursday"], "opens": "10:00", "closes": "19:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "17:00"}], "sameAs": ["https://www.facebook.com/refineskinandbodyclinic", "https://www.instagram.com/refineskinandbodyclinic/"]}</script>
+    <?php endif; ?>
     <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="<?php echo isset($canonicalUrl) ? $canonicalUrl : "https://refineskinandbody.com/"; ?>">
