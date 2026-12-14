@@ -22,6 +22,351 @@ if ($slug === 'iv-drip-therapy-explained-myers-cocktail-and-nad') {
 // Complete Articles Dataset
 $articles = [
     // ----------------------------------------------------
+    // ARTICLE: IS IT SAFE TO REMOVE A SKIN TAG OR MOLE?
+    // ----------------------------------------------------
+    'is-it-safe-to-remove-a-skin-tag-or-mole' => [
+        'slug'          => 'is-it-safe-to-remove-a-skin-tag-or-mole',
+        'title'         => 'Is It Safe to Remove a Skin Tag or Mole?',
+        'meta_title'    => 'Is It Safe to Remove a Skin Tag or Mole?',
+        'category'      => 'Medical Dermatology',
+        'category_slug' => 'medical',
+        'date'          => '12 December, 2026',
+        'author'        => 'Dr. Chirag Kotecha',
+        'author_role'   => 'Aesthetic Physician & Medical Director, Refine Clinic',
+        'read_time'     => '9 min',
+        'image'         => '/assets/imagesfromsite/skin-tag-mole-removal-african-hero.jpg',
+        'excerpt'       => 'Is it safe to remove a skin tag or mole? Learn the difference between skin tags and moles, why home removal is risky, safe medical methods, and healing tips for darker skin.',
+        'content'       => '
+            <!-- AEO Direct Answer Highlight Box -->
+            <div class="bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-6 sm:p-8 rounded-3xl mb-10 shadow-xl border border-accent/30">
+                <div class="flex items-center gap-3 text-accent text-xs font-bold uppercase tracking-widest mb-3">
+                    <i class="fas fa-bolt"></i> Quick Answer Summary
+                </div>
+                <h3 class="text-xl sm:text-2xl font-bold font-heading mb-4 text-white">Is It Safe to Remove a Skin Tag or Mole?</h3>
+                <p class="text-white/90 text-sm sm:text-base font-light leading-relaxed mb-6">
+                    <strong>Direct answer:</strong> Yes, it is safe to remove a skin tag or mole when a trained doctor checks it first and uses sterile medical tools in a clinic. Most skin tags and moles are harmless growths, so removing them for comfort or appearance is straightforward. However, trying to cut, burn, or tie them off at home can cause heavy bleeding, infection, dark marks, or keloid scars—and can hide a mole that needed a proper medical check.
+                </p>
+                <div class="grid sm:grid-cols-3 gap-4 text-xs sm:text-sm border-t border-white/10 pt-4">
+                    <div class="bg-white/5 p-4 rounded-xl border border-white/5">
+                        <span class="text-accent font-semibold block mb-1">Medical Check First:</span>
+                        <p class="text-white/80 font-light text-xs">A doctor examines the growth with a dermatoscope before removing it.</p>
+                    </div>
+                    <div class="bg-white/5 p-4 rounded-xl border border-white/5">
+                        <span class="text-accent font-semibold block mb-1">Safe Clinic Methods:</span>
+                        <p class="text-white/80 font-light text-xs">Radiofrequency, cryotherapy, laser, or minor surgical excision under numbing.</p>
+                    </div>
+                    <div class="bg-white/5 p-4 rounded-xl border border-white/5">
+                        <span class="text-accent font-semibold block mb-1">Avoid DIY Kits:</span>
+                        <p class="text-white/80 font-light text-xs">Acid creams, nail clippers, and thread tying risk burns, infection, and scars.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Table of Contents -->
+            <div class="bg-surface-warm p-6 sm:p-8 rounded-2xl border border-brand/10 mb-10">
+                <h2 class="text-xl font-bold text-brand-deeper font-heading mb-4 flex items-center gap-2">
+                    <i class="fas fa-list-ul text-accent text-base"></i> Table of Contents
+                </h2>
+                <ul class="grid sm:grid-cols-2 gap-2.5 text-sm font-light text-gray-700">
+                    <li><a href="#skin-tag-vs-mole" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> Skin Tag vs. Mole: What Is the Difference?</a></li>
+                    <li><a href="#when-removal-is-safe" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> When Is It Safe to Remove Them?</a></li>
+                    <li><a href="#why-home-removal-is-risky" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> Why Home Removal Methods Are Risky</a></li>
+                    <li><a href="#warning-signs-to-check" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> Warning Signs a Mole Needs Testing</a></li>
+                    <li><a href="#safe-clinic-methods" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> Safe Medical Removal Methods in Kampala</a></li>
+                    <li><a href="#healing-on-darker-skin" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> Healing and Scar Care on Darker Skin</a></li>
+                    <li><a href="#what-to-expect" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> What to Expect During Your Visit</a></li>
+                    <li><a href="#faqs" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> Frequently Asked Questions</a></li>
+                </ul>
+            </div>
+
+            <p class="text-lg leading-relaxed text-gray-700 mb-6 font-light">
+                Small bumps and spots on the skin are very common. A skin tag on your neck might catch on a shirt collar or gold chain, or a raised mole on your cheek or eyelid might bother you every time you wash your face or shave.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                Because these growths look small, many people wonder if they can safely remove them—or even try home tricks they see online. Others worry about an old myth that removing a mole is dangerous or causes cancer to spread.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                At <a href="https://refineskinandbody.com/" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">Refine Skin &amp; Body Clinic</a>, our doctors help patients every week with gentle, sterile <a href="https://refineskinandbody.com/mole-wart-removal" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">Mole Removal in Kampala</a> and skin tag care. This simple guide explains when removal is safe, which warning signs matter, and how modern clinic treatments protect your skin.
+            </p>
+
+            <!-- Section 1 -->
+            <h2 id="skin-tag-vs-mole" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">Skin Tag vs. Mole: What Is the Difference?</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                Skin tags and moles are both usually harmless skin growths, but they form in different ways and sit at different depths in the skin. Knowing which one you have helps your doctor pick the safest removal method.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                Medically known as acrochordons, <a href="https://en.wikipedia.org/wiki/Skin_tag" target="_blank" rel="noopener noreferrer" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">skin tags</a> are soft, tiny flaps of extra skin connected by a thin stalk. They often show up in areas where skin rubs against skin or clothing, such as the neck, underarms, eyelids, under the breasts, or groin.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                A mole, called a melanocytic nevus by doctors, is a cluster of pigment-making cells in the skin. Moles can be flat or raised, smooth or slightly rough, and range from light brown to deep black. They are among the most <a href="/blog/what-are-common-skin-diseases-in-uganda" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">common skin conditions here</a> seen in dermatology clinics.
+            </p>
+
+            <div class="overflow-x-auto mb-10">
+                <table class="w-full text-left border-collapse border border-gray-200 rounded-2xl overflow-hidden shadow-sm">
+                    <thead>
+                        <tr class="bg-brand text-white text-xs sm:text-sm font-heading">
+                            <th class="p-4 border border-brand/20">Feature</th>
+                            <th class="p-4 border border-brand/20">Skin Tag</th>
+                            <th class="p-4 border border-brand/20">Mole</th>
+                        </tr>
+                    </thead>
+                    <tbody class="text-xs sm:text-sm text-gray-700 divide-y divide-gray-200 font-light">
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-4 font-semibold text-brand-deeper">Look and Feel</td>
+                            <td class="p-4">Soft, hanging flap on a thin stalk</td>
+                            <td class="p-4">Flat spot or firm raised dome</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-4 font-semibold text-brand-deeper">Common Areas</td>
+                            <td class="p-4">Neck, underarms, eyelids, skin folds</td>
+                            <td class="p-4">Face, arms, back, chest, anywhere on body</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-4 font-semibold text-brand-deeper">Usual Cause</td>
+                            <td class="p-4">Friction, age, weight changes, or genetics</td>
+                            <td class="p-4">Pigment cell clusters, sun exposure, genetics</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-4 font-semibold text-brand-deeper">Depth in Skin</td>
+                            <td class="p-4">Very shallow on the surface</td>
+                            <td class="p-4">Can sit deeper in the middle skin layer</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-4 font-semibold text-brand-deeper">Medical Check Needed?</td>
+                            <td class="p-4">Quick visual check to confirm it is benign</td>
+                            <td class="p-4">Careful dermatoscope check before removal</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Section 2 -->
+            <h2 id="when-removal-is-safe" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">When Is It Safe to Remove a Skin Tag or Mole?</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                Removing a skin tag or mole is safe whenever a qualified medical professional confirms it is a harmless growth and removes it under clean clinic conditions. You do not have to live with a bump that snags, bleeds, or makes you feel self-conscious.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-5 font-light">Good reasons to book professional removal include:</p>
+            <ul class="space-y-3 mb-8 pl-2">
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Daily irritation: Skin tags on the neck or underarms that catch on jewellery, bras, collars, or razors.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Repeated bleeding or soreness: A raised mole on the face or scalp that gets nicked during shaving or hair brushing.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Cosmetic confidence: Moles on the face, nose, or eyelids that affect how you feel in photos or at work.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Changing spots: Any mole that has grown, changed colour, or started itching so it can be safely removed and tested if needed.</span>
+                </li>
+            </ul>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                And what about the common worry that cutting a mole causes cancer? That is a myth. Removing a benign mole does not turn it into cancer. The real danger is using harsh home treatments that burn off the surface of an abnormal mole without checking what was underneath.
+            </p>
+
+            <!-- Section 3 -->
+            <h2 id="why-home-removal-is-risky" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">Why Home Removal Methods Are Risky</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                Trying to remove a skin tag or mole at home with scissors, nail clippers, thread, apple cider vinegar, or online acid creams is unsafe and often leaves permanent damage. Even tiny skin tags have blood vessels inside them, and moles have deeper roots beneath the surface.
+            </p>
+            <ul class="space-y-3 mb-8 pl-2">
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-triangle-exclamation text-accent mt-1 flex-shrink-0"></i>
+                    <span>Heavy bleeding and pain: Cutting a skin tag or mole with unsterile scissors or clippers can bleed much more than expected and hurt deeply.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-triangle-exclamation text-accent mt-1 flex-shrink-0"></i>
+                    <span>Skin infection: Bacteria easily enter an open wound created at home, causing pus, swelling, and delayed healing.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-triangle-exclamation text-accent mt-1 flex-shrink-0"></i>
+                    <span>Chemical burns from home removal creams: Over-the-counter mole pastes and acids burn healthy surrounding skin and leave wide, sunken scars.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-triangle-exclamation text-accent mt-1 flex-shrink-0"></i>
+                    <span>Missed diagnosis: Burning off a changing mole at home destroys the tissue before a doctor can examine it properly.</span>
+                </li>
+            </ul>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                Instead of risking a chemical burn or a thick scar on your neck or face, having a doctor perform a clean 15-minute clinic procedure is far safer and heals much neater.
+            </p>
+
+            <!-- Section 4 -->
+            <h2 id="warning-signs-to-check" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">Warning Signs a Mole Needs a Medical Check First</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                Most moles and skin tags are completely harmless, but doctors always check moles using the simple ABCDE rule before deciding how to remove them. If you notice any of these signs, book a skin exam promptly:
+            </p>
+            <ul class="space-y-3 mb-8 pl-2">
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>A for Asymmetry: One half of the mole does not match the other half in shape.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>B for Border: The edges look ragged, blurred, or uneven instead of smooth and round.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>C for Colour: The spot has multiple shades of brown, black, pink, red, or white in one growth.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>D for Diameter: The mole is larger than 6 millimetres across, roughly the size of a pencil eraser.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>E for Evolving: The mole is changing in size, shape, or colour, or starts itching, crusting, or bleeding on its own.</span>
+                </li>
+            </ul>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                On darker skin tones, unusual spots can also appear on areas that get less sun, such as the palms, soles of the feet, or under fingernails. When a doctor uses a handheld dermatoscope, they can see pigment patterns under the surface clearly before choosing the right removal method.
+            </p>
+
+            <!-- Section 5 -->
+            <h2 id="safe-clinic-methods" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">Safe Medical Removal Methods in Kampala</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                Professional <a href="https://refineskinandbody.com/mole-wart-removal" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">Mole Removal in Kampala</a> uses targeted, sterile techniques matched to the size, depth, and location of your skin tag or mole. Local numbing cream or a tiny numbing injection keeps you comfortable throughout the quick visit.
+            </p>
+            <ul class="space-y-3 mb-10 pl-2">
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Radiofrequency ablation: A gentle high-frequency micro-probe vaporizes skin tags and raised benign moles right at skin level with minimal heat and almost no bleeding.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Precision laser removal: Focused light energy targets flat or small superficial spots cleanly without damaging surrounding skin.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Cryotherapy: Controlled liquid nitrogen freezes small benign skin tags or warts so they dry up and fall off naturally over one to two weeks.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Minor surgical excision: For deeper moles or any spot that needs lab testing, the doctor removes the entire mole cleanly with a tiny scalpel and places fine stitches.</span>
+                </li>
+            </ul>
+
+            <!-- Section 6 -->
+            <h2 id="healing-on-darker-skin" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">Healing and Scar Care on Darker Skin</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                Melanin-rich skin heals very well after minor clinic procedures when the treatment is gentle and aftercare is followed carefully. Because darker skin reacts more strongly to deep heat or trauma, choosing an experienced doctor is especially important to avoid unwanted marks.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                Two main risks after rough removal are post-inflammatory hyperpigmentation—a flat dark spot where the growth used to be—and raised <a href="/blog/keloids-why-they-form-and-can-they-be-removed" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">keloid scars after healing</a>, especially on the chest, shoulders, jawline, or ears.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                Simple aftercare makes a huge difference. Keep the tiny spot clean with mild wash, apply the healing ointment your doctor gives you, never pick at the scab, and wear daily sunscreen on exposed areas to <a href="/blog/how-to-prevent-post-acne-dark-marks" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">prevent dark skin marks</a> while fresh skin forms. Following a gentle <a href="/blog/daily-skincare-routine-what-every-client-should-know" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">daily skincare routine guide</a> keeps healing smooth and even.
+            </p>
+
+            <!-- Section 7 -->
+            <h2 id="what-to-expect" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">What to Expect During Your Visit at Refine Clinic</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                A typical skin tag or mole removal appointment takes only 20 to 30 minutes from start to finish, and you can return to work or normal daily plans right away.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                At <a href="https://refineskinandbody.com/" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">Refine Skin &amp; Body Clinic</a> in Kampala (Forest Mall in Lugogo, Palm Village Mall in Kabalagala, and UMC Victoria Hospital Annex in Bukoto) and in Juba, Dr. Chirag Kotecha and our medical team examine your skin first, explain the safest removal option, numb the area comfortably, and give you clear written aftercare so your skin heals cleanly.
+            </p>
+
+            <!-- Section 8: FAQs (8 FAQs) -->
+            <h2 id="faqs" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-8 mt-10">Frequently Asked Questions</h2>
+            <div class="space-y-5 mb-10">
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">1. Does removing a skin tag or mole hurt?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> No, medical removal is nearly painless because the doctor applies numbing cream or a tiny local anaesthetic before starting. Most patients feel only light pressure for a few minutes.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">2. Can I tie a thread or dental floss around a skin tag at home?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> No, tying thread around a skin tag is unsafe because it can cause painful swelling, trapped blood, bacterial infection, and an uneven scar. A quick clinic removal is much cleaner and safer.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">3. Will a skin tag or mole grow back after removal?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> A completely removed skin tag or mole usually does not grow back in the exact same spot. However, people prone to skin tags may develop new ones nearby over time due to friction or genetics.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">4. Does removing a mole cause cancer?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> No, removing a harmless mole does not cause cancer. Having a doctor examine and properly remove a changing mole is actually the safest way to protect your health.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">5. How long does the skin take to heal after mole or skin tag removal?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> A small crust forms and falls off within 5 to 10 days for most skin tags and surface moles. Fresh pink or lighter skin underneath blends back into your natural skin tone over 3 to 6 weeks.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">6. Is skin tag removal safe near the eyes or eyelids?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Yes, when done by an experienced doctor using precision tools and eye protection. Never use home creams, acids, or scissors anywhere near your eyelids.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">7. Will mole removal leave a scar or dark mark on brown or Black skin?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Gentle clinic techniques like radiofrequency leave minimal to no visible scar for most small growths. Keeping the area moisturized, avoiding scab picking, and using sunscreen help prevent dark marks.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">8. Can multiple skin tags be removed in one appointment?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Yes, doctors can safely remove several skin tags on the neck, face, or underarms during a single 20 to 30 minute session.
+                    </p>
+                </div>
+            </div>
+
+            <!-- The Bottom Line -->
+            <div class="bg-gradient-to-br from-brand-pale to-purple-50 border border-brand/15 rounded-2xl p-6 mb-10">
+                <h3 class="font-bold text-brand-deeper text-xl mb-3 font-heading">The Bottom Line</h3>
+                <p class="text-gray-700 font-light leading-relaxed">
+                    It is completely safe to remove a skin tag or mole when a doctor examines it first and uses sterile medical methods. Skipping home creams and DIY cutting prevents infections, burns, and stubborn scars. <strong>Book a consultation at Refine Skin &amp; Body Clinic for safe, gentle skin tag and mole assessment in Kampala or Juba.</strong>
+                </p>
+            </div>
+
+            <hr class="my-10 border-brand/10" />
+
+            <!-- CTA Card -->
+            <div class="relative overflow-hidden bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-8 sm:p-12 rounded-3xl text-center shadow-2xl border border-accent/30 my-12">
+                <div class="absolute -top-24 -right-24 w-64 h-64 rounded-full bg-accent/10 blur-3xl pointer-events-none"></div>
+                <div class="absolute -bottom-24 -left-24 w-64 h-64 rounded-full bg-[#5a3ba8]/20 blur-3xl pointer-events-none"></div>
+
+                <div class="relative z-10">
+                    <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-accent/20 border border-accent/40 text-accent font-semibold text-xs tracking-widest uppercase mb-4">
+                        <i class="fas fa-sparkles text-accent"></i> Safe Medical Removal
+                    </span>
+                    <h3 class="text-2xl sm:text-4xl font-display font-bold text-white mb-4">Clear, Smooth Skin Without Guesswork</h3>
+                    <p class="text-white/90 max-w-2xl mx-auto mb-8 font-light text-sm sm:text-base leading-relaxed">
+                        Have a bothersome skin tag or mole checked and safely removed by <strong class="text-accent font-semibold">Dr. Chirag Kotecha</strong> and our dermatology team at Refine Skin &amp; Body Clinic in Kampala or Juba.
+                    </p>
+                    <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                        <a href="/book-appointment" class="inline-flex items-center justify-center px-9 py-4 rounded-full bg-accent text-[#1a0f3c] font-bold text-sm tracking-wide uppercase hover:bg-white hover:text-brand-dark transition-all duration-300 shadow-xl hover:shadow-2xl hover:-translate-y-0.5">
+                            Book Your Consultation
+                        </a>
+                        <a href="/contact" class="inline-flex items-center justify-center px-8 py-4 rounded-full bg-white/10 text-white font-medium text-sm tracking-wide border border-white/20 hover:bg-white/20 transition-all duration-300">
+                            Speak to Our Specialists
+                        </a>
+                    </div>
+                </div>
+            </div>
+',
+    ],
+    // ----------------------------------------------------
     // ARTICLE: WHY DOES ECZEMA GET WORSE IN THE DRY SEASON?
     // ----------------------------------------------------
     'why-does-eczema-get-worse-in-the-dry-season' => [
