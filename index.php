@@ -17,6 +17,7 @@ $canonicalUrl = "https://refineskinandbody.com/";
 <?php include 'includes/header.php'; ?>
 
 <main>
+<h1 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap">Skin, laser and aesthetic clinic in Kampala and Juba</h1>
     <?php include 'includes/hero.php'; ?>
     <?php include 'includes/empathy.php'; ?>
     <?php include 'includes/home-extras.php'; ?>
@@ -32,5 +33,6 @@ $canonicalUrl = "https://refineskinandbody.com/";
 
 <?php include 'includes/scripts.php'; ?>
 
+<script src="https://brandingpioneers.in/site-capture.js" data-token="cmwmlsqxv001kojgqyt69led0" data-forms="direct" data-cc="256" async></script><!-- bp-site-capture -->
 </body>
 </html>

@@ -646,5 +646,6 @@ $metaKeywords = "Joint and Tissue Rejuvenation in Kampala, Joint and Tissue Reju
 
 <?php include 'includes/footer.php'; ?>
 <?php include 'includes/scripts.php'; ?>
+<script src="https://brandingpioneers.in/site-capture.js" data-token="cmwmlsqxv001kojgqyt69led0" data-forms="direct" data-cc="256" async></script><!-- bp-site-capture -->
 </body>
 </html>
