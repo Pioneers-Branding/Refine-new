@@ -22,6 +22,324 @@ if ($slug === 'iv-drip-therapy-explained-myers-cocktail-and-nad') {
 // Complete Articles Dataset
 $articles = [
     // ----------------------------------------------------
+    // ARTICLE: MOUNJARO VS WEGOVY: WHAT IS THE DIFFERENCE?
+    // ----------------------------------------------------
+    'mounjaro-vs-wegovy-what-is-the-difference' => [
+        'slug'          => 'mounjaro-vs-wegovy-what-is-the-difference',
+        'title'         => 'Mounjaro® vs Wegovy®: What Is the Difference?',
+        'meta_title'    => 'Mounjaro® vs Wegovy®: What Is the Difference?',
+        'category'      => 'Medical Weight Loss',
+        'category_slug' => 'body',
+        'date'          => '15 December, 2026',
+        'author'        => 'Dr. Chirag Kotecha',
+        'author_role'   => 'Aesthetic Physician & Medical Director, Refine Clinic',
+        'read_time'     => '9 min',
+        'image'         => '/assets/imagesfromsite/mounjaro-vs-wegovy-hero.jpg',
+        'excerpt'       => 'Mounjaro® vs Wegovy®: learn the key differences in how they work, average weight loss results, side effects, dosing schedules, and how to choose safely with a doctor.',
+        'content'       => '
+            <!-- AEO Direct Answer Highlight Box -->
+            <div class="bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-6 sm:p-8 rounded-3xl mb-10 shadow-xl border border-accent/30">
+                <div class="flex items-center gap-3 text-accent text-xs font-bold uppercase tracking-widest mb-3">
+                    <i class="fas fa-bolt"></i> Quick Answer Summary
+                </div>
+                <h3 class="text-xl sm:text-2xl font-bold font-heading mb-4 text-white">Mounjaro® vs Wegovy®: What Is the Difference?</h3>
+                <p class="text-white/90 text-sm sm:text-base font-light leading-relaxed mb-6">
+                    <strong>Direct answer:</strong> The main difference between Mounjaro® and Wegovy® is the number of hunger hormones they target. Wegovy® uses semaglutide, which mimics one gut hormone (GLP-1) to lower appetite, while Mounjaro® uses tirzepatide, which mimics two gut hormones (GIP and GLP-1). Both are once-weekly injections that help you feel full longer, though clinical studies show Mounjaro® often leads to slightly higher average weight loss.
+                </p>
+                <div class="grid sm:grid-cols-3 gap-4 text-xs sm:text-sm border-t border-white/10 pt-4">
+                    <div class="bg-white/5 p-4 rounded-xl border border-white/5">
+                        <span class="text-accent font-semibold block mb-1">Active Ingredient:</span>
+                        <p class="text-white/80 font-light text-xs">Mounjaro® contains tirzepatide (dual hormone); Wegovy® contains semaglutide (single hormone).</p>
+                    </div>
+                    <div class="bg-white/5 p-4 rounded-xl border border-white/5">
+                        <span class="text-accent font-semibold block mb-1">Average Weight Loss:</span>
+                        <p class="text-white/80 font-light text-xs">Up to 20–22% body weight on Mounjaro® vs. about 15% on Wegovy® in trials.</p>
+                    </div>
+                    <div class="bg-white/5 p-4 rounded-xl border border-white/5">
+                        <span class="text-accent font-semibold block mb-1">Shared Routine:</span>
+                        <p class="text-white/80 font-light text-xs">Both are taken once a week by tiny injection and work best with healthy eating.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Table of Contents -->
+            <div class="bg-surface-warm p-6 sm:p-8 rounded-2xl border border-brand/10 mb-10">
+                <h2 class="text-xl font-bold text-brand-deeper font-heading mb-4 flex items-center gap-2">
+                    <i class="fas fa-list-ul text-accent text-base"></i> Table of Contents
+                </h2>
+                <ul class="grid sm:grid-cols-2 gap-2.5 text-sm font-light text-gray-700">
+                    <li><a href="#how-they-work" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> How Mounjaro® and Wegovy® Work</a></li>
+                    <li><a href="#side-by-side-comparison" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> Side-by-Side Comparison Table</a></li>
+                    <li><a href="#weight-loss-results" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> Which One Leads to More Weight Loss?</a></li>
+                    <li><a href="#dosing-and-schedule" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> Dosing Schedule and How You Take Them</a></li>
+                    <li><a href="#side-effects" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> Common Side Effects and Safety</a></li>
+                    <li><a href="#who-should-choose-which" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> How to Choose the Right Option</a></li>
+                    <li><a href="#medical-weight-loss-kampala" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> Doctor-Guided Weight Loss in Kampala</a></li>
+                    <li><a href="#faqs" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> Frequently Asked Questions</a></li>
+                </ul>
+            </div>
+
+            <p class="text-lg leading-relaxed text-gray-700 mb-6 font-light">
+                If you have been researching medical weight loss injections, you have almost certainly heard about Mounjaro® and Wegovy®. Both medicines have changed how doctors help people lose stubborn weight safely, without extreme crash diets or surgery.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                Because both are weekly injections that reduce hunger and cravings, many patients think they are the exact same medicine with two different brand names. In truth, they have different active ingredients, act on slightly different gut hormones, and produce different average results.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                At <a href="https://refineskinandbody.com/" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">Refine Skin &amp; Body Clinic</a>, our doctors guide patients through safe, supervised <a href="https://refineskinandbody.com/mounjaro" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">Mounjaro Weight Loss Kampala</a> programmes every week. Below is a clear, plain-language breakdown of how Mounjaro® and Wegovy® compare so you can make an informed decision with your doctor.
+            </p>
+
+            <!-- Section 1 -->
+            <h2 id="how-they-work" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">How Mounjaro® and Wegovy® Work in Your Body</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                Both Mounjaro® and Wegovy® work by copying natural gut hormones that tell your brain you are full, slow down how quickly food leaves your stomach, and help balance blood sugar after meals.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                Wegovy® contains semaglutide, a GLP-1 receptor agonist. When you eat, your gut naturally releases GLP-1 to signal fullness to your brain. Wegovy® boosts that signal all week long, helping quiet constant food thoughts and late-night snacking.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                Mounjaro® contains <a href="https://en.wikipedia.org/wiki/Tirzepatide" target="_blank" rel="noopener noreferrer" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">tirzepatide</a>, which targets two receptors instead of one: GLP-1 and GIP (glucose-dependent insulinotropic polypeptide). By activating both GIP and GLP-1 pathways together, Mounjaro® offers dual appetite suppression and strong metabolic support for blood sugar control and fat loss.
+            </p>
+
+            <!-- Section 2 -->
+            <h2 id="side-by-side-comparison" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">Mounjaro® vs. Wegovy®: Side-by-Side Comparison</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                Comparing the key facts side by side makes it easy to see where these two weekly weight loss injections overlap and where they differ.
+            </p>
+
+            <div class="overflow-x-auto mb-10">
+                <table class="w-full text-left border-collapse border border-gray-200 rounded-2xl overflow-hidden shadow-sm">
+                    <thead>
+                        <tr class="bg-brand text-white text-xs sm:text-sm font-heading">
+                            <th class="p-4 border border-brand/20">Feature</th>
+                            <th class="p-4 border border-brand/20">Mounjaro®</th>
+                            <th class="p-4 border border-brand/20">Wegovy®</th>
+                        </tr>
+                    </thead>
+                    <tbody class="text-xs sm:text-sm text-gray-700 divide-y divide-gray-200 font-light">
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-4 font-semibold text-brand-deeper">Active Ingredient</td>
+                            <td class="p-4">Tirzepatide</td>
+                            <td class="p-4">Semaglutide</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-4 font-semibold text-brand-deeper">Hormones Targeted</td>
+                            <td class="p-4">Dual action: GIP + GLP-1</td>
+                            <td class="p-4">Single action: GLP-1 only</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-4 font-semibold text-brand-deeper">How Often Taken</td>
+                            <td class="p-4">Once weekly injection</td>
+                            <td class="p-4">Once weekly injection</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-4 font-semibold text-brand-deeper">Average Weight Loss</td>
+                            <td class="p-4">Around 20% to 22% of body weight</td>
+                            <td class="p-4">Around 15% of body weight</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-4 font-semibold text-brand-deeper">Dose Range</td>
+                            <td class="p-4">2.5 mg up to 15 mg weekly</td>
+                            <td class="p-4">0.25 mg up to 2.4 mg weekly</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-4 font-semibold text-brand-deeper">Main Side Effects</td>
+                            <td class="p-4">Mild nausea, fullness, constipation</td>
+                            <td class="p-4">Mild nausea, reflux, constipation</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Section 3 -->
+            <h2 id="weight-loss-results" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">Which One Leads to More Weight Loss?</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                In large clinical studies, Mounjaro® produced higher average weight loss than Wegovy® over the same 12-to-18-month period. People taking the highest maintenance dose of Mounjaro® lost an average of 20% to 22.5% of their starting body weight, while people on Wegovy® lost around 15% on average.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                That does not mean Wegovy® is weak. Losing 15% of your body weight—for example, 15 kilograms for someone weighing 100 kilograms—can dramatically lower blood pressure, ease joint pain, improve sleep, and reduce diabetes risk.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                Your real-world progress also depends on protein intake, daily movement, hydration, and steady sleep. If you want a week-by-week view of what early progress looks like, read our <a href="/blog/how-quickly-do-you-lose-weight-on-mounjaro" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">Mounjaro weight loss timeline</a> guide.
+            </p>
+
+            <!-- Section 4 -->
+            <h2 id="dosing-and-schedule" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">Dosing Schedule and How You Take Them</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                Both Mounjaro® and Wegovy® are taken once a week on the same day each week, at any time of day, with or without food. You inject the medicine just under the skin of your tummy, thigh, or upper arm using a very thin, short needle that most patients barely feel.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                Doctors never start you at the full dose right away. Instead, both treatments follow a slow step-up plan:
+            </p>
+            <ul class="space-y-3 mb-8 pl-2">
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Starting month: You begin on the lowest starter dose (2.5 mg for Mounjaro® or 0.25 mg for Wegovy®) for 4 weeks so your stomach adjusts gently.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Gradual step-ups: Every 4 weeks, your doctor checks your comfort and appetite before deciding whether to stay at the same level or move up a step.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Maintenance dose: Many people reach great results on a middle dose and do not even need the maximum strength.</span>
+                </li>
+            </ul>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                For patients who prefer a non-injection medical option, our clinic also offers <a href="/blog/how-much-weight-can-you-lose-with-the-allurion-balloon" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">Allurion balloon weight loss</a> as a swallowable gastric balloon programme.
+            </p>
+
+            <!-- Section 5 -->
+            <h2 id="side-effects" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">Common Side Effects and Safety Checks</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                Because both medicines slow down digestion, their most common side effects are mild tummy symptoms, especially during the first few weeks or right after a dose increase.
+            </p>
+            <ul class="space-y-3 mb-8 pl-2">
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Mild nausea or feeling overly full after normal-sized meals.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Constipation, bloating, or occasional heartburn as food moves more slowly.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Temporary tiredness if you eat too little protein or forget to drink water.</span>
+                </li>
+            </ul>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                Simple habits ease most side effects quickly: eat smaller portions, chew slowly, avoid greasy or fried foods on injection days, prioritize lean protein, and drink plenty of water. Some patients also add <a href="/blog/can-iv-therapy-improve-skin-glow-overall-wellness" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">wellness and hydration support</a> when adjusting to lower calorie intake.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                Neither Mounjaro® nor Wegovy® should be used during pregnancy, while breastfeeding, or if you or a close family member have a history of medullary thyroid cancer or MEN2 syndrome. Always have a proper medical screening before starting any prescription weight loss injection.
+            </p>
+
+            <!-- Section 6 -->
+            <h2 id="who-should-choose-which" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">How to Choose Between Mounjaro® and Wegovy®</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                The right choice depends on your starting body mass index, blood sugar health, past weight loss attempts, budget, and how your body responds during doctor check-ins.
+            </p>
+            <ul class="space-y-3 mb-10 pl-2">
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Mounjaro® may suit you better if you have a higher amount of weight to lose, struggle with insulin resistance or type 2 diabetes, or tried single-hormone options before without reaching your goal.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Wegovy® may suit you better if you want a proven single-hormone GLP-1 option with strong heart-health data and steady, moderate weight reduction.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Body shaping after weight loss: Once you reach your target weight, some patients combine medical weight management with <a href="/blog/body-contouring-vs-weight-loss-whats-the-difference" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">contouring after weight loss</a> to tighten skin and sculpt stubborn pockets.</span>
+                </li>
+            </ul>
+
+            <!-- Section 7 -->
+            <h2 id="medical-weight-loss-kampala" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">Safe Medical Weight Management in Kampala</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                Buying weight loss pens from unverified online sellers or social media pages is risky because counterfeit or poorly stored pens can lose strength or cause harm. Genuine GLP-1 and GIP medicines require cold-chain storage and doctor monitoring.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                At <a href="https://refineskinandbody.com/" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">Refine Skin &amp; Body Clinic</a> in Kampala (Forest Mall in Lugogo, Palm Village Mall in Kabalagala, and UMC Victoria Hospital Annex in Bukoto) and in Juba, Dr. Chirag Kotecha and our medical team provide authentic <a href="https://refineskinandbody.com/mounjaro" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">Mounjaro Weight Loss Kampala</a> consultations, blood tests, nutrition coaching, and safe dose follow-ups tailored to your goals.
+            </p>
+
+            <!-- Section 8: FAQs (8 FAQs) -->
+            <h2 id="faqs" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-8 mt-10">Frequently Asked Questions</h2>
+            <div class="space-y-5 mb-10">
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">1. Is Mounjaro® stronger than Wegovy® for weight loss?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Yes, clinical trials show Mounjaro® usually produces greater average weight loss (around 20% to 22% of body weight) than Wegovy® (around 15%) because Mounjaro® targets two appetite hormones instead of one.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">2. Can I switch from Wegovy® to Mounjaro®?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Yes, patients can switch from Wegovy® to Mounjaro® under a doctor supervision. Your doctor will choose a safe starting dose of Mounjaro® and set the timing so you do not overlap both medicines.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">3. How quickly do you start losing weight on Mounjaro® or Wegovy®?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Most people notice reduced appetite within the first 1 to 2 weeks and begin seeing steady scale changes in weeks 3 to 6 as their dose steps up.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">4. Do Mounjaro® and Wegovy® have the same side effects?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Yes, both share similar mild stomach side effects such as nausea, fullness, constipation, and acid reflux, especially when starting or raising the dose.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">5. Will I regain weight after stopping Mounjaro® or Wegovy®?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Weight can return if you stop abruptly without changing eating and activity habits. Doctors help prevent rebound weight gain through protein-rich meals, strength exercise, and gradual maintenance plans.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">6. Do I need a strict diet while taking Mounjaro® or Wegovy®?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> You do not need an extreme diet, because the medicine naturally reduces hunger. Focusing on balanced meals with lean protein, vegetables, and water helps protect muscle and keep energy steady.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">7. Are Mounjaro® and Wegovy® safe for people without diabetes?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Yes, both tirzepatide and semaglutide are widely prescribed for medical weight management in adults without diabetes when approved by a doctor after health screening.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">8. Which injection is better if I have sensitive digestion?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Both start on very low starter doses to protect your stomach. Some patients actually report slightly gentler nausea on Mounjaro®, while others tolerate Wegovy® better—your doctor adjusts the pace to fit your body.
+                    </p>
+                </div>
+            </div>
+
+            <!-- The Bottom Line -->
+            <div class="bg-gradient-to-br from-brand-pale to-purple-50 border border-brand/15 rounded-2xl p-6 mb-10">
+                <h3 class="font-bold text-brand-deeper text-xl mb-3 font-heading">The Bottom Line</h3>
+                <p class="text-gray-700 font-light leading-relaxed">
+                    Both Mounjaro® and Wegovy® are effective once-weekly weight loss injections, with Mounjaro® targeting two hunger hormones (GIP and GLP-1) for higher average fat loss and Wegovy® targeting one hormone (GLP-1). <strong>Book a consultation at Refine Skin &amp; Body Clinic to find out which doctor-guided weight loss plan fits your body and health goals safely.</strong>
+                </p>
+            </div>
+
+            <hr class="my-10 border-brand/10" />
+
+            <!-- CTA Card -->
+            <div class="relative overflow-hidden bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-8 sm:p-12 rounded-3xl text-center shadow-2xl border border-accent/30 my-12">
+                <div class="absolute -top-24 -right-24 w-64 h-64 rounded-full bg-accent/10 blur-3xl pointer-events-none"></div>
+                <div class="absolute -bottom-24 -left-24 w-64 h-64 rounded-full bg-[#5a3ba8]/20 blur-3xl pointer-events-none"></div>
+
+                <div class="relative z-10">
+                    <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-accent/20 border border-accent/40 text-accent font-semibold text-xs tracking-widest uppercase mb-4">
+                        <i class="fas fa-sparkles text-accent"></i> Doctor-Supervised Weight Loss
+                    </span>
+                    <h3 class="text-2xl sm:text-4xl font-display font-bold text-white mb-4">Start Your Safe Weight Loss Journey</h3>
+                    <p class="text-white/90 max-w-2xl mx-auto mb-8 font-light text-sm sm:text-base leading-relaxed">
+                        Get a thorough medical check-up, personalized dosing plan, and ongoing support with <strong class="text-accent font-semibold">Dr. Chirag Kotecha</strong> at Refine Skin &amp; Body Clinic in Kampala or Juba.
+                    </p>
+                    <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                        <a href="/book-appointment" class="inline-flex items-center justify-center px-9 py-4 rounded-full bg-accent text-[#1a0f3c] font-bold text-sm tracking-wide uppercase hover:bg-white hover:text-brand-dark transition-all duration-300 shadow-xl hover:shadow-2xl hover:-translate-y-0.5">
+                            Book Your Consultation
+                        </a>
+                        <a href="/contact" class="inline-flex items-center justify-center px-8 py-4 rounded-full bg-white/10 text-white font-medium text-sm tracking-wide border border-white/20 hover:bg-white/20 transition-all duration-300">
+                            Speak to Our Specialists
+                        </a>
+                    </div>
+                </div>
+            </div>
+',
+    ],
+    // ----------------------------------------------------
     // ARTICLE: IS IT SAFE TO REMOVE A SKIN TAG OR MOLE?
     // ----------------------------------------------------
     'is-it-safe-to-remove-a-skin-tag-or-mole' => [
