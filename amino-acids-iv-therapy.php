@@ -3,7 +3,7 @@ $pageCategory = "Refine IV Lounge";
 $pageTitle = "Amino Acids <i class='text-brand font-light'>Therapy.</i>";
 $pageDescription = "A potent blend of essential amino acids for muscle recovery, enhanced performance, and optimal cellular function.";
 
-$metaTitle = "Inner Beauty IV Therapy | Refine Skin & Body Clinic";
+$metaTitle = "Amino Acids IV Therapy | Refine Skin & Body Clinic";
 $metaDescription = $pageDescription;
 ?>
 <?php include 'includes/head.php'; ?>

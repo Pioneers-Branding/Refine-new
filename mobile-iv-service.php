@@ -3,7 +3,7 @@ $pageCategory = "Refine IV Lounge";
 $pageTitle = "Mobile <i class='text-brand font-light'>IV Service.</i>";
 $pageDescription = "Premium IV therapy delivered directly to your home, hotel, or office in Kampala and Juba.";
 
-$metaTitle = "Inner Beauty IV Therapy | Refine Skin & Body Clinic";
+$metaTitle = "Mobile IV Service | Refine Skin & Body Clinic";
 $metaDescription = $pageDescription;
 ?>
 <?php include 'includes/head.php'; ?>

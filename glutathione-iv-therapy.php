@@ -3,7 +3,7 @@ $pageCategory = "Refine IV Lounge";
 $pageTitle = "Glutathione <i class='text-brand font-light'>Therapy.</i>";
 $pageDescription = "The ultimate detox and skin lightening IV drip — packed with high-dose glutathione for a brighter, more even complexion and a rejuvenated body.";
 
-$metaTitle = "Inner Beauty IV Therapy | Refine Skin & Body Clinic";
+$metaTitle = "Glutathione IV Therapy | Refine Skin & Body Clinic";
 $metaDescription = $pageDescription;
 $canonicalUrl = "https://refineskinandbody.com/glutathione-iv-therapy";
 ?>

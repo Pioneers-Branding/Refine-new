@@ -3,7 +3,7 @@ $pageCategory = "Refine IV Lounge";
 $pageTitle = "B12 & B-Complex <i class='text-brand font-light'>Therapy.</i>";
 $pageDescription = "An energizing blend of Vitamin B12 and B-Complex to combat fatigue, improve mood, and boost metabolism.";
 
-$metaTitle = "Inner Beauty IV Therapy | Refine Skin & Body Clinic";
+$metaTitle = "B12 & B-Complex IV Therapy | Refine Skin & Body Clinic";
 $metaDescription = $pageDescription;
 ?>
 <?php include 'includes/head.php'; ?>

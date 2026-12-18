@@ -3,7 +3,7 @@ $pageCategory = "Refine IV Lounge";
 $pageTitle = "Refine <i class='text-brand font-light'>IV Lounge.</i>";
 $pageDescription = "Experience premium IV therapy in a luxurious, relaxing environment at Refine Skin & Body Clinic.";
 
-$metaTitle = "Inner Beauty IV Therapy | Refine Skin & Body Clinic";
+$metaTitle = "Refine IV Lounge | Refine Skin & Body Clinic";
 $metaDescription = $pageDescription;
 ?>
 <?php $canonicalUrl = "https://refineskinandbody.com/refine-iv-lounge";

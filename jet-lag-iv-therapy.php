@@ -3,7 +3,7 @@ $pageCategory = "Refine IV Lounge";
 $pageTitle = "Jet Lag <i class='text-brand font-light'>Recovery.</i>";
 $pageDescription = "Overcome travel fatigue and rehydrate quickly with our specialized Jet Lag IV therapy.";
 
-$metaTitle = "Inner Beauty IV Therapy | Refine Skin & Body Clinic";
+$metaTitle = "Jet Lag Recovery IV Therapy | Refine Skin & Body Clinic";
 $metaDescription = $pageDescription;
 $canonicalUrl = "https://refineskinandbody.com/jet-lag-iv-therapy";
 ?>
