@@ -16116,7 +16116,7 @@ include 'includes/header.php';
                         ?>
                         <a href="/blog/<?php echo $relSlug; ?>" class="flex items-center gap-4 group">
                             <div class="w-16 h-16 rounded-xl bg-brand-pale flex-shrink-0 overflow-hidden relative">
-                                <img src="<?php echo htmlspecialchars($relArt['image']); ?>" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                                <img src="<?php echo htmlspecialchars($relArt['image']); ?>" alt="<?php echo htmlspecialchars($relArt['title']); ?>" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
                             </div>
                             <div>
                                 <span class="text-[10px] font-bold text-accent uppercase tracking-widest block"><?php echo htmlspecialchars($relArt['category']); ?></span>
