@@ -204,6 +204,16 @@ if ($bpPath !== '/' && !empty($pageTitle) && (!isset($metaTitle) || ($bpCity !==
 }
 if (!isset($metaDescription) && !empty($pageDescription)) { $metaDescription = $pageDescription; }
 if (isset($metaTitle)) { $metaTitle = preg_replace('/\b(treatment)\s+\1\b/i', '$1', $metaTitle); }
+/*BP-SEO-FIT*/
+if (isset($metaTitle)) {
+    $bpT = trim(html_entity_decode(strip_tags((string) $metaTitle), ENT_QUOTES, 'UTF-8'));
+    if (mb_strlen($bpT) > 65) {
+        $bpT2 = preg_replace('/\s*\|\s*Refine Skin (&|and) Body Clinic$/u', ' | Refine Clinic', $bpT);
+        if (mb_strlen($bpT2) > 65) { $bpT2 = preg_replace('/\s*\|\s*Refine[^|]*$/u', '', $bpT); }
+        if (mb_strlen($bpT2) > 65) { $bpT2 = rtrim(preg_replace('/\s+\S*$/u', '', mb_substr($bpT2, 0, 65)), ' -|:,'); }
+        $metaTitle = htmlspecialchars($bpT2, ENT_QUOTES, 'UTF-8');
+    }
+}
 if (isset($metaDescription)) {
     $metaDescription = preg_replace('/\b(treatment)\s+\1\b/i', '$1', $metaDescription);
     $metaDescription = trim(html_entity_decode(strip_tags($metaDescription), ENT_QUOTES, 'UTF-8'));
