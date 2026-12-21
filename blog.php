@@ -22,6 +22,620 @@ if ($slug === 'iv-drip-therapy-explained-myers-cocktail-and-nad') {
 // Complete Articles Dataset
 $articles = [
     // ----------------------------------------------------
+    // ARTICLE: CAN HAIR GROW BACK AFTER TRACTION ALOPECIA?
+    // ----------------------------------------------------
+    'can-hair-grow-back-after-traction-alopecia' => [
+        'slug'          => 'can-hair-grow-back-after-traction-alopecia',
+        'title'         => 'Can Hair Grow Back After Traction Alopecia?',
+        'meta_title'    => 'Can Hair Grow Back After Traction Alopecia?',
+        'category'      => 'Hair Restoration & PRP',
+        'category_slug' => 'hair-prp',
+        'date'          => '21 December, 2026',
+        'author'        => 'Dr. Chirag Kotecha',
+        'author_role'   => 'Aesthetic Physician & Medical Director, Refine Clinic',
+        'read_time'     => '9 min',
+        'image'         => '/assets/imagesfromsite/traction-alopecia-african-hero.jpg',
+        'excerpt'       => 'Can hair grow back after traction alopecia? Learn how early-stage vs. late-stage edge loss heals, low-tension styling tips, PRP hair therapy, and hair transplant options.',
+        'content'       => '
+            <!-- AEO Direct Answer Highlight Box -->
+            <div class="bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-6 sm:p-8 rounded-3xl mb-10 shadow-xl border border-accent/30">
+                <div class="flex items-center gap-3 text-accent text-xs font-bold uppercase tracking-widest mb-3">
+                    <i class="fas fa-bolt"></i> Quick Answer Summary
+                </div>
+                <h3 class="text-xl sm:text-2xl font-bold font-heading mb-4 text-white">Can Hair Grow Back After Traction Alopecia?</h3>
+                <p class="text-white/90 text-sm sm:text-base font-light leading-relaxed mb-6">
+                    <strong>Direct answer:</strong> Yes, hair can grow back after traction alopecia if you stop pulling on your hair early—before the hair follicles become permanently scarred. In early-stage traction alopecia, switching to loose, low-tension hairstyles and supporting the scalp with gentle medical care often brings edges back within 3 to 6 months. In late-stage traction alopecia where shiny scar tissue has formed, hair will not regrow on its own, though a hair transplant can restore natural fullness.
+                </p>
+                <div class="grid sm:grid-cols-3 gap-4 text-xs sm:text-sm border-t border-white/10 pt-4">
+                    <div class="bg-white/5 p-4 rounded-xl border border-white/5">
+                        <span class="text-accent font-semibold block mb-1">Early Stage:</span>
+                        <p class="text-white/80 font-light text-xs">Tiny hairs and open pores are still present; regrowth is very likely once tension stops.</p>
+                    </div>
+                    <div class="bg-white/5 p-4 rounded-xl border border-white/5">
+                        <span class="text-accent font-semibold block mb-1">Medical Boosters:</span>
+                        <p class="text-white/80 font-light text-xs">PRP hair therapy, topical minoxidil, and anti-inflammatory lotions wake up weak follicles.</p>
+                    </div>
+                    <div class="bg-white/5 p-4 rounded-xl border border-white/5">
+                        <span class="text-accent font-semibold block mb-1">Late Stage:</span>
+                        <p class="text-white/80 font-light text-xs">Smooth, shiny scarred skin needs FUE hair transplant surgery for permanent edges.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Table of Contents -->
+            <div class="bg-surface-warm p-6 sm:p-8 rounded-2xl border border-brand/10 mb-10">
+                <h2 class="text-xl font-bold text-brand-deeper font-heading mb-4 flex items-center gap-2">
+                    <i class="fas fa-list-ul text-accent text-base"></i> Table of Contents
+                </h2>
+                <ul class="grid sm:grid-cols-2 gap-2.5 text-sm font-light text-gray-700">
+                    <li><a href="#what-is-traction-alopecia" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> What Is Traction Alopecia?</a></li>
+                    <li><a href="#early-vs-late-stage" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> Early vs. Late Stage: Will Your Hair Grow Back?</a></li>
+                    <li><a href="#common-causes" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> Hairstyles and Habits That Cause Edge Loss</a></li>
+                    <li><a href="#steps-for-regrowth" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> Simple Steps to Help Edges Grow Back</a></li>
+                    <li><a href="#medical-treatments" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> Medical Treatments: PRP, Minoxidil &amp; Transplants</a></li>
+                    <li><a href="#scalp-checks" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> Why a Proper Scalp Check Matters</a></li>
+                    <li><a href="#kampala-hair-care" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> Hair Restoration Care in Kampala</a></li>
+                    <li><a href="#faqs" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> Frequently Asked Questions</a></li>
+                </ul>
+            </div>
+
+            <p class="text-lg leading-relaxed text-gray-700 mb-6 font-light">
+                Noticing thinning edges around your temples or a receding hairline after years of braids, weaves, or tight buns can feel deeply discouraging. Many women and men worry that once the front hairline starts moving back, it is gone forever.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                The good news is that hair loss from pulling is often reversible when caught in time. Your scalp gives clear early warning signs long before permanent scarring happens.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                At <a href="https://refineskinandbody.com/" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">Refine Skin &amp; Body Clinic</a>, a trusted <a href="https://refineskinandbody.com/" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">Skin Clinic in Kampala</a>, our doctors help patients recover thinning hairlines every week. This guide explains how to tell whether your hair can grow back naturally and which treatments give the best results.
+            </p>
+
+            <!-- Section 1 -->
+            <h2 id="what-is-traction-alopecia" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">What Is Traction Alopecia?</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                Medically described as <a href="https://en.wikipedia.org/wiki/Traction_alopecia" target="_blank" rel="noopener noreferrer" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">traction alopecia</a>, this form of hair loss happens when repeated pulling tension slowly loosens hair roots and inflames the hair follicles. Unlike genetic pattern baldness or autoimmune hair loss, traction alopecia is caused by physical stress on the hair shaft.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                In the beginning, you might feel a sore, tight scalp after getting your hair styled, or see tiny white bumps and redness along the hairline. Over months of repeated pulling, hairs snap off and follicles shrink until bare patches appear at the temples, forehead, or nape of the neck.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                A classic clue doctors look for is the fringe sign—a thin strip of short baby hairs left right at the front edge, with a wider bare band just behind it.
+            </p>
+
+            <!-- Section 2 -->
+            <h2 id="early-vs-late-stage" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">Early vs. Late Stage: Will Your Hair Grow Back?</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                Whether hair grows back depends on one simple question: are the hair follicles still alive under the skin, or has long-term inflammation replaced them with scar tissue?
+            </p>
+
+            <div class="overflow-x-auto mb-8">
+                <table class="w-full text-left border-collapse border border-gray-200 rounded-2xl overflow-hidden shadow-sm">
+                    <thead>
+                        <tr class="bg-brand text-white text-xs sm:text-sm font-heading">
+                            <th class="p-4 border border-brand/20">Stage</th>
+                            <th class="p-4 border border-brand/20">What Your Scalp Looks Like</th>
+                            <th class="p-4 border border-brand/20">Chance of Regrowth</th>
+                        </tr>
+                    </thead>
+                    <tbody class="text-xs sm:text-sm text-gray-700 divide-y divide-gray-200 font-light">
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-4 font-semibold text-brand-deeper">Early-Stage Traction Alopecia</td>
+                            <td class="p-4">Tender scalp, small bumps, broken hairs, visible follicle pores</td>
+                            <td class="p-4">High—often regrows in 3 to 6 months once pulling stops</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-4 font-semibold text-brand-deeper">Mid-Stage Thinning</td>
+                            <td class="p-4">Noticeable bare patches at temples, fine wispy hairs</td>
+                            <td class="p-4">Moderate to good with low-tension care plus medical therapy</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-4 font-semibold text-brand-deeper">Late-Stage Hair Loss</td>
+                            <td class="p-4">Smooth, shiny skin with no visible pores or tiny hairs</td>
+                            <td class="p-4">Natural regrowth unlikely; FUE hair transplant restores hair</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                Even if a patch has looked thin for a year or two, a dermatologist using a magnified scalp camera can often spot tiny dormant follicles waiting to recover.
+            </p>
+
+            <!-- Section 3 -->
+            <h2 id="common-causes" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">Hairstyles and Habits That Cause Edge Loss</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                Traction alopecia is especially common with protective styles that are braided too tightly or worn for too long without a break. Tightness does not make a style neater or healthier—if it hurts or gives you a headache, it is damaging your roots.
+            </p>
+            <ul class="space-y-3 mb-10 pl-2">
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Tight box braids, cornrows, and twists: Heavy extensions pull continuously on delicate temple hairs, especially when braided right onto tiny baby hairs.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Sew-in weaves and glued wigs: Wig glue, tight wig combs, and heavy tracks rub and tug along the exact same hairline week after week.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>High ponytails, slick buns, and tight headscarves: Pulling hair straight back daily with strong gel and elastic bands creates constant friction on the temples.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Heat and chemical relaxers combined with tension: Relaxed or heat-treated hair is weaker, so adding tight braids on top makes breakage and follicle damage happen much faster.</span>
+                </li>
+            </ul>
+
+            <!-- Section 4 -->
+            <h2 id="steps-for-regrowth" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">Simple Steps to Help Edges Grow Back</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                The most important step for hair regrowth is removing all pulling force immediately. Without stopping tension first, no oil, serum, or clinic treatment can save stressed hair roots.
+            </p>
+            <ul class="space-y-3 mb-10 pl-2">
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Wear loose, low-tension hairstyles: Choose soft twists without heavy extensions, loose afro styles, or gentle knotless braids kept loose at the edges.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Leave your edges out: Ask your stylist never to braid tiny hairline hairs into extensions or cornrows.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Take style breaks: Limit braided styles to 4 to 6 weeks and give your scalp at least 2 weeks of rest in between.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Sleep on satin or silk: Cotton pillowcases tug and dry out fragile edges while you sleep; a loose satin bonnet or pillowcase protects regrowth.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Keep your scalp clean and gentle: Wash buildup gently with mild shampoo and skip harsh edge gels or tight headbands while healing.</span>
+                </li>
+            </ul>
+
+            <!-- Section 5 -->
+            <h2 id="medical-treatments" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">Medical Treatments That Boost Regrowth</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                If your edges have not started filling in after 2 to 3 months of loose styling, medical hair restoration treatments can calm scalp inflammation and stimulate sluggish follicles back into the active growth phase.
+            </p>
+            <ul class="space-y-3 mb-10 pl-2">
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Anti-inflammatory scalp lotions: In early red or bumpy traction alopecia, short doctor-prescribed soothing lotions calm follicle swelling before scarring starts.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Topical minoxidil: A well-studied medical lotion or foam that increases blood flow to resting follicles and thickens fine regrowth.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>PRP hair therapy: Platelet-rich plasma uses growth factors from a small sample of your own blood to awaken weak hair roots. Read more about <a href="/blog/is-prp-hair-restoration-worth-it-recovery-explained" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">PRP hair restoration recovery</a> and <a href="/blog/how-long-do-prp-results-last" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">how long PRP lasts</a> to see if it fits your stage.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>FUE hair transplant: When follicles are permanently scarred, moving healthy hair roots from the back of the scalp restores a natural hairline. You can explore <a href="/blog/how-much-is-a-hair-transplant-in-uganda" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">hair transplant cost Uganda</a> in our detailed guide.</span>
+                </li>
+            </ul>
+
+            <!-- Section 6 -->
+            <h2 id="scalp-checks" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">Why a Proper Scalp Check Matters</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                Not every bare spot along the hairline is simple traction alopecia. Fungal scalp infections, autoimmune patchy hair loss (alopecia areata), frontal fibrosing alopecia, and other <a href="/blog/what-are-common-skin-diseases-in-uganda" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">common skin conditions here</a> can look very similar at first glance.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                Bare scalp patches also lose their natural hair shade from strong equatorial sunlight. During a clinical exam, a doctor checks whether the skin is healthy or if any unusual crusting, bleeding sore, or changing dark spot needs medical attention through <a href="https://refineskinandbody.com/skin-cancer" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">skin cancer screening</a>. Getting an accurate diagnosis saves months of guessing with random oils.
+            </p>
+
+            <!-- Section 7 -->
+            <h2 id="kampala-hair-care" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">Hair Restoration Care at Refine Skin &amp; Body Clinic</h2>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                At <a href="https://refineskinandbody.com/" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">Refine Skin &amp; Body Clinic</a>, a leading <a href="https://refineskinandbody.com/" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">Skin Clinic in Kampala</a> with branches at Forest Mall in Lugogo, Palm Village Mall in Kabalagala, and UMC Victoria Hospital Annex in Bukoto (plus Juba), Dr. Chirag Kotecha and our dermatology team inspect your scalp under magnification, check for nutrient or hormonal gaps, and tailor gentle medical treatments—from PRP hair therapy to hair transplants and <a href="https://refineskinandbody.com/skin-cancer-in-bukoto" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">scalp skin checks in Bukoto</a> or <a href="https://refineskinandbody.com/skin-cancer-in-kabalagala" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">skin checks in Kabalagala</a>.
+            </p>
+
+            <!-- Section 8: FAQs (8 FAQs) -->
+            <h2 id="faqs" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-8 mt-10">Frequently Asked Questions</h2>
+            <div class="space-y-5 mb-10">
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">1. How long does it take for hair to grow back after traction alopecia?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> In early-stage traction alopecia, soft baby hairs usually start appearing within 3 to 6 months after switching to loose, tension-free hairstyles. Full thickness can take 6 to 12 months because hair grows slowly.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">2. Can traction alopecia ever be permanent?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Yes, if tight pulling continues for years, repeated inflammation destroys the hair follicles and leaves smooth scar tissue where hair cannot regrow naturally. A hair transplant is needed for permanent scarred areas.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">3. Do rosemary oil or castor oil cure traction alopecia?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Gentle scalp massage with mild oils can keep hair soft and reduce dryness, but oil alone will not regrow edges if you keep wearing tight braids or wigs. Removing tension and using proven medical treatments work much better.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">4. Is PRP effective for traction alopecia?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Yes, PRP hair therapy works very well for early and mid-stage traction alopecia where follicles are weak but still alive. It boosts blood supply and wakes up dormant roots over 3 to 4 sessions.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">5. Can I still wear braids while recovering from edge loss?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> It is best to rest completely from tight braids and wigs for a few months. If you do braid, choose lightweight, loose knotless styles and leave your fragile front edges completely unbraided.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">6. How do I know if my hair follicles are dead or alive?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> If you still see tiny dots (pores) or fine fuzzy hairs on the thin patch, your follicles are usually alive. Smooth, glossy, poreless skin often means scarring—a doctor with a dermatoscope can confirm this in minutes.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">7. Does traction alopecia happen to men and children too?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Yes, men who wear tight locs, cornrows, or man-buns and children with tight school braids or ponytails can all develop traction alopecia if styles pull too hard.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">8. Can a hair transplant fix a scarred hairline from tight braids?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Yes, once any active scalp inflammation has calmed down, an FUE hair transplant can safely place healthy, permanent hair follicles along your temples and front hairline.
+                    </p>
+                </div>
+            </div>
+
+            <!-- The Bottom Line -->
+            <div class="bg-gradient-to-br from-brand-pale to-purple-50 border border-brand/15 rounded-2xl p-6 mb-10">
+                <h3 class="font-bold text-brand-deeper text-xl mb-3 font-heading">The Bottom Line</h3>
+                <p class="text-gray-700 font-light leading-relaxed">
+                    Hair can grow back after traction alopecia as long as you act early and stop pulling on your roots. Switching to loose, low-tension hairstyles gives your follicles room to heal, while medical options like minoxidil, PRP hair therapy, or hair transplantation restore thicker edges when needed. <strong>Book a scalp consultation at Refine Skin &amp; Body Clinic in Kampala or Juba to get a clear diagnosis and regrowth plan.</strong>
+                </p>
+            </div>
+
+            <hr class="my-10 border-brand/10" />
+
+            <!-- CTA Card -->
+            <div class="relative overflow-hidden bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-8 sm:p-12 rounded-3xl text-center shadow-2xl border border-accent/30 my-12">
+                <div class="absolute -top-24 -right-24 w-64 h-64 rounded-full bg-accent/10 blur-3xl pointer-events-none"></div>
+                <div class="absolute -bottom-24 -left-24 w-64 h-64 rounded-full bg-[#5a3ba8]/20 blur-3xl pointer-events-none"></div>
+
+                <div class="relative z-10">
+                    <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-accent/20 border border-accent/40 text-accent font-semibold text-xs tracking-widest uppercase mb-4">
+                        <i class="fas fa-sparkles text-accent"></i> Hair &amp; Scalp Restoration
+                    </span>
+                    <h3 class="text-2xl sm:text-4xl font-display font-bold text-white mb-4">Restore Your Hairline With Confidence</h3>
+                    <p class="text-white/90 max-w-2xl mx-auto mb-8 font-light text-sm sm:text-base leading-relaxed">
+                        Not sure whether your edges can regrow naturally or need PRP or transplant support? Meet <strong class="text-accent font-semibold">Dr. Chirag Kotecha</strong> and our hair specialists at Refine Skin &amp; Body Clinic in Kampala or Juba.
+                    </p>
+                    <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                        <a href="/book-appointment" class="inline-flex items-center justify-center px-9 py-4 rounded-full bg-accent text-[#1a0f3c] font-bold text-sm tracking-wide uppercase hover:bg-white hover:text-brand-dark transition-all duration-300 shadow-xl hover:shadow-2xl hover:-translate-y-0.5">
+                            Book Your Consultation
+                        </a>
+                        <a href="/contact" class="inline-flex items-center justify-center px-8 py-4 rounded-full bg-white/10 text-white font-medium text-sm tracking-wide border border-white/20 hover:bg-white/20 transition-all duration-300">
+                            Speak to Our Specialists
+                        </a>
+                    </div>
+                </div>
+            </div>
+',
+    ],
+    // ----------------------------------------------------
+    // ARTICLE: DOES DARK SKIN NEED SUNSCREEN? {COMPLETE GUIDE}
+    // ----------------------------------------------------
+    'does-dark-skin-need-sunscreen-complete-guide' => [
+        'slug'          => 'does-dark-skin-need-sunscreen-complete-guide',
+        'title'         => 'Does Dark Skin Need Sunscreen? {Complete Guide}',
+        'meta_title'    => 'Does Dark Skin Need Sunscreen? {Complete Guide}',
+        'category'      => 'Medical Dermatology',
+        'category_slug' => 'medical',
+        'date'          => '18 December, 2026',
+        'author'        => 'Dr. Chirag Kotecha',
+        'author_role'   => 'Aesthetic Physician & Medical Director, Refine Clinic',
+        'read_time'     => '9 min',
+        'image'         => '/assets/imagesfromsite/dark-skin-sunscreen-african-woman.jpg',
+        'excerpt'       => 'Does dark skin need sunscreen? Yes—melanin only gives about SPF 13. Learn how daily broad-spectrum SPF prevents dark spots, melasma, premature aging, and skin cancer without white cast.',
+        'content'       => '
+            <!-- AEO Direct Answer Highlight Box -->
+            <div class="bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-6 sm:p-8 rounded-3xl mb-10 shadow-xl border border-accent/30">
+                <div class="flex items-center gap-3 text-accent text-xs font-bold uppercase tracking-widest mb-3">
+                    <i class="fas fa-bolt"></i> Quick Answer Summary
+                </div>
+                <h3 class="text-xl sm:text-2xl font-bold font-heading mb-4 text-white">Does Dark Skin Need Sunscreen?</h3>
+                <p class="text-white/90 text-sm sm:text-base font-light leading-relaxed mb-6">
+                    <strong>Direct answer:</strong> Yes, dark skin definitely needs daily sunscreen. While natural melanin gives rich skin some built-in sun protection—roughly equal to SPF 13—it is not enough to block ultraviolet (UVA and UVB) rays. Without broad-spectrum SPF 30 or higher, dark skin still suffers from stubborn dark spots, melasma, uneven skin tone, premature aging, and even skin cancer, which is often spotted later on deeper complexions.
+                </p>
+                <div class="grid sm:grid-cols-3 gap-4 text-xs sm:text-sm border-t border-white/10 pt-4">
+                    <div class="bg-white/5 p-4 rounded-xl border border-white/5">
+                        <span class="text-accent font-semibold block mb-1">Natural Limit:</span>
+                        <p class="text-white/80 font-light text-xs">Melanin only offers roughly SPF 13, far below the SPF 30+ doctors recommend.</p>
+                    </div>
+                    <div class="bg-white/5 p-4 rounded-xl border border-white/5">
+                        <span class="text-accent font-semibold block mb-1">Even Skin Tone:</span>
+                        <p class="text-white/80 font-light text-xs">Daily SPF stops sun rays from darkening acne marks, eczema scars, and melasma.</p>
+                    </div>
+                    <div class="bg-white/5 p-4 rounded-xl border border-white/5">
+                        <span class="text-accent font-semibold block mb-1">Cancer Protection:</span>
+                        <p class="text-white/80 font-light text-xs">Lowers UV damage and helps catch rare melanomas on palms, soles, or nails early.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Table of Contents -->
+            <div class="bg-surface-warm p-6 sm:p-8 rounded-2xl border border-brand/10 mb-10">
+                <h2 class="text-xl font-bold text-brand-deeper font-heading mb-4 flex items-center gap-2">
+                    <i class="fas fa-list-ul text-accent text-base"></i> Table of Contents
+                </h2>
+                <ul class="grid sm:grid-cols-2 gap-2.5 text-sm font-light text-gray-700">
+                    <li><a href="#why-melanin-is-not-enough" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> Why Natural Melanin Is Not Enough</a></li>
+                    <li><a href="#how-sun-affects-dark-skin" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> What Sun Damage Looks Like on Dark Skin</a></li>
+                    <li><a href="#skin-cancer-and-dark-skin" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> Skin Cancer Risk on Melanin-Rich Skin</a></li>
+                    <li><a href="#how-to-choose-sunscreen" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> How to Choose Sunscreen Without White Cast</a></li>
+                    <li><a href="#how-much-and-when" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> How Much to Apply and When to Reapply</a></li>
+                    <li><a href="#sunscreen-and-vitamin-d" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> Will Sunscreen Block Vitamin D?</a></li>
+                    <li><a href="#skin-checks-in-uganda" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> Expert Sun Care and Skin Checks in Uganda</a></li>
+                    <li><a href="#faqs" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> Frequently Asked Questions</a></li>
+                </ul>
+            </div>
+
+            <p class="text-lg leading-relaxed text-gray-700 mb-6 font-light">
+                For years, one of the biggest skincare myths around the world—especially across East Africa—has been that people with dark skin do not need sunscreen. Because Black and brown skin rarely turns bright red or peels after a walk in the sun, it is easy to assume the sun is not causing any harm.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                Living near the equator means our UV index stays high all year round, even on cloudy or rainy days. Over time, daily ultraviolet light quietly triggers dark patches, uneven tone, fine lines, and deeper cell damage beneath the surface.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                At <a href="https://refineskinandbody.com/" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">Refine Skin &amp; Body Clinic</a>, a trusted <a href="https://refineskinandbody.com/" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">Skin Clinic in Uganda</a>, our dermatology team sees every day how wearing the right SPF transforms dark skin—keeping it clear, even-toned, and healthy for life.
+            </p>
+
+            <!-- Section 1 -->
+            <h2 id="why-melanin-is-not-enough" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">Why Natural Melanin Is Not Enough</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                Melanin is the natural pigment that gives brown and Black skin its rich colour and shields skin cells from part of the sun ultraviolet energy. However, dermatologists measure that natural melanin protection at only about SPF 13 in the deepest skin tones, while daily medical guidelines recommend at least SPF 30.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                Sunlight carries two main types of damaging rays:
+            </p>
+            <ul class="space-y-3 mb-8 pl-2">
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>UVB rays: These affect the top layer of skin, causing sunburn, tanning, and surface pigment triggers. Melanin blocks some UVB, which is why dark skin burns less visibly.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>UVA rays: These longer rays travel deeper into the skin all day long, even through clouds and glass windows, breaking down collagen and worsening dark spots.</span>
+                </li>
+            </ul>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                Using <a href="https://en.wikipedia.org/wiki/Sunscreen" target="_blank" rel="noopener noreferrer" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">sunscreen</a> every morning gives your melanin the backup it needs so UVA and UVB rays cannot quietly damage your skin barrier.
+            </p>
+
+            <!-- Section 2 -->
+            <h2 id="how-sun-affects-dark-skin" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">What Sun Damage Looks Like on Dark Skin</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                Instead of peeling or turning bright red, sun damage on dark skin usually shows up as uneven pigmentation, dullness, and dark marks that refuse to fade. Every time sunlight hits melanin-rich skin without protection, pigment cells go into overdrive.
+            </p>
+            <ul class="space-y-3 mb-8 pl-2">
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Post-inflammatory hyperpigmentation: Dark spots left behind by pimples, insect bites, or eczema become much darker and stay for months longer when exposed to daylight. Daily SPF helps <a href="/blog/how-to-prevent-post-acne-dark-marks" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">prevent post-acne dark marks</a> from deepening.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Melasma: Brown or greyish patches on the cheeks, forehead, and upper lip flare up quickly from sun heat and visible light. Even prescription creams cannot clear <a href="/blog/can-melasma-be-removed-permanently" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">stubborn melasma dark patches</a> if you skip morning sunscreen.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Premature aging: While dark skin ages more slowly thanks to thicker collagen, unprotected UVA exposure still leads to rough texture, sagging around the eyes, and fine lines over time.</span>
+                </li>
+            </ul>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                If you spend money on vitamin C serums, brightening creams, or chemical peels without wearing sunscreen, sunlight immediately undoes your progress.
+            </p>
+
+            <!-- Section 3 -->
+            <h2 id="skin-cancer-and-dark-skin" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">Skin Cancer Risk on Melanin-Rich Skin</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                Yes, people with dark skin can get skin cancer—and although it occurs less often than in very fair skin, it is frequently diagnosed at a later, more dangerous stage because many people assume they are immune.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                On African and other darker skin tones, serious skin cancers such as acral lentiginous melanoma often appear in areas with less pigment or less sun protection, including the palms of the hands, soles of the feet, inside the mouth, or as a dark stripe under a fingernail or toenail. Squamous cell carcinoma can also develop in old burn scars or chronic wounds.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                Wearing daily sunscreen protects exposed skin from cumulative UV damage, and regular check-ups help catch unusual spots early. If you ever notice a changing mole, a non-healing sore, or a new dark band under a nail, book a medical evaluation through our <a href="https://refineskinandbody.com/skin-cancer" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">skin cancer screening service</a> right away. You can also learn about <a href="/blog/what-are-common-skin-diseases-in-uganda" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">common skin conditions here</a> to know which skin changes need a doctor.
+            </p>
+
+            <!-- Section 4 -->
+            <h2 id="how-to-choose-sunscreen" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">How to Choose Sunscreen Without a White Cast</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                The number one reason people with dark skin stop wearing sunscreen is the chalky grey or purple white cast left behind by old-fashioned zinc creams. Thankfully, modern formulas blend cleanly into deep skin tones with zero residue.
+            </p>
+
+            <div class="overflow-x-auto mb-8">
+                <table class="w-full text-left border-collapse border border-gray-200 rounded-2xl overflow-hidden shadow-sm">
+                    <thead>
+                        <tr class="bg-brand text-white text-xs sm:text-sm font-heading">
+                            <th class="p-4 border border-brand/20">Sunscreen Type</th>
+                            <th class="p-4 border border-brand/20">Finish on Dark Skin</th>
+                            <th class="p-4 border border-brand/20">Best For</th>
+                        </tr>
+                    </thead>
+                    <tbody class="text-xs sm:text-sm text-gray-700 divide-y divide-gray-200 font-light">
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-4 font-semibold text-brand-deeper">Chemical / Organic SPF</td>
+                            <td class="p-4">Completely invisible, zero white cast</td>
+                            <td class="p-4">Everyday wear under makeup or bare skin</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-4 font-semibold text-brand-deeper">Tinted Mineral SPF</td>
+                            <td class="p-4">Blends naturally using iron oxides</td>
+                            <td class="p-4">Melasma, sensitive skin, and dark spots</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-4 font-semibold text-brand-deeper">Plain Mineral (Zinc/Titanium)</td>
+                            <td class="p-4">Often leaves a chalky grey cast unless micronized</td>
+                            <td class="p-4">Very sensitive skin or babies</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p class="text-gray-700 leading-relaxed mb-5 font-light">Look for these simple words on the bottle:</p>
+            <ul class="space-y-3 mb-10 pl-2">
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Broad-spectrum SPF 30 or SPF 50: Broad-spectrum means it blocks both UVA and UVB rays.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Gel, fluid, or sheer lotion texture: Lightweight chemical sunscreens melt clear into oily or acne-prone skin without greasiness.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Tinted sunscreen with iron oxides: Ideal if you have melasma or dark patches, because iron oxides also block visible indoor and outdoor light that worsens pigment.</span>
+                </li>
+            </ul>
+
+            <!-- Section 5 -->
+            <h2 id="how-much-and-when" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">How Much Sunscreen to Apply and When to Reapply</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                Most people apply far too little sunscreen, which cuts the SPF protection in half. Follow the easy two-finger rule: squeeze two full strips of sunscreen along your index and middle fingers for your face and neck every morning as the final step of your <a href="/blog/daily-skincare-routine-what-every-client-should-know" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">daily skincare routine guide</a>.
+            </p>
+            <ul class="space-y-3 mb-10 pl-2">
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Apply 15 minutes before going outside: Give the formula a few minutes to settle smoothly onto your skin.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Do not forget ears, neck, and hands: These areas get daily sun while driving or walking.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Reapply every 2 hours outdoors: Reapply sooner if you sweat heavily or wipe your face, and pair SPF with hats and sunglasses as part of <a href="/blog/top-10-daily-skincare-habits-healthy-glowing-skin" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">healthy daily skin habits</a>.</span>
+                </li>
+            </ul>
+
+            <!-- Section 6 -->
+            <h2 id="sunscreen-and-vitamin-d" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">Will Sunscreen Cause Vitamin D Deficiency?</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                No, wearing daily facial sunscreen does not stop your body from making vitamin D in real life. Small amounts of sunlight still reach your arms and legs during normal outdoor movement, and no sunscreen blocks 100% of UVB rays.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                If a blood test ever shows your vitamin D level is low—which can happen in darker skin tones because melanin naturally slows vitamin D production—eating vitamin D-rich foods or taking a simple daily supplement is far safer than risking unprotected sun exposure.
+            </p>
+
+            <!-- Section 7 -->
+            <h2 id="skin-checks-in-uganda" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">Expert Sun Protection and Skin Checks in Uganda</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                Whether you want to clear stubborn dark spots, protect your skin after a chemical peel or laser session, or get a suspicious mole checked, medical guidance makes everything simpler and safer.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                At <a href="https://refineskinandbody.com/" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">Refine Skin &amp; Body Clinic</a>, our leading <a href="https://refineskinandbody.com/" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">Skin Clinic in Uganda</a> with Kampala branches at Forest Mall in Lugogo, Palm Village Mall in Kabalagala, and UMC Victoria Hospital Annex in Bukoto (plus Juba), Dr. Chirag Kotecha and our dermatology team recommend invisible-finish SPFs matched to your skin type and perform thorough <a href="https://refineskinandbody.com/skin-cancer-in-bukoto" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">skin cancer checks in Bukoto</a> and <a href="https://refineskinandbody.com/skin-cancer-in-kabalagala" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">skin cancer evaluations in Kabalagala</a>.
+            </p>
+
+            <!-- Section 8: FAQs (8 FAQs) -->
+            <h2 id="faqs" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-8 mt-10">Frequently Asked Questions</h2>
+            <div class="space-y-5 mb-10">
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">1. What SPF is best for dark skin?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Dermatologists recommend broad-spectrum SPF 30 to SPF 50 for daily use on dark skin. Look for lightweight gel, fluid, or tinted formulas so there is no white or grey cast.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">2. Do I need sunscreen if I stay indoors all day?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Yes, if you sit near windows or drive during the day, because UVA rays pass straight through glass. Indoors away from windows, sunscreen also helps if you have melasma triggered by bright indoor light.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">3. Does dark skin need sunscreen on cloudy or rainy days?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Yes, up to 80% of UV rays still pass through clouds, especially near the equator. Wearing SPF every morning keeps dark marks and uneven tone from worsening year-round.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">4. Why does sunscreen look grey or purple on my skin?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> That chalky cast comes from large zinc oxide or titanium dioxide particles sitting on the surface of mineral sunscreens. Switching to a chemical gel sunscreen or an iron-oxide tinted sunscreen removes the grey cast completely.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">5. Can dark skin get sunburned?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Yes, dark skin can still get sunburned during intense midday sun. Instead of turning bright red, sunburn on deep skin often feels hot, tight, tender, or itchy and may darken or peel a few days later.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">6. Does sunscreen help fade dark spots?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Sunscreen does not bleach skin, but it stops sunlight from darkening existing acne marks and patches so your skin can fade them naturally much faster.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">7. Is makeup with SPF enough on its own?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Usually no, because nobody applies enough foundation or powder to reach the full SPF number on the label. Always apply a proper layer of dedicated sunscreen underneath your makeup.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">8. Can children with dark skin wear sunscreen?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Yes, children aged 6 months and older benefit from gentle broad-spectrum SPF 30+ when playing outdoors, alongside shade and sun hats, to protect their skin health early.
+                    </p>
+                </div>
+            </div>
+
+            <!-- The Bottom Line -->
+            <div class="bg-gradient-to-br from-brand-pale to-purple-50 border border-brand/15 rounded-2xl p-6 mb-10">
+                <h3 class="font-bold text-brand-deeper text-xl mb-3 font-heading">The Bottom Line</h3>
+                <p class="text-gray-700 font-light leading-relaxed">
+                    Dark skin has helpful natural melanin, but not enough to block daily UV rays on its own. Applying a lightweight, broad-spectrum SPF 30 or higher every morning prevents stubborn dark spots, keeps melasma calm, slows premature aging, and lowers skin cancer risk—with zero white cast when you pick the right formula. <strong>Visit Refine Skin &amp; Body Clinic for personalized skincare advice and professional skin checks in Uganda or Juba.</strong>
+                </p>
+            </div>
+
+            <hr class="my-10 border-brand/10" />
+
+            <!-- CTA Card -->
+            <div class="relative overflow-hidden bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-8 sm:p-12 rounded-3xl text-center shadow-2xl border border-accent/30 my-12">
+                <div class="absolute -top-24 -right-24 w-64 h-64 rounded-full bg-accent/10 blur-3xl pointer-events-none"></div>
+                <div class="absolute -bottom-24 -left-24 w-64 h-64 rounded-full bg-[#5a3ba8]/20 blur-3xl pointer-events-none"></div>
+
+                <div class="relative z-10">
+                    <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-accent/20 border border-accent/40 text-accent font-semibold text-xs tracking-widest uppercase mb-4">
+                        <i class="fas fa-sparkles text-accent"></i> Everyday Melanin-Safe Care
+                    </span>
+                    <h3 class="text-2xl sm:text-4xl font-display font-bold text-white mb-4">Protect Your Glow Every Day</h3>
+                    <p class="text-white/90 max-w-2xl mx-auto mb-8 font-light text-sm sm:text-base leading-relaxed">
+                        Need help fading sun-darkened marks, managing melasma, or booking a medical skin check? Consult <strong class="text-accent font-semibold">Dr. Chirag Kotecha</strong> and our dermatology team at Refine Skin &amp; Body Clinic in Kampala or Juba.
+                    </p>
+                    <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                        <a href="/book-appointment" class="inline-flex items-center justify-center px-9 py-4 rounded-full bg-accent text-[#1a0f3c] font-bold text-sm tracking-wide uppercase hover:bg-white hover:text-brand-dark transition-all duration-300 shadow-xl hover:shadow-2xl hover:-translate-y-0.5">
+                            Book Your Consultation
+                        </a>
+                        <a href="/contact" class="inline-flex items-center justify-center px-8 py-4 rounded-full bg-white/10 text-white font-medium text-sm tracking-wide border border-white/20 hover:bg-white/20 transition-all duration-300">
+                            Speak to Our Specialists
+                        </a>
+                    </div>
+                </div>
+            </div>
+',
+    ],
+    // ----------------------------------------------------
     // ARTICLE: MOUNJARO VS WEGOVY: WHAT IS THE DIFFERENCE?
     // ----------------------------------------------------
     'mounjaro-vs-wegovy-what-is-the-difference' => [

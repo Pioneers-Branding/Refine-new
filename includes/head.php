@@ -205,6 +205,26 @@ if ($bpPath !== '/' && !empty($pageTitle) && (!isset($metaTitle) || ($bpCity !==
 if (!isset($metaDescription) && !empty($pageDescription)) { $metaDescription = $pageDescription; }
 if (isset($metaTitle)) { $metaTitle = preg_replace('/\b(treatment)\s+\1\b/i', '$1', $metaTitle); }
 /*BP-SEO-FIT*/
+if (!function_exists('mb_strlen')) {
+    function mb_strlen($str, $encoding = null) {
+        return preg_match_all('/./us', (string) $str);
+    }
+}
+if (!function_exists('mb_substr')) {
+    function mb_substr($str, $start, $length = null, $encoding = null) {
+        preg_match_all('/./us', (string) $str, $m);
+        return implode('', array_slice($m[0], $start, $length));
+    }
+}
+if (!function_exists('mb_strrpos')) {
+    function mb_strrpos($haystack, $needle, $offset = 0, $encoding = null) {
+        $pos = strrpos((string) $haystack, (string) $needle, $offset);
+        if ($pos === false) {
+            return false;
+        }
+        return mb_strlen(substr((string) $haystack, 0, $pos));
+    }
+}
 if (isset($metaTitle)) {
     $bpT = trim(html_entity_decode(strip_tags((string) $metaTitle), ENT_QUOTES, 'UTF-8'));
     if (mb_strlen($bpT) > 65) {
