@@ -26,6 +26,38 @@
         <!-- FAQ Accordion Items (No Numbers, General Questions Only) -->
         <div class="max-w-4xl mx-auto space-y-4">
 
+            <div class="faq-home-item bg-surface-warm/60 border border-brand/10 rounded-2xl overflow-hidden transition-all duration-300 hover:border-brand/30 shadow-sm cursor-pointer group">
+                <div class="p-6 flex justify-between items-center bg-white/70 group-hover:bg-white transition-colors">
+                    <h3 class="font-display text-lg lg:text-xl text-brand-deeper font-medium pr-4">
+                        How much does it cost to see a dermatologist at Refine in Kampala?
+                    </h3>
+                    <div class="w-9 h-9 rounded-full bg-brand/5 group-hover:bg-brand group-hover:text-white text-brand flex items-center justify-center transition-all flex-shrink-0">
+                        <i class="fas fa-plus text-xs transition-transform duration-300 group-[.active]:rotate-45"></i>
+                    </div>
+                </div>
+                <div class="faq-home-content h-0 overflow-hidden px-6 pb-0 group-[.active]:pb-6 transition-all duration-300">
+                    <p class="text-brand-muted font-body text-sm lg:text-base leading-relaxed mt-2 border-t border-brand/10 pt-4 font-light">
+                        A consultation costs $20 and takes about 30 minutes. The doctor looks at your skin, goes through your medical history and explains the options. Treatment is priced separately, and you get the cost in your plan before you decide.
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq-home-item bg-surface-warm/60 border border-brand/10 rounded-2xl overflow-hidden transition-all duration-300 hover:border-brand/30 shadow-sm cursor-pointer group">
+                <div class="p-6 flex justify-between items-center bg-white/70 group-hover:bg-white transition-colors">
+                    <h3 class="font-display text-lg lg:text-xl text-brand-deeper font-medium pr-4">
+                        When should I see a dermatologist instead of treating my skin at home?
+                    </h3>
+                    <div class="w-9 h-9 rounded-full bg-brand/5 group-hover:bg-brand group-hover:text-white text-brand flex items-center justify-center transition-all flex-shrink-0">
+                        <i class="fas fa-plus text-xs transition-transform duration-300 group-[.active]:rotate-45"></i>
+                    </div>
+                </div>
+                <div class="faq-home-content h-0 overflow-hidden px-6 pb-0 group-[.active]:pb-6 transition-all duration-300">
+                    <p class="text-brand-muted font-body text-sm lg:text-base leading-relaxed mt-2 border-t border-brand/10 pt-4 font-light">
+                        Book a visit if a rash, acne or dark patches have not improved after a few weeks, if a product has burned or lightened your skin unevenly, or if you are losing hair in patches. See a doctor soon about a mole that changes in size, shape or colour, or a sore that does not heal.
+                    </p>
+                </div>
+            </div>
+
             <!-- FAQ Item 1 -->
             <div class="faq-home-item bg-surface-warm/60 border border-brand/10 rounded-2xl overflow-hidden transition-all duration-300 hover:border-brand/30 shadow-sm cursor-pointer group">
                 <div class="p-6 flex justify-between items-center bg-white/70 group-hover:bg-white transition-colors">
@@ -167,6 +199,16 @@ document.addEventListener('DOMContentLoaded', () => {
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much does it cost to see a dermatologist at Refine in Kampala?",
+      "acceptedAnswer": { "@type": "Answer", "text": "A consultation costs $20 and takes about 30 minutes. The doctor looks at your skin, goes through your medical history and explains the options. Treatment is priced separately, and you get the cost in your plan before you decide." }
+    },
+    {
+      "@type": "Question",
+      "name": "When should I see a dermatologist instead of treating my skin at home?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Book a visit if a rash, acne or dark patches have not improved after a few weeks, if a product has burned or lightened your skin unevenly, or if you are losing hair in patches. See a doctor soon about a mole that changes in size, shape or colour, or a sore that does not heal." }
+    },
     {
       "@type": "Question",
       "name": "How do I book a consultation with Dr. Chirag Kotecha?",

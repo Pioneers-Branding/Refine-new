@@ -2,8 +2,8 @@
 $pageCategory = "Laser & Aesthetic";
 $pageTitle = "Laser Hair Removal in Kampala";
 $pageDescription = "Permanent hair reduction with medical-grade laser technology — safe for all skin tones, including dark and melanin-rich skin.";
-$metaTitle = "Laser Hair Removal Treatment in Kampala, Uganda | Refine Clinic";
-$metaDescription = "Seeking laser hair removal treatment in Kampala, Uganda? Refine Skin & Body Clinic offers advanced treatments to deeply cleanse, hydrate, and rejuvenate your skin.";
+$metaTitle = "Laser Hair Removal in Kampala: Sessions, Cost & Safety";
+$metaDescription = "Laser hair removal in Kampala for face, underarms, bikini line and legs. How many sessions it takes, what sets the cost, and how settings suit dark skin.";
 $canonicalUrl = "https://refineskinandbody.com/laser-hair-removal";
 $metaKeywords = "Laser Hair Removal in Kampala, Laser Hair Removal treatment in Kampal, Laser Hair Removal in Uganda";
 ?>
@@ -98,6 +98,27 @@ $metaKeywords = "Laser Hair Removal in Kampala, Laser Hair Removal treatment in 
                     </div>
                 </div>
             </div>
+        </div>
+    </section>
+
+    <!-- Sessions, cost and preparation -->
+    <section class="py-16 lg:py-24 bg-[#faf9f6] relative">
+        <div class="max-w-[900px] mx-auto px-6 text-brand-muted font-body text-lg font-light leading-relaxed space-y-6">
+            <h2 class="text-section font-display text-brand-deeper leading-[1.1]">Laser hair removal in Uganda: <i class="text-accent font-light">what to expect</i></h2>
+            <p>Laser hair removal reduces hair over several sessions, not in one visit. We usually plan 3 to 6 sessions, depending on how dense the hair is, and some people need more. Hair that does grow back is often thinner and lighter. You may need a touch-up later, so think of it as long-term hair reduction.</p>
+            <h3 class="font-display text-2xl text-brand-deeper">Is it safe on dark skin?</h3>
+            <p>It can be, with the right settings and an experienced operator. The laser looks for pigment, and dark skin has more of it, so wrong settings can cause burns, dark marks or light patches. Our settings are tuned for darker skin tones. Tell the doctor if your skin marks easily or if you have had keloids.</p>
+            <h3 class="font-display text-2xl text-brand-deeper">How to prepare</h3>
+            <ul class="list-disc pl-6 space-y-2">
+                <li>Stay out of strong sun in the weeks before each session.</li>
+                <li>Shave the area two to three days before. Do not wax, pluck or thread between sessions, because the laser needs the root in place.</li>
+                <li>Tell us if you are pregnant, take acne medicines, get cold sores, or have had skin cancer. You may need to wait or choose another method.</li>
+            </ul>
+            <h3 class="font-display text-2xl text-brand-deeper">After the session</h3>
+            <p>Some redness and swelling is normal and usually settles the same day. Use a cool compress and keep the area out of the sun. Call the clinic if you see blisters, a burn, or new dark or light patches.</p>
+            <h3 class="font-display text-2xl text-brand-deeper">What sets the cost</h3>
+            <p>The price depends on the area, how dense the hair is and how many sessions you need, so we quote after a consultation. If your facial hair appeared suddenly or your periods are irregular, ask the doctor about hormone tests first. For ingrown hairs and the marks they leave, see <a href="/hyperpigmentation" class="underline text-brand">hyperpigmentation</a> and our other <a href="/laser-treatments" class="underline text-brand">laser treatments</a>.</p>
+            <p class="text-sm">Source: <a href="https://my.clevelandclinic.org/health/treatments/21757-laser-hair-removal" target="_blank" rel="noopener" class="underline">Cleveland Clinic, Laser hair removal</a>.</p>
         </div>
     </section>
 

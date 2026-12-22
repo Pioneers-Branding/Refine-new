@@ -3,8 +3,8 @@
  * Refine Skin & Body Clinic — Homepage
  * Premium redesign with PHP includes, Tailwind CSS, GSAP, and Swiper.js
  */
-$metaTitle = "Skin Clinic in Kampala, Uganda | Dermatologist- Refine Clinic";
-$metaDescription = "Seeking the best Skin Clinic in Kampala, Uganda? Refine Clinic offers expert dermatologist care for acne, pigmentation, eczema, hair loss, and healthy skin.";
+$metaTitle = "Skin Clinic & Dermatologist in Kampala | Refine Clinic";
+$metaDescription = "Three skin clinics in Kampala, at Forest Mall, Kabalagala and Bukoto. See a dermatologist for acne, dark spots, eczema or hair loss. Consultation fee $20.";
 $canonicalUrl = "https://refineskinandbody.com/";
 ?>
 <?php include 'includes/head.php'; ?>
@@ -17,7 +17,7 @@ $canonicalUrl = "https://refineskinandbody.com/";
 <?php include 'includes/header.php'; ?>
 
 <main>
-<h1 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap">Skin, laser and aesthetic clinic in Kampala and Juba</h1>
+<h1 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap">Skin clinic in Kampala and Juba: dermatology, laser and aesthetic care</h1>
     <?php include 'includes/hero.php'; ?>
     <?php include 'includes/empathy.php'; ?>
     <?php include 'includes/home-extras.php'; ?>

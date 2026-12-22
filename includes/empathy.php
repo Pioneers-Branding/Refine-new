@@ -23,6 +23,9 @@
 
                 <div class="glass-panel space-y-6 text-brand-muted font-body text-lg font-light leading-relaxed mb-12 p-6 md:p-8 rounded-[2rem]">
                     <p>
+                        Refine is a skin clinic with three branches in Kampala: Forest Mall on Lugogo Bypass, Palm Village Mall in Kabalagala, and UMC Victoria Hospital Annex in Bukoto. We also have a clinic in Juba. You can see a dermatologist here without a referral for <a href="/acne" class="underline">acne</a>, <a href="/hyperpigmentation-melasma" class="underline">dark spots and melasma</a>, <a href="/eczema" class="underline">eczema</a>, <a href="/hair-loss" class="underline">hair loss</a> and other <a href="/medical-dermatology" class="underline">skin conditions</a>. A first consultation takes about 30 minutes and costs $20.
+                    </p>
+                    <p>
                         Unlock the most radiant version of yourself. Nestled in the heart of Kampala & Juba, we
                         seamlessly merge cutting-edge clinical technology with the delicate art of aesthetic refinement.
                     </p>

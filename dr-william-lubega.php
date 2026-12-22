@@ -1,6 +1,6 @@
 <?php
-$metaTitle = "Dr. William Lubega | Refine Skin & Body Clinic";
-$metaDescription = "Meet Dr. William Lubega at Refine Skin & Body Clinic, a board-certified plastic and reconstructive surgeon specializing in facial surgery and body contouring.";
+$metaTitle = "Dr William Lubega, Plastic Surgeon in Uganda | Refine";
+$metaDescription = "Dr William Lubega is a plastic and reconstructive surgeon at Refine Clinic, Uganda. MMed Surgery, FCS-ECSA. Face and body surgery consultations.";
 
 $pageCategory = "Plastic Surgeon";
 $pageTitle = "Dr. William <i class='text-brand font-light'>Lubega.</i>";
@@ -76,7 +76,7 @@ $canonicalUrl = "https://refineskinandbody.com/dr-william-lubega";
                                     <i class="fas fa-female"></i>
                                 </div>
                                 <h4 class="font-heading font-semibold text-brand-deeper text-lg mb-2">Body Contouring</h4>
-                                <p class="text-sm text-brand-muted font-light leading-relaxed">Liposuction, Abdominoplasty (Tummy Tuck), and Mommy Makeovers to restore and enhance body proportion.</p>
+                                <p class="text-sm text-brand-muted font-light leading-relaxed">Liposuction, abdominoplasty (<a href="/tummy-tuck" class="underline">tummy tuck</a>), and Mommy Makeovers to restore and enhance body proportion. See all <a href="/plastic-surgery" class="underline">plastic surgery</a> options.</p>
                             </div>
                             <!-- [PLACEHOLDER END] -->
                         </div>

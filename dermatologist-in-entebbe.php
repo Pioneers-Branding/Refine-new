@@ -3,8 +3,8 @@
  * Refine Skin & Body Clinic — Dermatologist in Entebbe Location Page
  * Premium location homepage layout tailored for Dermatologist care in Entebbe
  */
-$metaTitle = "Best Dermatologist in Entebbe | Refine Clinic";
-$metaDescription = "Consult expert Dermatologists in Entebbe at UMC Victoria Hospital Annex. Refine Skin & Body Clinic provides specialized medical dermatology for acne, melasma, eczema, hair loss, and cosmetic skin care.";
+$metaTitle = "Dermatologist for Entebbe Patients | Refine Clinic Kampala";
+$metaDescription = "Looking for a dermatologist in Entebbe? Our doctors see Entebbe patients at UMC Victoria Hospital Annex, Bukoto, Kampala, for acne, melasma and eczema.";
 $canonicalUrl = "https://refineskinandbody.com/dermatologist-in-entebbe";
 $metaKeywords = "Dermatologist in Entebbe, Skin Doctor Entebbe, Best Dermatologist UMC Victoria Hospital, Acne Doctor Entebbe, Melasma Dermatologist Entebbe, Refine Clinic Entebbe";
 ?>
@@ -27,7 +27,7 @@ $metaKeywords = "Dermatologist in Entebbe, Skin Doctor Entebbe, Best Dermatologi
                 <span class="text-gray-300">/</span>
                 <a href="/medical-dermatology" class="hover:text-accent font-semibold text-brand-deeper transition-colors">Dermatologist</a>
                 <span class="text-gray-300">/</span>
-                <span class="text-accent font-medium">Entebbe Location</span>
+                <span class="text-accent font-medium">For Entebbe Patients</span>
             </div>
             <a href="/medical-dermatology" class="inline-flex items-center gap-1.5 text-accent font-semibold hover:underline">
                 <span>View Main Dermatologist Page</span>
@@ -61,17 +61,17 @@ $metaKeywords = "Dermatologist in Entebbe, Skin Doctor Entebbe, Best Dermatologi
                     </div>
 
                     <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold font-heading text-white leading-tight mb-6">
-                        Leading <span class="italic font-display font-light text-accent">Dermatologist</span> in Entebbe
+                        <span class="italic font-display font-light text-accent">Dermatologist</span> for Entebbe Patients
                     </h1>
 
                     <p class="text-white/85 font-body text-base sm:text-lg lg:text-xl font-light leading-relaxed mb-8 max-w-2xl mx-auto lg:mx-0">
-                        Consult board-certified dermatologists at our UMC Victoria Hospital Annex clinic in Entebbe. Specializing in medical skin care, acne & melasma clearance, eczema treatment, cosmetic dermatology, anti-aging injectables, and hair loss solutions tailored for patients across Entebbe, Naguru, and Ntinda.
+                        Refine sees Entebbe patients at its Kampala clinics. The branch for this page is UMC Victoria Hospital Annex in Bukoto, Kampala, where our doctors treat acne, melasma, eczema, hair loss and other skin problems. A consultation takes about 30 minutes, costs $20 and needs no referral. Call or WhatsApp before you travel so the right doctor is in.
                     </p>
 
                     <!-- CTAs -->
                     <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 mb-10">
                         <a href="/book-appointment" class="inline-flex items-center gap-3 bg-accent hover:bg-accent-light text-brand-deeper font-bold px-8 py-4 rounded-full text-base transition-all duration-300 shadow-xl transform hover:-translate-y-1">
-                            <span>Book Consultation in Entebbe</span>
+                            <span>Book a Consultation</span>
                             <i class="fas fa-arrow-right text-sm"></i>
                         </a>
                         <a href="#services" class="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 text-white font-medium px-7 py-4 rounded-full text-base backdrop-blur-md border border-white/20 transition-all">
@@ -105,7 +105,7 @@ $metaKeywords = "Dermatologist in Entebbe, Skin Doctor Entebbe, Best Dermatologi
                                 <i class="fas fa-map-marker-alt text-sm"></i>
                             </div>
                             <div class="text-left">
-                                <span class="block text-xs text-white/70 font-light">Entebbe Location</span>
+                                <span class="block text-xs text-white/70 font-light">Bukoto, Kampala</span>
                                 <span class="block text-sm font-bold text-white font-heading">UMC Victoria Annex</span>
                             </div>
                         </div>
@@ -115,7 +115,7 @@ $metaKeywords = "Dermatologist in Entebbe, Skin Doctor Entebbe, Best Dermatologi
                 <!-- Hero Image Card -->
                 <div class="lg:col-span-5">
                     <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-white/20 group">
-                        <img src="/assets/imagesfromsite/dermatology-new-09.webp" alt="Dermatologist Consultation in Entebbe" class="w-full h-[450px] lg:h-[520px] object-cover group-hover:scale-105 transition-transform duration-700">
+                        <img src="/assets/imagesfromsite/dermatology-new-09.webp" alt="Dermatology consultation at Refine Clinic" class="w-full h-[450px] lg:h-[520px] object-cover group-hover:scale-105 transition-transform duration-700">
                         <div class="absolute inset-0 bg-gradient-to-t from-brand-deeper/90 via-brand-deeper/30 to-transparent"></div>
                         
                         <div class="absolute bottom-6 left-6 right-6 p-6 bg-white/95 backdrop-blur-md rounded-2xl border border-white shadow-xl">
@@ -127,7 +127,7 @@ $metaKeywords = "Dermatologist in Entebbe, Skin Doctor Entebbe, Best Dermatologi
                                 <i class="fas fa-star text-accent text-sm"></i>
                                 <span class="text-xs font-bold text-brand-deeper ml-1">4.9/5 Rating</span>
                             </div>
-                            <h3 class="font-bold text-brand-deeper text-lg font-heading">Expert Dermatologist Care in Entebbe</h3>
+                            <h3 class="font-bold text-brand-deeper text-lg font-heading">Dermatologist Care for Entebbe Patients</h3>
                             <p class="text-xs text-gray-600 font-light mt-1">Specialized clinical protocols for African skin tones, chronic skin conditions, and aesthetic dermatology at UMC Victoria Hospital Annex.</p>
                         </div>
                     </div>
@@ -148,12 +148,12 @@ $metaKeywords = "Dermatologist in Entebbe, Skin Doctor Entebbe, Best Dermatologi
                 <div class="lg:col-span-5">
                     <div class="relative">
                         <div class="rounded-3xl overflow-hidden shadow-xl border border-brand/5">
-                            <img src="/assets/imagesfromsite/dr_chirag_kotecha.png" alt="Dr. Chirag Kotecha Dermatologist Entebbe" class="w-full h-[420px] object-cover">
+                            <img src="/assets/imagesfromsite/dr_chirag_kotecha.png" alt="Dr. Chirag Kotecha of Refine Skin and Body Clinic" class="w-full h-[420px] object-cover">
                         </div>
                         <!-- Floating Badge -->
                         <div class="absolute -bottom-6 -right-6 bg-brand text-white p-6 rounded-2xl shadow-xl max-w-xs border border-brand-light hidden sm:block">
                             <i class="fas fa-quote-left text-accent text-2xl mb-2 block"></i>
-                            <p class="text-xs font-light text-white/90 leading-relaxed">"Providing compassionate, evidence-based dermatological care for our patients in Entebbe."</p>
+                            <p class="text-xs font-light text-white/90 leading-relaxed">"Providing compassionate, evidence-based dermatological care for our patients from Entebbe."</p>
                         </div>
                     </div>
                 </div>
@@ -161,7 +161,7 @@ $metaKeywords = "Dermatologist in Entebbe, Skin Doctor Entebbe, Best Dermatologi
                 <!-- Right Column: Content -->
                 <div class="lg:col-span-7">
                     <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand/10 text-brand font-body text-xs tracking-wider uppercase font-semibold mb-4">
-                        <i class="fas fa-heart text-accent"></i> Specialized Dermatology in Entebbe
+                        <i class="fas fa-heart text-accent"></i> Dermatology for Entebbe Patients
                     </span>
                     
                     <h2 class="text-3xl sm:text-4xl font-bold text-brand-deeper font-heading mb-6 leading-tight">
@@ -173,15 +173,15 @@ $metaKeywords = "Dermatologist in Entebbe, Skin Doctor Entebbe, Best Dermatologi
                     </p>
 
                     <p class="text-gray-700 font-body text-base leading-relaxed mb-8 font-light">
-                        At <a href="/" class="text-brand font-semibold underline decoration-accent/40 hover:text-accent">Refine Skin & Body Clinic @ UMC Entebbe</a>, lead dermatologist Dr. Chirag Kotecha and our expert medical team provide evidence-based treatments tailored for melanin-rich African skin. We focus on achieving long-term skin health without risking post-inflammatory hyperpigmentation.
+                        At <a href="/" class="text-brand font-semibold underline decoration-accent/40 hover:text-accent">Refine Skin & Body Clinic @ UMC Bukoto</a>, lead dermatologist Dr. Chirag Kotecha and our expert medical team provide evidence-based treatments tailored for melanin-rich African skin. We focus on achieving long-term skin health without risking post-inflammatory hyperpigmentation.
                     </p>
 
                     <div class="grid sm:grid-cols-2 gap-6 my-8">
                         <div class="p-5 bg-white rounded-2xl shadow-sm border border-brand/5">
                             <h4 class="font-bold text-brand-deeper text-base mb-2 font-heading flex items-center gap-2">
-                                <i class="fas fa-hospital text-accent"></i> Convenient Entebbe Location
+                                <i class="fas fa-hospital text-accent"></i> Where We Are
                             </h4>
-                            <p class="text-xs text-gray-600 font-light leading-relaxed">Located at UMC Victoria Hospital Annex in Entebbe with ample parking and modern clinical consultation facilities.</p>
+                            <p class="text-xs text-gray-600 font-light leading-relaxed">UMC Victoria Hospital Annex, Bukoto, Kampala, with patient parking at the hospital.</p>
                         </div>
                         <div class="p-5 bg-white rounded-2xl shadow-sm border border-brand/5">
                             <h4 class="font-bold text-brand-deeper text-base mb-2 font-heading flex items-center gap-2">
@@ -207,9 +207,9 @@ $metaKeywords = "Dermatologist in Entebbe, Skin Doctor Entebbe, Best Dermatologi
                     <i class="fas fa-sparkles text-accent"></i> Clinical Dermatology Care
                 </span>
                 <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-brand-deeper font-heading mb-4">
-                    Dermatology Services in Entebbe
+                    Dermatology Services for Entebbe Patients
                 </h2>
-                <p class="text-gray-600 font-body font-light text-base leading-relaxed">Explore our comprehensive range of medical skin treatments, laser dermatology, anti-aging procedures, and hair restoration therapies available at our Entebbe branch.</p>
+                <p class="text-gray-600 font-body font-light text-base leading-relaxed">Explore our comprehensive range of medical skin treatments, laser dermatology, anti-aging procedures, and hair restoration therapies available at our Kampala clinics.</p>
             </div>
 
             <!-- Service Cards Grid -->
@@ -221,7 +221,7 @@ $metaKeywords = "Dermatologist in Entebbe, Skin Doctor Entebbe, Best Dermatologi
                         <i class="fas fa-stethoscope"></i>
                     </div>
                     <h3 class="text-2xl font-bold text-brand-deeper font-heading mb-3 group-hover:text-accent transition-colors">Medical Dermatology</h3>
-                    <p class="text-gray-600 font-light text-sm leading-relaxed mb-6 flex-1">Expert clinical diagnosis and medical management for acne, melasma, hyperpigmentation, eczema, psoriasis, rosacea, and skin allergies in Entebbe.</p>
+                    <p class="text-gray-600 font-light text-sm leading-relaxed mb-6 flex-1">Expert clinical diagnosis and medical management for acne, melasma, hyperpigmentation, eczema, psoriasis, rosacea, and skin allergies.</p>
                     <a href="/medical-dermatology-in-entebbe" class="inline-flex items-center gap-2 text-brand font-bold text-sm hover:text-accent transition-colors">
                         <span>Learn About Medical Dermatology</span>
                         <i class="fas fa-arrow-right text-xs"></i>
@@ -273,7 +273,7 @@ $metaKeywords = "Dermatologist in Entebbe, Skin Doctor Entebbe, Best Dermatologi
                         <i class="fas fa-user-ninja"></i>
                     </div>
                     <h3 class="text-2xl font-bold text-brand-deeper font-heading mb-3 group-hover:text-accent transition-colors">Hair Loss & Scalp Care</h3>
-                    <p class="text-gray-600 font-light text-sm leading-relaxed mb-6 flex-1">Digital scalp trichology, FUE hair transplants, and PRP Hair Restoration for traction alopecia, male pattern balding, and hair thinning in Entebbe.</p>
+                    <p class="text-gray-600 font-light text-sm leading-relaxed mb-6 flex-1">Digital scalp trichology, FUE hair transplants, and PRP Hair Restoration for traction alopecia, male pattern balding, and hair thinning.</p>
                     <a href="/hair-loss-in-entebbe" class="inline-flex items-center gap-2 text-brand font-bold text-sm hover:text-accent transition-colors">
                         <span>Discover Hair Treatments</span>
                         <i class="fas fa-arrow-right text-xs"></i>
@@ -308,7 +308,7 @@ $metaKeywords = "Dermatologist in Entebbe, Skin Doctor Entebbe, Best Dermatologi
                     <i class="fas fa-shield-alt"></i> Clinical Excellence
                 </span>
                 <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold font-heading mb-4 text-white">
-                    Why Patients Trust Refine Clinic Entebbe
+                    Why Entebbe Patients Come to Refine
                 </h2>
                 <p class="text-white/80 font-body font-light text-base leading-relaxed">We deliver clinical accuracy, compassionate care, and natural-looking skin transformations.</p>
             </div>
@@ -344,7 +344,7 @@ $metaKeywords = "Dermatologist in Entebbe, Skin Doctor Entebbe, Best Dermatologi
                         <i class="fas fa-hospital-user"></i>
                     </div>
                     <h3 class="font-bold text-xl font-heading mb-3 text-white">Hospital Annex Access</h3>
-                    <p class="text-white/70 text-xs sm:text-sm font-light leading-relaxed">Located at UMC Victoria Hospital Annex in Entebbe for easy patient accessibility and comprehensive medical support.</p>
+                    <p class="text-white/70 text-xs sm:text-sm font-light leading-relaxed">Our Bukoto branch is at UMC Victoria Hospital Annex, Kampala, with hospital facilities on site.</p>
                 </div>
 
             </div>
@@ -428,24 +428,24 @@ $metaKeywords = "Dermatologist in Entebbe, Skin Doctor Entebbe, Best Dermatologi
                 <h2 class="text-3xl sm:text-4xl font-bold text-brand-deeper font-heading mb-4">
                     Frequently Asked Questions
                 </h2>
-                <p class="text-gray-600 font-body font-light text-sm sm:text-base">Everything you need to know about consulting our dermatologists in Entebbe.</p>
+                <p class="text-gray-600 font-body font-light text-sm sm:text-base">Everything you need to know about seeing our doctors if you live in Entebbe.</p>
             </div>
 
             <div class="space-y-6">
                 
                 <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
-                    <h3 class="font-bold text-brand-deeper text-lg font-heading mb-2">Q1: How can I consult a dermatologist at your Entebbe branch?</h3>
-                    <p class="text-gray-700 text-sm font-light leading-relaxed">You can visit us directly at <strong>UMC Victoria Hospital Annex, Entebbe</strong> or book an appointment online or via phone/WhatsApp at <strong>+256 748 951996</strong>.</p>
+                    <h3 class="font-bold text-brand-deeper text-lg font-heading mb-2">Q1: How can I see a Refine dermatologist if I live in Entebbe?</h3>
+                    <p class="text-gray-700 text-sm font-light leading-relaxed">Book online or by phone/WhatsApp, then visit us at <strong>UMC Victoria Hospital Annex, Bukoto, Kampala</strong>. The number is <strong>+256 748 951996</strong>.</p>
                 </div>
 
                 <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
-                    <h3 class="font-bold text-brand-deeper text-lg font-heading mb-2">Q2: What skin conditions do your dermatologists treat in Entebbe?</h3>
+                    <h3 class="font-bold text-brand-deeper text-lg font-heading mb-2">Q2: What skin conditions do your dermatologists treat?</h3>
                     <p class="text-gray-700 text-sm font-light leading-relaxed">Our most common clinical consultations include <strong>melasma, post-inflammatory hyperpigmentation, adult inflammatory acne, eczema, traction alopecia, keloid scars, and sun-damaged skin</strong>.</p>
                 </div>
 
                 <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
-                    <h3 class="font-bold text-brand-deeper text-lg font-heading mb-2">Q3: Where is the Refine Clinic located in Entebbe?</h3>
-                    <p class="text-gray-700 text-sm font-light leading-relaxed">Our Entebbe clinic is conveniently situated at the <strong>UMC Victoria Hospital Annex</strong> in Entebbe, Uganda with dedicated parking and consultation suites.</p>
+                    <h3 class="font-bold text-brand-deeper text-lg font-heading mb-2">Q3: Does Refine have a clinic in Entebbe?</h3>
+                    <p class="text-gray-700 text-sm font-light leading-relaxed">Not in Entebbe town. Our Uganda branches are all in Kampala: Forest Mall on Lugogo Bypass, Palm Village Mall in Kabalagala, and <strong>UMC Victoria Hospital Annex</strong> in Bukoto. See the <a href="/contact" class="text-brand font-semibold underline">contact page</a> for directions and parking.</p>
                 </div>
 
                 <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
@@ -454,7 +454,7 @@ $metaKeywords = "Dermatologist in Entebbe, Skin Doctor Entebbe, Best Dermatologi
                 </div>
 
                 <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
-                    <h3 class="font-bold text-brand-deeper text-lg font-heading mb-2">Q5: How do I book a consultation with Dr. Chirag Kotecha in Entebbe?</h3>
+                    <h3 class="font-bold text-brand-deeper text-lg font-heading mb-2">Q5: How do I book a consultation with Dr. Chirag Kotecha?</h3>
                     <p class="text-gray-700 text-sm font-light leading-relaxed">Contact our medical reception via phone/WhatsApp at <strong>+256 748 951996</strong>, email <strong>entebbe@refineskinandbody.com</strong>, or fill out our online <a href="/book-appointment" class="text-brand font-semibold underline">Book Appointment Form</a>.</p>
                 </div>
 
@@ -471,7 +471,7 @@ $metaKeywords = "Dermatologist in Entebbe, Skin Doctor Entebbe, Best Dermatologi
                 <div class="grid lg:grid-cols-12 gap-8 items-center relative z-10">
                     <div class="lg:col-span-8">
                         <span class="inline-block bg-accent/20 text-accent text-xs px-3.5 py-1 rounded-full font-semibold uppercase tracking-widest mb-4 border border-accent/30">Refine Dermatologist Entebbe Desk</span>
-                        <h2 class="text-3xl sm:text-4xl font-bold font-heading mb-4 text-white">Consult Our Dermatologist in Entebbe</h2>
+                        <h2 class="text-3xl sm:text-4xl font-bold font-heading mb-4 text-white">See a Dermatologist From Entebbe</h2>
                         <p class="text-white/80 font-light text-sm sm:text-base leading-relaxed">Schedule your clinical appointment with Dr. Chirag Kotecha at UMC Victoria Hospital Annex today.</p>
                     </div>
                     <div class="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-4">
