@@ -22,6 +22,602 @@ if ($slug === 'iv-drip-therapy-explained-myers-cocktail-and-nad') {
 // Complete Articles Dataset
 $articles = [
     // ----------------------------------------------------
+    // ARTICLE: HOW DO YOU GET RID OF RAZOR BUMPS?
+    // ----------------------------------------------------
+    'how-do-you-get-rid-of-razor-bumps' => [
+        'slug'          => 'how-do-you-get-rid-of-razor-bumps',
+        'title'         => 'How Do You Get Rid of Razor Bumps?',
+        'meta_title'    => 'How Do You Get Rid of Razor Bumps?',
+        'category'      => 'Medical Dermatology',
+        'category_slug' => 'medical',
+        'date'          => '27 December, 2026',
+        'author'        => 'Dr. Chirag Kotecha',
+        'author_role'   => 'Aesthetic Physician & Medical Director, Refine Clinic',
+        'read_time'     => '9 min',
+        'image'         => '/assets/images/services/laser/laser-hair-lemoval-09.png',
+        'excerpt'       => 'How do you get rid of razor bumps? Learn why curly hair gets ingrown bumps, smart shaving habits, how to fade dark spots, and when laser hair reduction solves them for good.',
+        'content'       => '
+            <!-- AEO Direct Answer Highlight Box -->
+            <div class="bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-6 sm:p-8 rounded-3xl mb-10 shadow-xl border border-accent/30">
+                <div class="flex items-center gap-3 text-accent text-xs font-bold uppercase tracking-widest mb-3">
+                    <i class="fas fa-bolt"></i> Quick Answer Summary
+                </div>
+                <h3 class="text-xl sm:text-2xl font-bold font-heading mb-4 text-white">How Do You Get Rid of Razor Bumps?</h3>
+                <p class="text-white/90 text-sm sm:text-base font-light leading-relaxed mb-6">
+                    <strong>Direct answer:</strong> You get rid of razor bumps by stopping close multi-blade shaving so trapped hairs can grow out, applying a warm compress and gentle salicylic or glycolic acid lotion to clear clogged pores, and soothing inflammation. For stubborn razor bumps on the beard, neck, or bikini line, medical laser hair reduction safely targets the root follicle so ingrown hairs stop coming back.
+                </p>
+                <div class="grid sm:grid-cols-3 gap-4 text-xs sm:text-sm border-t border-white/10 pt-4">
+                    <div class="bg-white/5 p-4 rounded-xl border border-white/5">
+                        <span class="text-accent font-semibold block mb-1">Change How You Shave:</span>
+                        <p class="text-white/80 font-light text-xs">Pause close shaving, use a trimmer or single blade, and always shave with hair growth.</p>
+                    </div>
+                    <div class="bg-white/5 p-4 rounded-xl border border-white/5">
+                        <span class="text-accent font-semibold block mb-1">Calm &amp; Unclog:</span>
+                        <p class="text-white/80 font-light text-xs">Use warm compresses and mild exfoliating acids instead of squeezing or tweezing.</p>
+                    </div>
+                    <div class="bg-white/5 p-4 rounded-xl border border-white/5">
+                        <span class="text-accent font-semibold block mb-1">Long-Term Fix:</span>
+                        <p class="text-white/80 font-light text-xs">Pigment-safe Nd:YAG laser hair removal stops recurring bumps and dark marks.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Table of Contents -->
+            <div class="bg-surface-warm p-6 sm:p-8 rounded-2xl border border-brand/10 mb-10">
+                <h2 class="text-xl font-bold text-brand-deeper font-heading mb-4 flex items-center gap-2">
+                    <i class="fas fa-list-ul text-accent text-base"></i> Table of Contents
+                </h2>
+                <ul class="grid sm:grid-cols-2 gap-2.5 text-sm font-light text-gray-700">
+                    <li><a href="#what-razor-bumps-are" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> What razor bumps are, and why curly hair gets them</a></li>
+                    <li><a href="#razor-bumps-vs-acne" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> Razor bumps vs acne vs folliculitis</a></li>
+                    <li><a href="#shaving-habits" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> Shaving habits that prevent most bumps</a></li>
+                    <li><a href="#treating-bumps-and-marks" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> Treating the bumps and the dark marks they leave</a></li>
+                    <li><a href="#laser-hair-reduction" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> Laser hair reduction for the beard, neck and bikini line</a></li>
+                    <li><a href="#when-bump-needs-doctor" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> When a bump needs a doctor: infection and keloids</a></li>
+                    <li><a href="#when-to-see-specialist" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> When to see a specialist at Refine</a></li>
+                    <li><a href="#faqs" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> Frequently asked questions</a></li>
+                </ul>
+            </div>
+
+            <p class="text-lg leading-relaxed text-gray-700 mb-6 font-light">
+                If you deal with tender, itchy bumps along your neck, jawline, underarms, or bikini line a day or two after shaving, you know how frustrating it can be. Many people try scrubbing harder, switching shaving creams, or shaving even closer to smooth them away—only to end up with worse bumps and stubborn dark spots.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                Learning how to get rid of razor bumps starts with understanding why those sharp little hairs curl back into the skin in the first place. Once you stop the cycle of close cutting and irritation, your skin can calm down quickly.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                At <a href="https://refineskinandbody.com/" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">Refine Skin &amp; Body Clinic</a>, our doctors help men and women every week with gentle <a href="https://refineskinandbody.com/laser-hair-removal" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">ingrown hair treatment Kampala</a> patients rely on for smooth, even-toned skin. Here is a simple, practical guide to clearing razor bumps for good.
+            </p>
+
+            <!-- Section 1 -->
+            <h2 id="what-razor-bumps-are" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">What razor bumps are, and why curly hair gets them</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                Razor bumps happen when a freshly cut hair curls back down and pokes into the skin instead of growing straight out of the pore. Doctors call this <a href="https://en.wikipedia.org/wiki/Pseudofolliculitis_barbae" target="_blank" rel="noopener noreferrer" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">pseudofolliculitis barbae</a> when it appears in the beard and neck area.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                When you shave with a sharp multi-blade razor, the first blade pulls the hair slightly upward and the next blade slices it at a sharp angle below the skin surface. As that hair grows back, its natural tight curl causes the pointed tip to pierce right into the wall of the hair follicle or curve back into nearby skin.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                Your body treats that trapped tip like a tiny splinter, sending white blood cells to the area. That immune reaction creates red or dark swollen bumps, soreness, and razor bumps on beard lines, necks, underarms, and bikini areas—especially in curly hair follicles.
+            </p>
+
+            <!-- Section 2 -->
+            <h2 id="razor-bumps-vs-acne" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">Razor bumps vs acne vs folliculitis</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                Many people treat razor bumps with harsh pimple washes, which often dries out the skin and makes shaving irritation worse. Telling these three <a href="/blog/what-are-common-skin-diseases-in-uganda" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">common skin conditions here</a> apart helps you pick the right care.
+            </p>
+
+            <div class="overflow-x-auto mb-8">
+                <table class="w-full text-left border-collapse border border-gray-200 rounded-2xl overflow-hidden shadow-sm">
+                    <thead>
+                        <tr class="bg-brand text-white text-xs sm:text-sm font-heading">
+                            <th class="p-4 border border-brand/20">Condition</th>
+                            <th class="p-4 border border-brand/20">Main Cause</th>
+                            <th class="p-4 border border-brand/20">How It Looks</th>
+                        </tr>
+                    </thead>
+                    <tbody class="text-xs sm:text-sm text-gray-700 divide-y divide-gray-200 font-light">
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-4 font-semibold text-brand-deeper">Razor Bumps (Ingrown Hairs)</td>
+                            <td class="p-4">Curly cut hair poking back into skin after shaving</td>
+                            <td class="p-4">Firm, tender bumps with a tiny trapped hair loop inside</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-4 font-semibold text-brand-deeper">Acne</td>
+                            <td class="p-4">Oil, dead skin cells, and bacteria blocking pores</td>
+                            <td class="p-4">Blackheads, whiteheads, or deep cysts on face, chest, back</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-4 font-semibold text-brand-deeper">Folliculitis</td>
+                            <td class="p-4">Bacterial or fungal infection inside hair follicles</td>
+                            <td class="p-4">Clusters of itchy, pus-filled white bumps that spread easily</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                If you struggle with clogged pores and oil breakouts alongside beard irritation, our medical <a href="https://refineskinandbody.com/acne" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">acne treatment</a> page explains how doctors clear breakouts without irritating shaved skin.
+            </p>
+
+            <!-- Section 3 -->
+            <h2 id="shaving-habits" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">Shaving habits that prevent most bumps</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                The fastest way to calm active razor bumps is to stop shaving completely for 2 to 4 weeks so trapped hairs can grow out naturally. Once your skin is calm, switching a few simple grooming habits prevents most new bumps.
+            </p>
+            <ul class="space-y-3 mb-10 pl-2">
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Use an electric trimmer instead of a razor: Leaving a tiny 1 mm stubble prevents hair tips from slipping below the skin surface.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Switch to a single-blade razor: If you must wet-shave, one sharp blade cuts cleanly above the skin without tugging the hair root.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Soften hair with warm water first: Shave after a warm shower or hold a warm damp cloth on your beard care area for 3 minutes.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Shave in the direction of hair growth: Never pull skin tight or shave against the grain, even if you want a closer finish.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Rinse and replace blades often: Rinse the blade after every stroke, use alcohol-free soothing gel, and swap dull blades after 3 to 5 shaves.</span>
+                </li>
+            </ul>
+
+            <!-- Section 4 -->
+            <h2 id="treating-bumps-and-marks" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">Treating the bumps and the dark marks they leave</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                On melanin-rich skin, even mild razor bumps often leave behind flat dark spots from razor bumps—known as post-inflammatory hyperpigmentation—long after the bump flattens. Treating both the trapped hair and the pigment gently gives the best results.
+            </p>
+            <ul class="space-y-3 mb-8 pl-2">
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Warm compress twice daily: Softens the top skin layer so curled hairs release naturally without digging with tweezers.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Gentle exfoliating acids: Using a mild salicylic acid or glycolic acid lotion a few nights a week clears dead skin blocking the follicle opening.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Fade dark marks safely: Daily sunscreen on the neck and jaw plus targeted brightening care—such as medical <a href="https://refineskinandbody.com/hyperpigmentation" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">hyperpigmentation treatment</a> or gentle <a href="https://refineskinandbody.com/chemical-peel" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">chemical peels</a>—helps <a href="/blog/how-to-prevent-post-acne-dark-marks" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">prevent dark skin marks</a> from lingering.</span>
+                </li>
+            </ul>
+
+            <!-- Section 5 -->
+            <h2 id="laser-hair-reduction" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">Laser hair reduction for the beard, neck and bikini line</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                If you are tired of choosing between stubble and painful bumps, <a href="https://refineskinandbody.com/laser-hair-removal" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">laser hair removal for razor bumps</a> is the most effective long-term solution. By gently weakening the hair follicle at the root, laser treatment stops thick, curly hairs from growing back and curling into your skin.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                For brown and Black skin, choosing the right machine is critical. Medical Nd:YAG laser wavelengths bypass surface melanin safely and target only the deep hair root. Many men use laser hair reduction just on the lower neck and upper cheeks to keep a sharp, bump-free beard line, while women love it for smooth underarms and bikini line bumps.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                You can read more about <a href="/blog/is-laser-hair-removal-safe-for-darker-skin-tones" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">laser for dark skin</a> and <a href="/blog/how-laser-hair-removal-works-benefits-myths-what-to-expect" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">how laser hair works</a> before booking your first session.
+            </p>
+
+            <!-- Section 6 -->
+            <h2 id="when-bump-needs-doctor" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">When a bump needs a doctor: infection and keloids</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                Sometimes a razor bump turns into a deeper problem that home care cannot fix. You should see a doctor if you notice spreading redness, throbbing pain, yellow pus, or firm raised scars that keep growing larger.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                Repeated scratching, squeezing, or dirty clippers can cause bacterial infection inside the follicle. On the back of the neck or jawline, chronic shaving bumps can also trigger thick, raised <a href="/blog/keloids-why-they-form-and-can-they-be-removed" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">keloid bumps and scars</a>. Early medical treatment with soothing prescription creams or targeted injections flattens these bumps before they grow.
+            </p>
+
+            <!-- Section 7 -->
+            <h2 id="when-to-see-specialist" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">When to see a specialist at Refine</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                If your razor bumps keep returning every time you trim, leave dark patches that affect your confidence, or have started forming hard raised bumps, a dermatologist can stop the cycle quickly.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                At <a href="https://refineskinandbody.com/" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">Refine Skin &amp; Body Clinic</a> in Kampala (Forest Mall in Lugogo, Palm Village Mall in Kabalagala, and UMC Victoria Hospital Annex in Bukoto) and in Juba, Dr. Chirag Kotecha and our dermatology team combine prescription calming creams, dark-mark peels, and melanin-safe laser hair removal to give you clear, comfortable skin.
+            </p>
+
+            <!-- Section 8: FAQs (8 FAQs) -->
+            <h2 id="faqs" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-8 mt-10">Frequently asked questions</h2>
+            <div class="space-y-5 mb-10">
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">1. How long does it take for razor bumps to go away?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Mild razor bumps usually calm down within 1 to 2 weeks once you stop shaving close to the skin and use warm compresses. Dark spots left behind can take 6 to 12 weeks to fade with sun protection and gentle care.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">2. Should I pop or squeeze razor bumps?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> No, squeezing or digging at razor bumps with tweezers pushes bacteria deeper into the follicle and greatly increases the risk of dark spots, infection, and raised keloid scars.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">3. Is hair removal cream better than shaving for razor bumps?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Depilatory creams dissolve hair at the surface without leaving a sharp cut tip, so some people get fewer bumps—but strong creams can burn sensitive facial or bikini skin. Always patch-test first, or use an electric trimmer instead.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">4. Does laser hair removal work for razor bumps on dark skin?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Yes, medical Nd:YAG laser hair removal is very safe and effective for dark skin. By reducing coarse hair growth at the root, it stops recurring ingrown hairs and helps dark marks clear up.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">5. Can I get laser hair removal just on my neck and still keep my beard?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Yes, many men choose targeted laser sessions only along the lower neck and upper cheek lines so they keep a full, neat beard without neck razor bumps.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">6. What is the best razor for preventing razor bumps?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> An electric beard trimmer set to leave tiny stubble is best, followed by a clean single-blade razor used gently in the direction of hair growth. Multi-blade razors cut too deep below the skin.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">7. Why do I get razor bumps even when I use clippers?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Zero-gapped clippers or pressing clippers too hard against the skin can still cut curly hair below the pore opening, and uncleaned clipper blades can spread bacteria that irritate follicles.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">8. How do I fade dark spots from old razor bumps?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> First stop new bumps from forming, apply daily broad-spectrum sunscreen, and use gentle brightening ingredients like azelaic acid, vitamin C, or doctor-guided chemical peels to even out your skin tone safely.
+                    </p>
+                </div>
+            </div>
+
+            <!-- The Bottom Line -->
+            <div class="bg-gradient-to-br from-brand-pale to-purple-50 border border-brand/15 rounded-2xl p-6 mb-10">
+                <h3 class="font-bold text-brand-deeper text-xl mb-3 font-heading">The Bottom Line</h3>
+                <p class="text-gray-700 font-light leading-relaxed">
+                    Razor bumps happen when curly hair gets cut too close and grows back into the skin. Switching to a trimmer or single blade, soothing pores with warm compresses and mild exfoliating acids, and choosing pigment-safe laser hair reduction stop the cycle of painful bumps and dark marks. <strong>Book a consultation at Refine Skin &amp; Body Clinic in Kampala or Juba for lasting relief.</strong>
+                </p>
+            </div>
+
+            <hr class="my-10 border-brand/10" />
+
+            <!-- CTA Card -->
+            <div class="relative overflow-hidden bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-8 sm:p-12 rounded-3xl text-center shadow-2xl border border-accent/30 my-12">
+                <div class="absolute -top-24 -right-24 w-64 h-64 rounded-full bg-accent/10 blur-3xl pointer-events-none"></div>
+                <div class="absolute -bottom-24 -left-24 w-64 h-64 rounded-full bg-[#5a3ba8]/20 blur-3xl pointer-events-none"></div>
+
+                <div class="relative z-10">
+                    <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-accent/20 border border-accent/40 text-accent font-semibold text-xs tracking-widest uppercase mb-4">
+                        <i class="fas fa-sparkles text-accent"></i> Smooth, Bump-Free Skin
+                    </span>
+                    <h3 class="text-2xl sm:text-4xl font-display font-bold text-white mb-4">Say Goodbye to Razor Bumps &amp; Dark Marks</h3>
+                    <p class="text-white/90 max-w-2xl mx-auto mb-8 font-light text-sm sm:text-base leading-relaxed">
+                        Get a personalized ingrown hair, dark-spot, or melanin-safe laser hair reduction plan with <strong class="text-accent font-semibold">Dr. Chirag Kotecha</strong> at Refine Skin &amp; Body Clinic in Kampala or Juba.
+                    </p>
+                    <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                        <a href="/book-appointment" class="inline-flex items-center justify-center px-9 py-4 rounded-full bg-accent text-[#1a0f3c] font-bold text-sm tracking-wide uppercase hover:bg-white hover:text-brand-dark transition-all duration-300 shadow-xl hover:shadow-2xl hover:-translate-y-0.5">
+                            Book Your Consultation
+                        </a>
+                        <a href="/contact" class="inline-flex items-center justify-center px-8 py-4 rounded-full bg-white/10 text-white font-medium text-sm tracking-wide border border-white/20 hover:bg-white/20 transition-all duration-300">
+                            Speak to Our Specialists
+                        </a>
+                    </div>
+                </div>
+            </div>
+',
+    ],
+    // ----------------------------------------------------
+    // ARTICLE: WHAT IS THE BEST FACIAL BEFORE A PARTY?
+    // ----------------------------------------------------
+    'what-is-the-best-facial-before-a-party' => [
+        'slug'          => 'what-is-the-best-facial-before-a-party',
+        'title'         => 'What is the Best Facial Before a Party?',
+        'meta_title'    => 'What is the Best Facial Before a Party?',
+        'category'      => 'Skin Rejuvenation & Scars',
+        'category_slug' => 'skin-rejuvenation',
+        'date'          => '24 December, 2026',
+        'author'        => 'Dr. Chirag Kotecha',
+        'author_role'   => 'Aesthetic Physician & Medical Director, Refine Clinic',
+        'read_time'     => '9 min',
+        'image'         => '/assets/imagesfromsite/best-facial-before-party-african-hero.jpg',
+        'excerpt'       => 'What is the best facial before a party? Learn why a HydraFacial 2 to 4 days before your event gives an instant zero-downtime glow, plus a 4-week skin prep timeline.',
+        'content'       => '
+            <!-- AEO Direct Answer Highlight Box -->
+            <div class="bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-6 sm:p-8 rounded-3xl mb-10 shadow-xl border border-accent/30">
+                <div class="flex items-center gap-3 text-accent text-xs font-bold uppercase tracking-widest mb-3">
+                    <i class="fas fa-bolt"></i> Quick Answer Summary
+                </div>
+                <h3 class="text-xl sm:text-2xl font-bold font-heading mb-4 text-white">What is the Best Facial Before a Party?</h3>
+                <p class="text-white/90 text-sm sm:text-base font-light leading-relaxed mb-6">
+                    <strong>Direct answer:</strong> The best facial before a party is a HydraFacial booked 2 to 4 days before your event. It deeply cleanses clogged pores, gently exfoliates dull dead skin, and floods your skin with hyaluronic acid hydration and antioxidants—giving an immediate, smooth, zero-downtime glow with no redness, peeling, or harsh recovery.
+                </p>
+                <div class="grid sm:grid-cols-3 gap-4 text-xs sm:text-sm border-t border-white/10 pt-4">
+                    <div class="bg-white/5 p-4 rounded-xl border border-white/5">
+                        <span class="text-accent font-semibold block mb-1">Best Choice:</span>
+                        <p class="text-white/80 font-light text-xs">HydraFacial 2 to 4 days before a party for plump, camera-ready skin.</p>
+                    </div>
+                    <div class="bg-white/5 p-4 rounded-xl border border-white/5">
+                        <span class="text-accent font-semibold block mb-1">Needs Early Timing:</span>
+                        <p class="text-white/80 font-light text-xs">Book Botox®, fillers, and chemical peels 2 to 4 weeks ahead so they settle.</p>
+                    </div>
+                    <div class="bg-white/5 p-4 rounded-xl border border-white/5">
+                        <span class="text-accent font-semibold block mb-1">Last-Minute Rule:</span>
+                        <p class="text-white/80 font-light text-xs">Avoid new scrubs, harsh acids, or manual extractions in party week.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Table of Contents -->
+            <div class="bg-surface-warm p-6 sm:p-8 rounded-2xl border border-brand/10 mb-10">
+                <h2 class="text-xl font-bold text-brand-deeper font-heading mb-4 flex items-center gap-2">
+                    <i class="fas fa-list-ul text-accent text-base"></i> Table of Contents
+                </h2>
+                <ul class="grid sm:grid-cols-2 gap-2.5 text-sm font-light text-gray-700">
+                    <li><a href="#short-answer-hydrafacial" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> The short answer: a HydraFacial a few days before</a></li>
+                    <li><a href="#what-to-book-and-when" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> What to book and when: four weeks out to the day before</a></li>
+                    <li><a href="#treatments-need-time" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> Treatments that need time to settle: Botox®, fillers and peels</a></li>
+                    <li><a href="#what-not-to-do" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> What not to do in the week before a party</a></li>
+                    <li><a href="#glow-from-inside" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> Glow from the inside: water, sleep and IV vitamin drips</a></li>
+                    <li><a href="#festive-season-skin" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> Looking after your skin through the festive season</a></li>
+                    <li><a href="#when-to-see-specialist" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> When to see a specialist at Refine</a></li>
+                    <li><a href="#faqs" class="hover:text-accent transition-colors flex items-center gap-2"><i class="fas fa-angle-right text-accent text-xs"></i> Frequently asked questions</a></li>
+                </ul>
+            </div>
+
+            <p class="text-lg leading-relaxed text-gray-700 mb-6 font-light">
+                Whether you are getting ready for a wedding, a milestone birthday, New Year celebrations, or a facial before Christmas party season begins, everyone wants fresh, smooth, glowing skin that looks effortless in photos and under evening lights.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                The challenge is timing. Pick the wrong treatment too close to your event, and you could end up with peeling, puffiness, or unexpected breakouts right when you want to look your best.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                At <a href="https://refineskinandbody.com/" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">Refine Skin &amp; Body Clinic</a>, a leading <a href="https://refineskinandbody.com/" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">Skin Clinic in Uganda</a>, our patients ask us every week about party skin treatments Kampala offers without downtime. Here is the simple, doctor-backed guide to choosing the best facial before an event and timing every step safely.
+            </p>
+
+            <!-- Section 1 -->
+            <h2 id="short-answer-hydrafacial" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">The short answer: a HydraFacial a few days before</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                If you are wondering how many days before an event should you get a facial, the sweet spot for a <a href="https://refineskinandbody.com/hydrafacial" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">HydraFacial before an event</a> is 2 to 4 days beforehand. Unlike a traditional <a href="https://en.wikipedia.org/wiki/Facial" target="_blank" rel="noopener noreferrer" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">facial</a> that relies on heavy steaming and painful manual squeezing, a medical HydraFacial uses gentle vortex suction and soothing serums.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                In one 45-minute session, it completes four calm steps: gentle cleansing, mild resurfacing without harsh peeling, painless pore extraction, and deep antioxidant infusion with peptides and hyaluronic acid hydration. Because there is no bruising or harsh redness, your skin looks plump, bright, and makeup-ready almost right away.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                You can learn more about <a href="/blog/is-a-hydrafacial-worth-it" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">why HydraFacial works well</a> and how it helps <a href="/blog/do-hydrafacials-remove-blackheads" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">clear blackheads without downtime</a> before a big night out.
+            </p>
+
+            <!-- Section 2 -->
+            <h2 id="what-to-book-and-when" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">What to book and when: four weeks out to the day before</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                Good event skincare works best when you match each treatment to the right week on your calendar. Following a clear countdown stops last-minute stress and gives your skin time to settle into a natural glass skin finish.
+            </p>
+
+            <div class="overflow-x-auto mb-8">
+                <table class="w-full text-left border-collapse border border-gray-200 rounded-2xl overflow-hidden shadow-sm">
+                    <thead>
+                        <tr class="bg-brand text-white text-xs sm:text-sm font-heading">
+                            <th class="p-4 border border-brand/20">Timing Before Party</th>
+                            <th class="p-4 border border-brand/20">Best Treatments</th>
+                            <th class="p-4 border border-brand/20">Why This Timing Works</th>
+                        </tr>
+                    </thead>
+                    <tbody class="text-xs sm:text-sm text-gray-700 divide-y divide-gray-200 font-light">
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-4 font-semibold text-brand-deeper">4 Weeks Before</td>
+                            <td class="p-4">Gentle chemical peels, dermal fillers, collagen-boosting plans</td>
+                            <td class="p-4">Allows full peeling, mild swelling, or bruising to fade completely</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-4 font-semibold text-brand-deeper">2 to 3 Weeks Before</td>
+                            <td class="p-4">Botox® anti-wrinkle injections, review check-ups</td>
+                            <td class="p-4">Botox® takes 10 to 14 days to smooth lines naturally</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-4 font-semibold text-brand-deeper">2 to 4 Days Before</td>
+                            <td class="p-4">HydraFacial, LED light therapy, lymphatic drainage massage</td>
+                            <td class="p-4">Peak hydration and brightness with zero recovery time</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-4 font-semibold text-brand-deeper">1 Day Before</td>
+                            <td class="p-4">IV vitamin drip, gentle sheet mask, early sleep</td>
+                            <td class="p-4">Refreshes tired eyes and boosts natural radiance without touching skin</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                If you are planning for a wedding or major celebration, our <a href="/blog/wedding-ready-skin-realistic-timeline-before-your-big-day" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">event skin prep timeline</a> shows how to space deeper treatments safely across several weeks.
+            </p>
+
+            <!-- Section 3 -->
+            <h2 id="treatments-need-time" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">Treatments that need time to settle: Botox®, fillers and peels</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                Some of the most popular party skin treatments Kampala clients love are not meant for the final week before an event. Giving injectables and resurfacing treatments enough breathing room protects you from rushing into photos while your skin is still healing.
+            </p>
+            <ul class="space-y-3 mb-8 pl-2">
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span><a href="https://refineskinandbody.com/botox" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">Botox®</a> (2 to 3 weeks before): Relaxing forehead lines or crow’s feet does not happen instantly—results build gradually over 10 to 14 days, and booking early leaves time for a tiny top-up if needed.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span><a href="https://refineskinandbody.com/dermal-fillers" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">Dermal fillers</a> (3 to 4 weeks before): Lip, cheek, or under-eye fillers can cause mild swelling or a small bruise for several days, so waiting 3 to 4 weeks ensures soft, natural contours. Read more on <a href="/blog/botox-vs-dermal-fillers-which-one-should-you-choose" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">Botox and filler timing</a>.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span><a href="https://refineskinandbody.com/chemical-peel" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">Chemical peels</a> (3 to 4 weeks before): Even mild peels can cause 3 to 7 days of flaking or dryness on melanin-rich skin. Check <a href="/blog/how-long-will-a-chemical-peel-last" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">chemical peel recovery time</a> before scheduling one near a party.</span>
+                </li>
+            </ul>
+
+            <!-- Section 4 -->
+            <h2 id="what-not-to-do" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">What not to do in the week before a party</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                Knowing what not to do to your skin before an event is just as important as picking the right facial. In the final 7 days before your party, your goal is calm, happy skin—not experimenting with strong actives.
+            </p>
+            <ul class="space-y-3 mb-10 pl-2">
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-triangle-exclamation text-accent mt-1 flex-shrink-0"></i>
+                    <span>Do not start new retinoids, strong exfoliating acids, or bleaching creams: Sudden irritation can trigger peeling, redness, or dark patches on brown and Black skin.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-triangle-exclamation text-accent mt-1 flex-shrink-0"></i>
+                    <span>Never pop or squeeze pimples yourself: Picking creates scabs and lingering dark marks that are much harder to cover with concealer than a tiny flat bump.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-triangle-exclamation text-accent mt-1 flex-shrink-0"></i>
+                    <span>Skip rough physical scrubs and facial waxing right before: Waxing your upper lip or brows within 48 hours of a party can lift delicate surface skin and leave shiny red marks.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-triangle-exclamation text-accent mt-1 flex-shrink-0"></i>
+                    <span>Do not try an unfamiliar home mask on party morning: A surprise allergic reaction to essential oils or lemon DIY mixes can ruin makeup readiness in minutes.</span>
+                </li>
+            </ul>
+
+            <!-- Section 5 -->
+            <h2 id="glow-from-inside" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">Glow from the inside: water, sleep and IV vitamin drips</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                Topical skincare works twice as well when your body is hydrated and rested. Late nights, travel, salty party snacks, and busy work weeks quickly show up as dull skin and puffy under-eyes.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                In the 3 days leading up to your celebration, drink plenty of plain water, cut back on extra salt and alcohol, and aim for 7 to 8 hours of sleep with your head slightly raised to reduce morning puffiness.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                For an extra boost the day before or morning of a big event, many guests pair their HydraFacial with medical <a href="https://refineskinandbody.com/iv-therapy" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">IV vitamin drips</a>—such as glutathione and vitamin C—to support hydration and energy from within. Read more about <a href="/blog/can-iv-therapy-improve-skin-glow-overall-wellness" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">IV drips for skin</a> brightness.
+            </p>
+
+            <!-- Section 6 -->
+            <h2 id="festive-season-skin" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">Looking after your skin through the festive season</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                December parties often mean heavier makeup, outdoor daytime events, dry winds, and late bedtimes several nights in a row. Keeping your festive skincare simple prevents post-party breakouts.
+            </p>
+            <ul class="space-y-3 mb-10 pl-2">
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Double-cleanse gently every night: Remove long-wear foundation and sunscreen completely before sleeping so pores stay clear.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Stick to your daily barrier care: Apply a gentle vitamin C serum and broad-spectrum SPF 30+ every morning, even if you are heading to a daytime garden party.</span>
+                </li>
+                <li class="flex items-start gap-3 text-gray-700 font-light leading-relaxed">
+                    <i class="fas fa-circle-check text-accent mt-1 flex-shrink-0"></i>
+                    <span>Refresh with monthly maintenance: A light HydraFacial every 4 to 6 weeks keeps skin barrier care steady long after the holidays end.</span>
+                </li>
+            </ul>
+
+            <!-- Section 7 -->
+            <h2 id="when-to-see-specialist" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-4 mt-10">When to see a specialist at Refine</h2>
+            <p class="text-gray-700 leading-relaxed mb-6 font-light">
+                If you have a sudden painful cyst, an active eczema flare, or dark spots you want faded safely before a major event, guessing with store creams can backfire. A quick doctor visit gives you targeted, melanin-safe care tailored to your exact date.
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-10 font-light">
+                At <a href="https://refineskinandbody.com/" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">Refine Skin &amp; Body Clinic</a>, our trusted <a href="https://refineskinandbody.com/" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">Skin Clinic in Uganda</a> with Kampala branches at Forest Mall in Lugogo, Palm Village Mall in Kabalagala, and UMC Victoria Hospital Annex in Bukoto (plus Juba), Dr. Chirag Kotecha and our aesthetic team create custom pre-event facial and glow plans so you step into every celebration with calm, radiant skin.
+            </p>
+
+            <!-- Section 8: FAQs (8 FAQs) -->
+            <h2 id="faqs" class="text-2xl sm:text-3xl font-bold text-brand-deeper font-heading mb-8 mt-10">Frequently asked questions</h2>
+            <div class="space-y-5 mb-10">
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">1. How many days before an event should you get a facial?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> For a gentle, zero-downtime treatment like a HydraFacial, 2 to 4 days before your event is ideal. For stronger peels or traditional facials with extractions, book 2 to 3 weeks ahead.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">2. Can I get a HydraFacial on the same day as a party?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Yes, in an emergency a HydraFacial is gentle enough for the morning of an event, though 2 to 3 days before gives the cleanest glow and lets any mild pinkness settle completely.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">3. Is HydraFacial safe for dark skin before a big event?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Yes, HydraFacial is safe for all skin tones, including brown and Black skin, because it hydrates and exfoliates gently without heat, harsh scraping, or risk of dark marks.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">4. Will a HydraFacial make my skin peel or break out before my party?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> No, HydraFacial does not cause visible peeling. Occasionally a few clogged pores surface gently over 24 hours, which is why booking 2 to 4 days ahead is best.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">5. Can I wear makeup right after a pre-party facial?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> It is best to let your skin breathe bare for the rest of the day after your facial so the hydrating serums absorb fully. By the next morning, makeup glides on smoother than ever.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">6. What is the best facial before a Christmas party if I have oily or acne-prone skin?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> A clarifying HydraFacial with gentle salicylic acid pore cleansing 3 to 4 days before the party clears excess oil and blackheads without drying or irritating your skin.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">7. Should I get a chemical peel or a HydraFacial before a party?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Choose a HydraFacial if your party is within 10 days, because chemical peels need 2 to 4 weeks for flaking to finish and fresh skin to settle.
+                    </p>
+                </div>
+
+                <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
+                    <h3 class="font-bold text-brand-deeper text-lg mb-2 font-heading">8. How long does the glow from a HydraFacial last?</h3>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">
+                        <strong>Direct answer:</strong> Your hydrated, smooth glow typically lasts 7 to 14 days, carrying you comfortably through a full weekend or festive week of celebrations.
+                    </p>
+                </div>
+            </div>
+
+            <!-- The Bottom Line -->
+            <div class="bg-gradient-to-br from-brand-pale to-purple-50 border border-brand/15 rounded-2xl p-6 mb-10">
+                <h3 class="font-bold text-brand-deeper text-xl mb-3 font-heading">The Bottom Line</h3>
+                <p class="text-gray-700 font-light leading-relaxed">
+                    A HydraFacial 2 to 4 days before your celebration is the safest, fastest way to get clean, hydrated, camera-ready skin with zero downtime. Save Botox®, fillers, and chemical peels for 2 to 4 weeks ahead, skip harsh scrubs in party week, and support your glow with water, sleep, and gentle daily SPF. <strong>Book your pre-party HydraFacial at Refine Skin &amp; Body Clinic in Kampala or Juba today.</strong>
+                </p>
+            </div>
+
+            <hr class="my-10 border-brand/10" />
+
+            <!-- CTA Card -->
+            <div class="relative overflow-hidden bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-8 sm:p-12 rounded-3xl text-center shadow-2xl border border-accent/30 my-12">
+                <div class="absolute -top-24 -right-24 w-64 h-64 rounded-full bg-accent/10 blur-3xl pointer-events-none"></div>
+                <div class="absolute -bottom-24 -left-24 w-64 h-64 rounded-full bg-[#5a3ba8]/20 blur-3xl pointer-events-none"></div>
+
+                <div class="relative z-10">
+                    <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-accent/20 border border-accent/40 text-accent font-semibold text-xs tracking-widest uppercase mb-4">
+                        <i class="fas fa-sparkles text-accent"></i> Event-Ready Radiance
+                    </span>
+                    <h3 class="text-2xl sm:text-4xl font-display font-bold text-white mb-4">Get Your Party Glow Without Downtime</h3>
+                    <p class="text-white/90 max-w-2xl mx-auto mb-8 font-light text-sm sm:text-base leading-relaxed">
+                        Book a HydraFacial, IV glow drip, or personalized event skin plan with <strong class="text-accent font-semibold">Dr. Chirag Kotecha</strong> and our team at Refine Skin &amp; Body Clinic in Kampala or Juba.
+                    </p>
+                    <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                        <a href="/book-appointment" class="inline-flex items-center justify-center px-9 py-4 rounded-full bg-accent text-[#1a0f3c] font-bold text-sm tracking-wide uppercase hover:bg-white hover:text-brand-dark transition-all duration-300 shadow-xl hover:shadow-2xl hover:-translate-y-0.5">
+                            Book Your Consultation
+                        </a>
+                        <a href="/contact" class="inline-flex items-center justify-center px-8 py-4 rounded-full bg-white/10 text-white font-medium text-sm tracking-wide border border-white/20 hover:bg-white/20 transition-all duration-300">
+                            Speak to Our Specialists
+                        </a>
+                    </div>
+                </div>
+            </div>
+',
+    ],
+    // ----------------------------------------------------
     // ARTICLE: CAN HAIR GROW BACK AFTER TRACTION ALOPECIA?
     // ----------------------------------------------------
     'can-hair-grow-back-after-traction-alopecia' => [
