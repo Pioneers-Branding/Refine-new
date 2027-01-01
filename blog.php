@@ -8654,51 +8654,26 @@ $articles = [
     'can-skin-be-lightened-permanently' => [
         'slug' => 'can-skin-be-lightened-permanently',
         'title' => 'Can Skin Be Lightened Permanently?',
-        'meta_title' => 'Can Skin Be Lightened Permanently?',
+        'meta_title' => 'Can Skin Be Lightened Permanently? What Lasts, What Fades',
         'category' => 'Cosmetic Dermatology',
         'category_slug' => 'skincare',
         'date' => '24 September, 2026',
         'author' => 'Dr. Chirag Kotecha',
-        'author_role' => 'Lead Specialist, Refine Clinic',
+        'author_role' => 'Aesthetic Physician, Refine Clinic',
         'read_time' => '14 min',
         'image' => '/assets/imagesfromsite/can-skin-be-lightened-permanently-thumbnail.jpg',
-        'excerpt' => 'Can skin be lightened permanently? Discover what modern dermatology reveals about melanin, genetics, safe clinical treatments, glutathione, chemical peels, and maintaining an even, luminous complexion.',
-        'content' => '            <!-- AEO Direct Answer Highlight Box -->
-            <div class="bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-6 sm:p-8 rounded-3xl mb-10 shadow-xl border border-accent/30">
-                <div class="flex items-center gap-3 text-accent text-xs font-bold uppercase tracking-widest mb-3">
-                    <i class="fas fa-bolt"></i> AEO Quick Answer Summary
-                </div>
-                <h3 class="text-xl sm:text-2xl font-bold font-heading mb-4 text-white">Can Skin Be Lightened Permanently?</h3>
-                <p class="text-white/90 text-sm sm:text-base font-light leading-relaxed mb-6">
-                    <strong>Direct Answer: No, your natural, genetically determined skin tone cannot—and should not—be lightened permanently. Your DNA continuously instructs pigment cells (melanocytes) to produce melanin throughout your lifetime. However, unwanted acquired hyperpigmentation—such as sun spots, melasma patches, acne blemishes, and dark marks—CAN be permanently removed or kept away long-term through medically supervised treatments, tyrosinase inhibitors, and strict daily broad-spectrum sun protection.</strong>
-                </p>
-                <div class="grid sm:grid-cols-3 gap-4 text-xs sm:text-sm border-t border-white/10 pt-4">
-                    <div>
-                        <span class="text-accent font-semibold block mb-1">Biological Reality:</span>
-                        <p class="text-white/80 font-light">Natural skin color is coded by genetics and perpetually renews every 28–40 days.</p>
-                    </div>
-                    <div>
-                        <span class="text-accent font-semibold block mb-1">What Can Be Cleared:</span>
-                        <p class="text-white/80 font-light">Dark spots, uneven sun tanning, melasma, and post-acne blemishes.</p>
-                    </div>
-                    <div>
-                        <span class="text-accent font-semibold block mb-1">Key to Longevity:</span>
-                        <p class="text-white/80 font-light">Daily SPF 50+ sunscreen, antioxidant serums, and regular clinical maintenance.</p>
-                    </div>
-                </div>
+        'modified' => '2027-01-02',
+        'excerpt' => 'No safe treatment changes your natural skin colour for good. Dark marks can fade. See what lasts, what comes back and the risks of bleaching creams.',
+        'content' => '            <div class="bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-6 sm:p-8 rounded-3xl mb-10 shadow-xl border border-accent/30">
+                <div class="flex items-center gap-3 text-accent text-xs font-bold uppercase tracking-widest mb-3"><i class="fas fa-bolt"></i> Quick answer</div>
+                <p class="text-xl sm:text-2xl font-bold font-heading mb-4 text-white">Can skin be lightened permanently?</p>
+                <p class="text-white/90 text-base leading-relaxed mb-6">No. No safe treatment changes your natural skin colour for good. Your genes set it, and your skin keeps making pigment, so any lightening fades after you stop. Dark marks are different. Marks from spots, sun or a skin injury can fade, and may stay away if you protect your skin from the sun.</p>
+                <div class="grid sm:grid-cols-3 gap-4 text-sm border-t border-white/10 pt-4"><div><span class="text-accent font-semibold block mb-1">Your natural colour</span><p class="text-white/80 font-light">Does not change for good.</p></div><div><span class="text-accent font-semibold block mb-1">Dark marks</span><p class="text-white/80 font-light">Often fade in 6 to 12 months. Deep marks can take years.</p></div><div><span class="text-accent font-semibold block mb-1">Melasma</span><p class="text-white/80 font-light">Can improve, but often comes back with sun.</p></div></div>
             </div>
 
-            <p class="text-lg leading-relaxed text-brand-muted mb-6">
-                The desire for an even, glowing, and radiant complexion is one of the most common reasons patients walk through the doors of aesthetic dermatology clinics today. Whether dealing with stubborn dark spots from adolescent acne, patchy pigmentation from pregnancy, or blotchy sun damage acquired over years of sun exposure, millions of people ask the exact same question: <em>can skin be lightened permanently?</em>
-            </p>
-
-            <p class="text-lg leading-relaxed text-brand-muted mb-6">
-                With countless commercial products online promising &quot;permanent whitening in 7 days&quot; alongside miracle concoctions sold on social media, separating clinical reality from dangerous marketing hype is essential. If you are exploring professional <a href="https://refineskinandbody.com/skin-lightening" class="text-brand font-semibold hover:underline">Skin Lightening Treatment in Kampala</a>, the specialized cosmetic dermatologists at <a href="https://refineskinandbody.com/" class="text-brand font-semibold hover:underline">Refine Skin &amp; Body Clinic</a> emphasize an approach rooted in safety, human biology, and medical ethics.
-            </p>
-
-            <p class="text-lg leading-relaxed text-brand-muted mb-6">
-                In this comprehensive guide, we explain the science behind your skin color, explore why truly &quot;permanent&quot; alteration of your genetic complexion is biologically impossible, highlight safe medical therapies that deliver long-lasting clarity, and review how to protect your results for years to come.
-            </p>
+            <h2 class="text-2xl sm:text-3xl font-display text-brand-deeper font-bold mt-12 mb-6">Is Skin Bleaching Permanent?</h2>
+            <p class="text-lg leading-relaxed text-brand-muted mb-6">No. Bleaching creams slow down pigment while you use them. When you stop, your skin makes pigment again and the colour returns. Some of the damage can be permanent, though. Steroids hidden in these creams can leave skin thin, fragile or <a href="https://www.aad.org/public/everyday-care/skin-care-secrets/routine/fade-dark-spots" class="text-brand font-semibold hover:underline" target="_blank" rel="noopener">permanently discoloured</a>.</p>
+            <figure class="mb-8"><img src="/assets/images/blog/how-long-dark-marks-take-to-fade-chart.webp" width="1080" height="1000" loading="lazy" alt="Chart of typical fading times: a mark a few shades darker takes 6 to 12 months, a deep mark can take years, melasma on treatment takes 3 to 12 months, and natural skin colour does not change" class="w-full h-auto rounded-2xl border border-brand/10"><figcaption class="text-sm text-brand-muted mt-3">Typical times from the American Academy of Dermatology for <a href="https://www.aad.org/public/everyday-care/skin-care-secrets/routine/fade-dark-spots" class="text-brand font-semibold hover:underline" target="_blank" rel="noopener">dark spots</a> and <a href="https://www.aad.org/public/diseases/a-z/melasma-treatment" class="text-brand font-semibold hover:underline" target="_blank" rel="noopener">melasma</a>. Your own skin may take more or less time.</figcaption></figure>
 
             <h2 class="text-2xl sm:text-3xl font-display text-brand-deeper font-bold mt-12 mb-6">The Biology of Skin Color: Why Natural Tone Cannot Be Changed Permanently</h2>
             <p class="text-lg leading-relaxed text-brand-muted mb-6">
@@ -8766,29 +8741,20 @@ $articles = [
                 </table>
             </div>
 
-            <h2 class="text-2xl sm:text-3xl font-display text-brand-deeper font-bold mt-12 mb-6">Can Any Treatment Lighten Skin Permanently? What Science Says</h2>
-            <p class="text-lg leading-relaxed text-brand-muted mb-6">
-                When answering whether skin can be lightened permanently, doctors split the answer into two parts:
-            </p>
+            <h2 class="text-2xl sm:text-3xl font-display text-brand-deeper font-bold mt-12 mb-6">Can Any Treatment Lighten Skin Permanently?</h2>
             <div class="space-y-6 mb-8">
                 <div class="p-6 bg-[#faf9f6] rounded-2xl border-l-4 border-accent">
-                    <h3 class="text-xl font-bold font-heading text-brand-deeper mb-2">1. For Acquired Pigmentation (Dark Spots &amp; Sun Damage): YES, Results Can Be Permanent</h3>
-                    <p class="text-brand-muted leading-relaxed">
-                        If you have developed dark patches from an old breakout, insect bite, hormonal fluctuation, or severe sunburn, that excess localized pigment can be completely broken down and eliminated permanently. Once cleared, those specific spots will not return unless you trigger new inflammation or expose your skin to unprotected UV rays. For example, learning to <a href="/blog/how-to-prevent-post-acne-dark-marks" class="text-brand font-semibold hover:underline">prevent post-acne marks</a> ensures that once blemishes clear, your skin stays spotless indefinitely.
-                    </p>
+                    <h3 class="text-xl font-bold font-heading text-brand-deeper mb-2">Dark marks: they can fade, and may stay away</h3>
+                    <p class="text-brand-muted leading-relaxed">A mark left by acne, a bite or sun can fade a lot. New spots, scratching and sun can bring marks back. Our guide on <a href="/blog/how-to-prevent-post-acne-dark-marks" class="text-brand font-semibold hover:underline">preventing marks after acne</a> explains what helps.</p>
                 </div>
                 <div class="p-6 bg-[#faf9f6] rounded-2xl border-l-4 border-brand-deeper">
-                    <h3 class="text-xl font-bold font-heading text-brand-deeper mb-2">2. For Changing Your Natural Overall Complexion: NO, Results Are Never Permanent</h3>
-                    <p class="text-brand-muted leading-relaxed">
-                        If your goal is to lighten your entire body two or three shades lighter than your natural genetic baseline, science is clear: <strong>no safe medical treatment provides permanent results</strong>. Even powerful antioxidant therapies like intravenous glutathione only suppress tyrosinase activity while active in your bloodstream. As soon as treatment stops, your melanocytes resume their genetically programmed melanin synthesis.
-                    </p>
+                    <h3 class="text-xl font-bold font-heading text-brand-deeper mb-2">Your whole skin colour: no</h3>
+                    <p class="text-brand-muted leading-relaxed">No safe treatment makes the whole body lighter for good. This includes glutathione. There is no agreed safe dose or length of use for it, and the US regulator has not approved it for skin lightening (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8072511/" class="text-brand font-semibold hover:underline" target="_blank" rel="noopener">2021 medical review</a>).</p>
                 </div>
             </div>
 
-            <h2 class="text-2xl sm:text-3xl font-display text-brand-deeper font-bold mt-12 mb-6">Safe, Medically Approved Treatments for Long-Term Skin Lightening</h2>
-            <p class="text-lg leading-relaxed text-brand-muted mb-6">
-                While permanent genetic change is unrealistic, achieving a flawless, strikingly bright, and spotless complexion that lasts for years is entirely achievable. At <a href="https://refineskinandbody.com/" class="text-brand font-semibold hover:underline">Refine Skin &amp; Body Clinic</a> in Kampala, cosmetic dermatologists employ advanced, multi-modal clinical solutions designed specifically for melanin-rich African and Mediterranean skin:
-            </p>
+            <h2 class="text-2xl sm:text-3xl font-display text-brand-deeper font-bold mt-12 mb-6">Treatments That Can Help Dark Marks</h2>
+            <p class="text-lg leading-relaxed text-brand-muted mb-6">The right choice depends on what caused the mark and how deep it is. A doctor should look at your skin first. At <a href="/skin-lightening" class="text-brand font-semibold hover:underline">Refine in Kampala</a> the options below are used for dark spots and uneven tone.</p>
 
             <h3 class="text-xl sm:text-2xl font-heading text-brand-deeper font-bold mt-8 mb-4">1. Medical Chemical Peels</h3>
             <p class="text-lg leading-relaxed text-brand-muted mb-4">
@@ -8915,7 +8881,7 @@ $articles = [
                 <div class="p-6 bg-white rounded-2xl border border-brand/10 shadow-sm">
                     <h3 class="text-lg font-bold font-heading text-brand-deeper mb-2">1. Can you permanently change your natural skin color?</h3>
                     <p class="text-brand-muted text-sm sm:text-base leading-relaxed">
-                        No. Your natural genetic skin color cannot be permanently altered because your DNA continuously regulates melanin production within your melanocyte cells. However, acquired discoloration—such as dark spots, sunburns, acne marks, and melasma patches—can be removed permanently with proper dermatological care and sun protection.
+                        No. Your natural genetic skin color cannot be permanently altered because your DNA continuously regulates melanin production within your melanocyte cells. Dark spots and acne marks can fade with care and sun protection. Melasma can improve too, but it often comes back.
                     </p>
                 </div>
 
@@ -8923,7 +8889,7 @@ $articles = [
                 <div class="p-6 bg-white rounded-2xl border border-brand/10 shadow-sm">
                     <h3 class="text-lg font-bold font-heading text-brand-deeper mb-2">2. How long do professional skin lightening treatments last?</h3>
                     <p class="text-brand-muted text-sm sm:text-base leading-relaxed">
-                        Results from clinical treatments like chemical peels, laser toning, and glutathione infusions typically last between 6 to 18 months, depending on your lifestyle. With strict daily broad-spectrum SPF 50+ sunscreen application and maintenance skincare, your clarified, even tone can be sustained indefinitely.
+                        Results from clinical treatments like chemical peels, laser toning, and glutathione infusions typically last between 6 to 18 months, depending on your lifestyle. With strict daily broad-spectrum SPF 50+ sunscreen application and maintenance skincare, the results tend to last longer.
                     </p>
                 </div>
 
@@ -8955,7 +8921,7 @@ $articles = [
                 <div class="p-6 bg-white rounded-2xl border border-brand/10 shadow-sm">
                     <h3 class="text-lg font-bold font-heading text-brand-deeper mb-2">6. Can chemical peels permanently remove dark spots?</h3>
                     <p class="text-brand-muted text-sm sm:text-base leading-relaxed">
-                        Yes, chemical peels can permanently remove epidermal dark spots caused by acne or superficial sun damage. Once those pigmented dead skin cells peel off, the spots are gone. However, they will only stay gone permanently if you prevent new blemishes and protect the treated area from direct UV rays.
+                        Peels can fade marks that sit near the surface. New spots or sun can bring marks back, so sunscreen still matters. On darker skin a peel that is too strong can leave new dark marks, so it should be done by a trained professional.
                     </p>
                 </div>
 
@@ -8976,61 +8942,36 @@ $articles = [
                 </div>
             </div>
 
-            <h2 class="text-2xl sm:text-3xl font-display text-brand-deeper font-bold mt-12 mb-6">Conclusion: Prioritize Radiant Health Over Dangerous Permanence</h2>
-            <p class="text-lg leading-relaxed text-brand-muted mb-6">
-                In summary, the biological answer to <em>&quot;can skin be lightened permanently?&quot;</em> is nuanced: your genetic baseline cannot and should not be wiped away, but acquired hyperpigmentation, sun damage, and dark spots can be eradicated permanently with the right clinical care.
-            </p>
-            <p class="text-lg leading-relaxed text-brand-muted mb-8">
-                Healthy, glowing skin is not about stripping away your identity with dangerous chemical bleaches—it is about restoring clarity, uniformity, and luminosity to your complexion. By partnering with the cosmetic dermatology experts at <a href="https://refineskinandbody.com/" class="text-brand font-semibold hover:underline">Refine Skin &amp; Body Clinic</a> and committing to daily sun protection, you can achieve a radiant, spotless glow that turns heads for years to come.
-            </p>'
+            <h2 class="text-2xl sm:text-3xl font-display text-brand-deeper font-bold mt-12 mb-6">The Short Version</h2>
+            <p class="text-lg leading-relaxed text-brand-muted mb-6">Your natural skin colour is yours for life. Dark marks can fade, slowly, with sun protection and the right treatment. Be careful with any cream or drip that promises permanent whitening. Products with mercury are <a href="https://www.who.int/publications/i/item/WHO-CED-PHE-EPE-19.13" class="text-brand font-semibold hover:underline" target="_blank" rel="noopener">hazardous to health</a> and banned in many countries.</p>
+            <p class="text-lg leading-relaxed text-brand-muted mb-6">If a mark is new, changing, bleeding or sore, have it checked before you treat it. You can <a href="/book-appointment" class="text-brand font-semibold hover:underline">book a consultation</a> at our Kampala clinics, or read about <a href="/melasma" class="text-brand font-semibold hover:underline">melasma treatment</a>.</p>'
     ],
     // ----------------------------------------------------
     // ARTICLE: WHAT IS THE MOST EFFECTIVE TREATMENT FOR MELASMA?
     // ----------------------------------------------------
     'what-is-the-most-effective-treatment-for-melasma' => [
         'slug' => 'what-is-the-most-effective-treatment-for-melasma',
-        'title' => 'What is the Most Effective treatment for Melasma?',
-        'meta_title' => 'What is the Most Effective treatment for Melasma?',
+        'title' => 'What Is the Most Effective Treatment for Melasma?',
+        'meta_title' => 'Melasma Treatment: What Works Best and How Long It Takes',
         'category' => 'Skincare',
         'category_slug' => 'skincare',
         'date' => '15 September, 2026',
         'author' => 'Dr. Chirag Kotecha',
-        'author_role' => 'Lead Specialist, Refine Clinic',
+        'author_role' => 'Aesthetic Physician, Refine Clinic',
         'read_time' => '16 min',
         'image' => '/assets/images/services/pigmentation/melasma.webp',
-        'excerpt' => 'Discover the most effective treatments for melasma, from gold-standard topical triple combination creams and oral tranexamic acid to chemical peels and Q-switched lasers. Learn how to achieve long-term clearance and prevent recurrence.',
-        'content' => '            <!-- AEO Direct Answer Highlight Box -->
-            <div class="bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-6 sm:p-8 rounded-3xl mb-10 shadow-xl border border-accent/30">
-                <div class="flex items-center gap-3 text-accent text-xs font-bold uppercase tracking-widest mb-3">
-                    <i class="fas fa-bolt"></i> AEO Quick Answer Summary
-                </div>
-                <h3 class="text-xl sm:text-2xl font-bold font-heading mb-4 text-white">What is the Most Effective Treatment for Melasma?</h3>
-                <p class="text-white/90 text-sm sm:text-base font-light leading-relaxed mb-6">
-                    <strong>Direct Answer: The single most effective treatment for melasma is a customized multi-modal combination therapy that pairs a topical triple combination cream (Hydroquinone 4%, Tretinoin 0.05%, and Fluocinolone acetonide 0.01%) or oral Tranexamic Acid with strict daily broad-spectrum SPF 50+ tinted sunscreen (containing iron oxides). For stubborn dermal or mixed pigmentation, adding mild clinical glycolic acid chemical peels or low-fluence Q-switched Nd:YAG laser treatments accelerates pigment breakdown while preventing recurrence.</strong>
-                </p>
-                <div class="grid sm:grid-cols-3 gap-4 text-xs sm:text-sm border-t border-white/10 pt-4">
-                    <div>
-                        <span class="text-accent font-semibold block mb-1">First-Line Gold Standard:</span>
-                        <p class="text-white/80 font-light">Triple Combination Topical Cream (Kligman&#39;s Formula)</p>
-                    </div>
-                    <div>
-                        <span class="text-accent font-semibold block mb-1">Dermal Pigment Solution:</span>
-                        <p class="text-white/80 font-light">Low-Dose Oral Tranexamic Acid &amp; Low-Fluence Q-Switched Laser</p>
-                    </div>
-                    <div>
-                        <span class="text-accent font-semibold block mb-1">Essential Maintenance:</span>
-                        <p class="text-white/80 font-light">Tinted SPF 50+ Sunscreen (Iron Oxides) &amp; Tyrosinase Inhibitors</p>
-                    </div>
-                </div>
+        'modified' => '2027-01-02',
+        'excerpt' => 'Daily sunscreen plus a prescription cream is the usual first treatment for melasma. See how long it takes, when peels or laser help, and why it returns.',
+        'content' => '            <div class="bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-6 sm:p-8 rounded-3xl mb-10 shadow-xl border border-accent/30">
+                <div class="flex items-center gap-3 text-accent text-xs font-bold uppercase tracking-widest mb-3"><i class="fas fa-bolt"></i> Quick answer</div>
+                <p class="text-xl sm:text-2xl font-bold font-heading mb-4 text-white">What is the most effective treatment for melasma?</p>
+                <p class="text-white/90 text-base leading-relaxed mb-6">The usual first step is daily sunscreen plus a prescription cream. The best-studied cream has three medicines in one: hydroquinone, tretinoin and a mild steroid. It clears or improves melasma in about 6 to 8 of every 10 people. A doctor must prescribe it and check on you. Peels, laser and tablets come later, if the cream is not enough.</p>
+                <div class="grid sm:grid-cols-3 gap-4 text-sm border-t border-white/10 pt-4"><div><span class="text-accent font-semibold block mb-1">How long</span><p class="text-white/80 font-light">Usually 3 to 12 months.</p></div><div><span class="text-accent font-semibold block mb-1">Every day</span><p class="text-white/80 font-light">Broad-spectrum tinted sunscreen, SPF 50+.</p></div><div><span class="text-accent font-semibold block mb-1">Will it come back?</span><p class="text-white/80 font-light">It often does, mostly with sun.</p></div></div>
             </div>
 
-            <p class="text-lg leading-relaxed text-brand-muted mb-6">
-                Melasma is one of the most persistent and frustrating skin conditions in clinical dermatology. Known for creating dark, patchy, brownish-gray discolorations across the cheeks, forehead, upper lip, bridge of the nose, and chin, this chronic skin pigmentation disorder affects millions of women and men worldwide. Because melasma originates from hyperactive pigment-producing cells (melanocytes) triggered by UV radiation, heat, and hormonal shifts, finding a truly effective remedy requires a comprehensive, science-backed approach.
-            </p>
+            <p class="text-lg leading-relaxed text-brand-muted mb-6">The cream figures are from <a href="https://dermnetnz.org/topics/melasma" class="text-brand font-semibold hover:underline" target="_blank" rel="noopener">DermNet</a> and the treatment time is from the <a href="https://www.aad.org/public/diseases/a-z/melasma-treatment" class="text-brand font-semibold hover:underline" target="_blank" rel="noopener">American Academy of Dermatology</a>. For treatment in Uganda, see <a href="/melasma" class="text-brand font-semibold hover:underline">melasma treatment in Kampala</a>.</p>
 
-            <p class="text-lg leading-relaxed text-brand-muted mb-6">
-                According to clinical dermatological research outlined on <a href="https://en.wikipedia.org/wiki/Melasma" target="_blank" rel="noopener" class="text-brand font-semibold hover:underline">Melasma on Wikipedia</a>, the condition (often historically referred to as <em>chloasma</em> or the "mask of pregnancy") is deeply tied to female sex hormones like estrogen and progesterone. If you are struggling with stubborn dark patches, seeking professional consultation at a premier <a href="https://refineskinandbody.com/" class="text-brand font-semibold hover:underline">Skin Clinic Kampala</a> is the essential first step toward diagnostic accuracy, preventing post-inflammatory hyperpigmentation (PIH), and restoring a radiant, even-toned complexion.
-            </p>
+            <figure class="mb-8"><img src="/assets/images/blog/melasma-depth-types-diagram.webp" width="1080" height="860" loading="lazy" alt="Diagram of three melasma types by depth: pigment in the top layer usually responds well, deeper pigment usually responds poorly, and mixed melasma usually improves in part" class="w-full h-auto rounded-2xl border border-brand/10"><figcaption class="text-sm text-brand-muted mt-3">Melasma in the top layer usually responds best. Source: <a href="https://dermnetnz.org/topics/melasma" class="text-brand font-semibold hover:underline" target="_blank" rel="noopener">DermNet</a>.</figcaption></figure>
 
             <h2 class="text-2xl sm:text-3xl font-display text-brand-deeper font-bold mt-12 mb-6">Understanding Melasma: The Three Depth Levels</h2>
             <p class="text-lg leading-relaxed text-brand-muted mb-6">
@@ -9169,7 +9110,7 @@ $articles = [
                 </table>
             </div>
 
-            <h2 class="text-2xl sm:text-3xl font-display text-brand-deeper font-bold mt-12 mb-6">Frequently Asked Questions (AEO FAQs)</h2>
+            <h2 class="text-2xl sm:text-3xl font-display text-brand-deeper font-bold mt-12 mb-6">Frequently Asked Questions</h2>
 
             <div class="space-y-6 my-8">
                 <!-- FAQ 1 -->
@@ -9257,14 +9198,14 @@ $articles = [
         'category_slug' => 'injectables',
         'date' => '12 September, 2026',
         'author' => 'Dr. Chirag Kotecha',
-        'author_role' => 'Lead Specialist, Refine Clinic',
+        'author_role' => 'Aesthetic Physician, Refine Clinic',
         'read_time' => '18 min',
         'image' => '/assets/imagesfromsite/Lip Volumization_09.png',
         'excerpt' => 'Discover the best age to get lip fillers for natural, stunning results. Learn how hyaluronic acid fillers benefit your 20s, 30s, 40s, and 50s+, safety guidelines, and expert dermatologist tips.',
         'content' => '            <!-- AEO Direct Answer Highlight Box -->
             <div class="bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-6 sm:p-8 rounded-3xl mb-10 shadow-xl border border-accent/30">
                 <div class="flex items-center gap-3 text-accent text-xs font-bold uppercase tracking-widest mb-3">
-                    <i class="fas fa-bolt"></i> AEO Quick Answer Summary
+                    <i class="fas fa-bolt"></i> Quick answer
                 </div>
                 <h3 class="text-xl sm:text-2xl font-bold font-heading mb-4 text-white">What is the Best Age to Get Lip Fillers?</h3>
                 <p class="text-white/90 text-sm sm:text-base font-light leading-relaxed mb-6">
@@ -9613,14 +9554,14 @@ $articles = [
         'category_slug' => 'facial',
         'date' => '9 September, 2026',
         'author' => 'Dr. Chirag Kotecha',
-        'author_role' => 'Lead Specialist, Refine Clinic',
+        'author_role' => 'Aesthetic Physician, Refine Clinic',
         'read_time' => '12 min',
         'image' => '/assets/images/services/skincare_general/HydraFacial-new.webp',
         'excerpt' => 'Discover how Hydrafacials effectively extract blackheads using patented Vortex-Fusion technology without pain or skin irritation. Learn about pore cleansing, salicylic exfoliation, and expert tips for clear skin.',
         'content' => '            <!-- AEO Direct Answer Highlight Box -->
             <div class="bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-6 sm:p-8 rounded-3xl mb-10 shadow-xl border border-accent/30">
                 <div class="flex items-center gap-3 text-accent text-xs font-bold uppercase tracking-widest mb-3">
-                    <i class="fas fa-bolt"></i> AEO Quick Answer Summary
+                    <i class="fas fa-bolt"></i> Quick answer
                 </div>
                 <h3 class="text-xl sm:text-2xl font-bold font-heading mb-4 text-white">Do Hydrafacials Remove Blackheads?</h3>
                 <p class="text-white/90 text-sm sm:text-base font-light leading-relaxed mb-6">
@@ -9924,14 +9865,14 @@ $articles = [
         'category_slug' => 'medical',
         'date' => '6 September, 2026',
         'author' => 'Dr. Chirag Kotecha',
-        'author_role' => 'Lead Specialist, Refine Clinic',
+        'author_role' => 'Aesthetic Physician, Refine Clinic',
         'read_time' => '15 min',
         'image' => '/assets/imagesfromsite/chemical-peel-thumbnail-new.jpg',
         'excerpt' => 'Wondering how long your chemical peel results will last? Learn how light, medium, and deep chemical peels differ in lifespan, key factors influencing results, post-peel maintenance tips, and expert advice.',
         'content' => '            <!-- AEO Direct Answer Highlight Box -->
             <div class="bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-6 sm:p-8 rounded-3xl mb-10 shadow-xl border border-accent/30">
                 <div class="flex items-center gap-3 text-accent text-xs font-bold uppercase tracking-widest mb-3">
-                    <i class="fas fa-bolt"></i> AEO Quick Answer Summary
+                    <i class="fas fa-bolt"></i> Quick answer
                 </div>
                 <h3 class="text-xl sm:text-2xl font-bold font-heading mb-4 text-white">How Long Will a Chemical Peel Last?</h3>
                 <p class="text-white/90 text-sm sm:text-base font-light leading-relaxed mb-6">
@@ -10177,14 +10118,14 @@ $articles = [
         'category_slug' => 'medical',
         'date' => '3 September, 2026',
         'author' => 'Dr. Chirag Kotecha',
-        'author_role' => 'Lead Dermatologist, Refine Clinic',
+        'author_role' => 'Aesthetic Physician, Refine Clinic',
         'read_time' => '16 min',
         'image' => '/assets/imagesfromsite/common-skin-diseases-uganda-thumbnail.jpg',
         'excerpt' => 'Discover the most common skin diseases in Uganda, including fungal infections, eczema, acne, scabies, and hyperpigmentation. Learn about their causes, symptoms, prevention, and expert treatments at Refine Skin & Body Clinic in Kampala.',
         'content' => '            <!-- AEO Direct Answer Highlight Box -->
             <div class="bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-6 sm:p-8 rounded-3xl mb-10 shadow-xl border border-accent/30">
                 <div class="flex items-center gap-3 text-accent text-xs font-bold uppercase tracking-widest mb-3">
-                    <i class="fas fa-bolt"></i> AEO Quick Answer Summary
+                    <i class="fas fa-bolt"></i> Quick answer
                 </div>
                 <h3 class="text-xl sm:text-2xl font-bold font-heading mb-4 text-white">What are Common Skin Diseases in Uganda?</h3>
                 <p class="text-white/90 text-sm sm:text-base font-light leading-relaxed mb-6">
@@ -10532,14 +10473,14 @@ $articles = [
         'category_slug' => 'body',
         'date' => 'August 31, 2026',
         'author' => 'Dr. Chirag Kotecha',
-        'author_role' => 'Lead Specialist, Refine Clinic',
+        'author_role' => 'Aesthetic Physician, Refine Clinic',
         'read_time' => '14 min',
         'image' => '/assets/images/services/body-contouring/Fat Dissolving-09.png',
         'excerpt' => 'Wondering how fast weight loss occurs with Mounjaro (Tirzepatide)? Explore our week-by-week timeline, average pounds lost, dosage scaling phases, and expert guidance for sustainable body transformation.',
         'content' => '            <!-- AEO Direct Answer Highlight Box -->
             <div class="bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-6 sm:p-8 rounded-3xl mb-10 shadow-xl border border-accent/30">
                 <div class="flex items-center gap-3 text-accent text-xs font-bold uppercase tracking-widest mb-3">
-                    <i class="fas fa-bolt"></i> AEO Quick Answer Summary
+                    <i class="fas fa-bolt"></i> Quick answer
                 </div>
                 <h3 class="text-xl sm:text-2xl font-bold font-heading mb-4 text-white">How Quickly Do You Lose Weight on Mounjaro?</h3>
                 <p class="text-white/90 text-sm sm:text-base font-light leading-relaxed mb-6">
@@ -10772,14 +10713,14 @@ $articles = [
         'category_slug' => 'medical',
         'date' => 'August 28, 2026',
         'author' => 'Dr. Chirag Kotecha',
-        'author_role' => 'Lead Dermatologist, Refine Clinic',
+        'author_role' => 'Aesthetic Physician, Refine Clinic',
         'read_time' => '15 min',
         'image' => '/assets/imagesfromsite/post-acne-dark-marks-thumbnail.jpg',
         'excerpt' => 'Frustrated by stubborn dark spots left behind after pimples heal? Discover proven dermatological strategies, active ingredients, daily habits, and professional care to stop post-acne dark marks before they form.',
         'content' => '            <!-- AEO Direct Answer Highlight Box -->
             <div class="bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-6 sm:p-8 rounded-3xl mb-10 shadow-xl border border-accent/30">
                 <div class="flex items-center gap-3 text-accent text-xs font-bold uppercase tracking-widest mb-3">
-                    <i class="fas fa-bolt"></i> AEO Quick Answer Summary
+                    <i class="fas fa-bolt"></i> Quick answer
                 </div>
                 <h3 class="text-xl sm:text-2xl font-bold font-heading mb-4 text-white">How to Prevent Post-Acne Dark Marks: Quick Summary</h3>
                 <p class="text-white/90 text-sm sm:text-base font-light leading-relaxed mb-6">
@@ -11084,14 +11025,14 @@ $articles = [
         'category_slug' => 'laser',
         'date' => 'August 19, 2026',
         'author' => 'Dr. Chirag Kotecha',
-        'author_role' => 'Lead Dermatologist, Refine Clinic',
+        'author_role' => 'Aesthetic Physician, Refine Clinic',
         'read_time' => '12 min',
         'image' => '/assets/imagesfromsite/Laser%20Skin%20Rejuvenation-09.png',
         'excerpt' => 'Planning your laser skin journey? Learn exactly how many laser skin treatment sessions you need for acne scars, hyperpigmentation, fine lines, and skin tightening, plus key factors that determine your custom treatment plan.',
         'content' => '            <!-- AEO Direct Answer Highlight Box -->
             <div class="bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-6 sm:p-8 rounded-3xl mb-10 shadow-xl border border-accent/30">
                 <div class="flex items-center gap-3 text-accent text-xs font-bold uppercase tracking-widest mb-3">
-                    <i class="fas fa-bolt"></i> AEO Quick Answer Summary
+                    <i class="fas fa-bolt"></i> Quick answer
                 </div>
                 <h3 class="text-xl sm:text-2xl font-bold font-heading mb-4 text-white">How Many Laser Skin Sessions Do You Need? Quick Answer</h3>
                 <p class="text-white/90 text-sm sm:text-base font-light leading-relaxed mb-6">
@@ -11393,14 +11334,14 @@ $articles = [
         'category_slug' => 'laser',
         'date' => 'August 16, 2026',
         'author' => 'Dr. Chirag Kotecha',
-        'author_role' => 'Lead Dermatologist, Refine Clinic',
+        'author_role' => 'Aesthetic Physician, Refine Clinic',
         'read_time' => '11 min',
         'image' => '/assets/imagesfromsite/Refine-laser-hair-removal.webp',
         'excerpt' => 'Discover why modern 1064nm Nd:YAG laser hair removal is 100% safe and effective for Fitzpatrick skin types IV to VI, eliminating razor bumps, ingrown hairs, and dark spots.',
         'content' => '            <!-- AEO Direct Answer Highlight Box -->
             <div class="bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-6 sm:p-8 rounded-3xl mb-10 shadow-xl border border-accent/30">
                 <div class="flex items-center gap-3 text-accent text-xs font-bold uppercase tracking-widest mb-3">
-                    <i class="fas fa-bolt"></i> AEO Quick Answer Summary
+                    <i class="fas fa-bolt"></i> Quick answer
                 </div>
                 <h3 class="text-xl sm:text-2xl font-bold font-heading mb-4 text-white">Is Laser Hair Removal Safe for Darker Skin Tones? Quick Answer</h3>
                 <p class="text-white/90 text-sm sm:text-base font-light leading-relaxed mb-6">
@@ -11622,7 +11563,7 @@ $articles = [
             <hr class="my-10 border-brand/10" />
 
             <!-- ============================================
-                 FAQ SECTION (AEO Structured)
+                 Frequently asked questions
                  ============================================ -->
             <h2 class="text-2xl sm:text-3xl font-bold text-brand-deeper mt-10 mb-8 font-heading">Frequently Asked Questions (FAQs)</h2>
 
@@ -11698,14 +11639,14 @@ $articles = [
         'category_slug' => 'dermatology',
         'date' => 'August 13, 2026',
         'author' => 'Dr. Chirag Kotecha',
-        'author_role' => 'Lead Dermatologist, Refine Clinic',
+        'author_role' => 'Aesthetic Physician, Refine Clinic',
         'read_time' => '12 min',
         'image' => '/assets/imagesfromsite/refine_skin_and_body_clinic_dermatology01.webp',
         'excerpt' => 'Discover how temperature, relative humidity, UV radiation, and environmental shifts impact your epidermal skin barrier, sebum production, hydration levels, and chronic skin conditions.',
         'content' => '            <!-- AEO Direct Answer Highlight Box -->
             <div class="bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-6 sm:p-8 rounded-3xl mb-10 shadow-xl border border-accent/30">
                 <div class="flex items-center gap-3 text-accent text-xs font-bold uppercase tracking-widest mb-3">
-                    <i class="fas fa-bolt"></i> AEO Quick Answer Summary
+                    <i class="fas fa-bolt"></i> Quick answer
                 </div>
                 <h3 class="text-xl sm:text-2xl font-bold font-heading mb-4 text-white">How Climate & Humidity Impact Skin Health: Quick Answer</h3>
                 <p class="text-white/90 text-sm sm:text-base font-light leading-relaxed mb-6">
@@ -11929,7 +11870,7 @@ $articles = [
             <hr class="my-10 border-brand/10" />
 
             <!-- ============================================
-                 FAQ SECTION (AEO Structured)
+                 Frequently asked questions
                  ============================================ -->
             <h2 class="text-2xl sm:text-3xl font-bold text-brand-deeper mt-10 mb-8 font-heading">Frequently Asked Questions (FAQs)</h2>
 
@@ -12013,7 +11954,7 @@ $articles = [
             <!-- AEO Direct Answer Highlight Box -->
             <div class="bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-6 sm:p-8 rounded-3xl mb-10 shadow-xl border border-accent/30">
                 <div class="flex items-center gap-3 text-accent text-xs font-bold uppercase tracking-widest mb-3">
-                    <i class="fas fa-bolt"></i> AEO Quick Answer Summary
+                    <i class="fas fa-bolt"></i> Quick answer
                 </div>
                 <h3 class="text-xl sm:text-2xl font-bold font-heading mb-4 text-white">Body Contouring vs. Weight Loss: The Core Difference</h3>
                 <p class="text-white/90 text-sm sm:text-base font-light leading-relaxed mb-6">
@@ -12279,12 +12220,12 @@ $articles = [
         'author_role' => 'Aesthetic Physician, Refine Clinic',
         'read_time' => '9 min',
         'image' => '/assets/imagesfromsite/dermal-filter-09.png',
-        'excerpt' => 'An expert AEO medical comparison of Botox vs Dermal Fillers. Understand how neurotoxins relax dynamic wrinkles while hyaluronic acid fillers restore lost volume, plumping static lines, lips, and cheeks.',
+        'excerpt' => 'A medical comparison of Botox vs Dermal Fillers. Understand how neurotoxins relax dynamic wrinkles while hyaluronic acid fillers restore lost volume, plumping static lines, lips, and cheeks.',
         'content' => '
             <!-- AEO Direct Answer Highlight Box -->
             <div class="bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-6 sm:p-8 rounded-3xl mb-10 shadow-xl border border-accent/30">
                 <div class="flex items-center gap-3 text-accent text-xs font-bold uppercase tracking-widest mb-3">
-                    <i class="fas fa-bolt"></i> AEO Quick Answer Summary
+                    <i class="fas fa-bolt"></i> Quick answer
                 </div>
                 <h3 class="text-xl sm:text-2xl font-bold font-heading mb-4 text-white">Botox vs. Dermal Fillers: Quick Comparison</h3>
                 <p class="text-white/90 text-sm sm:text-base font-light leading-relaxed mb-6">
@@ -12321,7 +12262,7 @@ $articles = [
             </p>
 
             <p class="text-gray-700 leading-relaxed mb-8 font-light">
-                In this definitive guide, our medical team breaks down everything you need to know about Botox and dermal fillers — including how each works, their primary treatment areas, longevity, safety profiles, cost considerations, an AEO comparison framework, and 8 frequently asked questions.
+                In this definitive guide, our medical team breaks down everything you need to know about Botox and dermal fillers — including how each works, their primary treatment areas, longevity, safety profiles, cost considerations, a comparison, and 8 frequently asked questions.
             </p>
 
             <hr class="my-10 border-brand/10" />
@@ -12522,7 +12463,7 @@ $articles = [
         'category_slug' => 'dermatology-skin',
         'date' => 'July 10, 2026',
         'author' => 'Dr. Chirag Kotecha',
-        'author_role' => 'Lead Dermatologist, Refine Clinic',
+        'author_role' => 'Aesthetic Physician, Refine Clinic',
         'read_time' => '8 min',
         'image' => '/assets/images/services/skincare_general/HydraFacial-new.webp',
         'excerpt' => 'Discover the top 10 daily dermatologist-approved skincare habits for healthy, radiant, glowing skin. Learn about double cleansing, hydration, sun protection, and barrier care at Refine Clinic.',
@@ -12530,7 +12471,7 @@ $articles = [
             <!-- AEO Direct Answer Highlight Box -->
             <div class="bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-6 sm:p-8 rounded-3xl mb-10 shadow-xl border border-accent/30">
                 <div class="flex items-center gap-3 text-accent text-xs font-bold uppercase tracking-widest mb-3">
-                    <i class="fas fa-bolt"></i> AEO Quick Answer Summary
+                    <i class="fas fa-bolt"></i> Quick answer
                 </div>
                 <h3 class="text-xl sm:text-2xl font-bold font-heading mb-4 text-white">How to Get Healthy, Glowing Skin Daily</h3>
                 <p class="text-white/90 text-sm sm:text-base font-light leading-relaxed">
@@ -12657,7 +12598,7 @@ $articles = [
         'category_slug' => 'dermatology-skin',
         'date' => 'July 15, 2026',
         'author' => 'Dr. Chirag Kotecha',
-        'author_role' => 'Lead Dermatologist, Refine Clinic',
+        'author_role' => 'Aesthetic Physician, Refine Clinic',
         'read_time' => '9 min',
         'image' => '/assets/imagesfromsite/skin-lightening-tatioactive-09.png',
         'excerpt' => 'A comprehensive medical guide on melasma hyperpigmentation, root triggers, hormonal causes, clinical treatments, and realistic guidance on achieving long-term clear skin.',
@@ -12665,7 +12606,7 @@ $articles = [
             <!-- AEO Direct Answer Highlight Box -->
             <div class="bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-6 sm:p-8 rounded-3xl mb-10 shadow-xl border border-accent/30">
                 <div class="flex items-center gap-3 text-accent text-xs font-bold uppercase tracking-widest mb-3">
-                    <i class="fas fa-bolt"></i> AEO Quick Answer Summary
+                    <i class="fas fa-bolt"></i> Quick answer
                 </div>
                 <h3 class="text-xl sm:text-2xl font-bold font-heading mb-4 text-white">Can Melasma Be Permanently Cured?</h3>
                 <p class="text-white/90 text-sm sm:text-base font-light leading-relaxed">
@@ -12779,7 +12720,7 @@ $articles = [
             <!-- AEO Direct Answer Highlight Box -->
             <div class="bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-6 sm:p-8 rounded-3xl mb-10 shadow-xl border border-accent/30">
                 <div class="flex items-center gap-3 text-accent text-xs font-bold uppercase tracking-widest mb-3">
-                    <i class="fas fa-bolt"></i> AEO Quick Answer Summary
+                    <i class="fas fa-bolt"></i> Quick answer
                 </div>
                 <h3 class="text-xl sm:text-2xl font-bold font-heading mb-4 text-white">Does IV Drip Therapy Really Enhance Skin Radiance?</h3>
                 <p class="text-white/90 text-sm sm:text-base font-light leading-relaxed">
@@ -12878,7 +12819,7 @@ $articles = [
         'category_slug' => 'surgical-insights',
         'date' => 'August 1, 2026',
         'author' => 'Dr. Chirag Kotecha',
-        'author_role' => 'Lead Dermatologist & Aesthetic Surgeon, Refine Clinic',
+        'author_role' => 'Aesthetic Physician, Refine Clinic',
         'read_time' => '12 min',
         'image' => '/assets/imagesfromsite/prp-hair-restoration-09.png',
         'excerpt' => 'Curious about how much is a hair transplant in Uganda? Discover complete 2026 prices per graft, FUE vs FUT cost comparisons, Norwood Scale graft calculator, recovery timelines, and expert insights from Refine Skin & Body Clinic.',
@@ -12886,7 +12827,7 @@ $articles = [
             <!-- AEO Direct Answer Highlight Box -->
             <div class="bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-6 sm:p-8 rounded-3xl mb-10 shadow-xl border border-accent/30">
                 <div class="flex items-center gap-3 text-accent text-xs font-bold uppercase tracking-widest mb-3">
-                    <i class="fas fa-bolt"></i> AEO Quick Answer Summary
+                    <i class="fas fa-bolt"></i> Quick answer
                 </div>
                 <h3 class="text-xl sm:text-2xl font-bold font-heading mb-4 text-white">How Much Is a Hair Transplant in Uganda? Quick Answer</h3>
                 <p class="text-white/90 text-sm sm:text-base font-light leading-relaxed mb-6">
@@ -13315,7 +13256,7 @@ $articles = [
         <!-- AEO Direct Answer Highlight Box -->
         <div class="bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-6 sm:p-8 rounded-3xl mb-10 shadow-xl border border-accent/30">
             <div class="flex items-center gap-3 text-accent text-xs font-bold uppercase tracking-widest mb-3">
-                <i class="fas fa-bolt"></i> AEO Quick Answer Summary
+                <i class="fas fa-bolt"></i> Quick answer
             </div>
             <h3 class="text-xl sm:text-2xl font-bold font-heading mb-4 text-white">How Much Does Laser Hair Removal Cost in Uganda?</h3>
             <p class="text-white/90 text-sm sm:text-base font-light leading-relaxed mb-6">
@@ -13591,7 +13532,7 @@ $articles = [
   'category_slug' => 'laser-hair',
   'date' => 'June 7, 2026',
   'author' => 'Dr. Chirag Kotecha',
-  'author_role' => 'Consultant Dermatologist, Refine Clinic',
+  'author_role' => 'Aesthetic Physician, Refine Clinic',
   'read_time' => '17 min',
   'image' => '/assets/imagesfromsite/Refine-laser-attoo-removal.webp',
   'excerpt' => 'Wondering how laser hair removal actually works? Explore the science of photothermolysis, proven benefits for dark skin tones, common myths debunked, and step-by-step treatment expectations.',
@@ -13599,7 +13540,7 @@ $articles = [
         <!-- AEO Direct Answer Highlight Box -->
         <div class="bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-6 sm:p-8 rounded-3xl mb-10 shadow-xl border border-accent/30">
             <div class="flex items-center gap-3 text-accent text-xs font-bold uppercase tracking-widest mb-3">
-                <i class="fas fa-bolt"></i> AEO Quick Answer Summary
+                <i class="fas fa-bolt"></i> Quick answer
             </div>
             <h3 class="text-xl sm:text-2xl font-bold font-heading mb-4 text-white">How Does Laser Hair Removal Work?</h3>
             <p class="text-white/90 text-sm sm:text-base font-light leading-relaxed mb-6">
@@ -13883,7 +13824,7 @@ $articles = [
         <!-- AEO Direct Answer Highlight Box -->
         <div class="bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-6 sm:p-8 rounded-3xl mb-10 shadow-xl border border-accent/30">
             <div class="flex items-center gap-3 text-accent text-xs font-bold uppercase tracking-widest mb-3">
-                <i class="fas fa-bolt"></i> AEO Quick Answer Summary
+                <i class="fas fa-bolt"></i> Quick answer
             </div>
             <h3 class="text-xl sm:text-2xl font-bold font-heading mb-4 text-white">How Much Does Breast Reduction Surgery Cost in Uganda?</h3>
             <p class="text-white/90 text-sm sm:text-base font-light leading-relaxed mb-6">
@@ -14159,7 +14100,7 @@ $articles = [
   'category_slug' => 'hair-prp',
   'date' => 'June 15, 2026',
   'author' => 'Dr. Chirag Kotecha',
-  'author_role' => 'Consultant Dermatologist, Refine Clinic',
+  'author_role' => 'Aesthetic Physician, Refine Clinic',
   'read_time' => '17 min',
   'image' => '/assets/imagesfromsite/prp-hair-restoration-09.png',
   'excerpt' => 'Thinking about Platelet-Rich Plasma for thinning hair? Discover if PRP hair restoration is worth your investment, the biological growth mechanism, realistic results timeline, and recovery expectations.',
@@ -14167,7 +14108,7 @@ $articles = [
         <!-- AEO Direct Answer Highlight Box -->
         <div class="bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-6 sm:p-8 rounded-3xl mb-10 shadow-xl border border-accent/30">
             <div class="flex items-center gap-3 text-accent text-xs font-bold uppercase tracking-widest mb-3">
-                <i class="fas fa-bolt"></i> AEO Quick Answer Summary
+                <i class="fas fa-bolt"></i> Quick answer
             </div>
             <h3 class="text-xl sm:text-2xl font-bold font-heading mb-4 text-white">Is PRP Hair Restoration Worth It?</h3>
             <p class="text-white/90 text-sm sm:text-base font-light leading-relaxed mb-6">
@@ -14451,7 +14392,7 @@ $articles = [
         <!-- AEO Direct Answer Highlight Box -->
         <div class="bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-6 sm:p-8 rounded-3xl mb-10 shadow-xl border border-accent/30">
             <div class="flex items-center gap-3 text-accent text-xs font-bold uppercase tracking-widest mb-3">
-                <i class="fas fa-bolt"></i> AEO Quick Answer Summary
+                <i class="fas fa-bolt"></i> Quick answer
             </div>
             <h3 class="text-xl sm:text-2xl font-bold font-heading mb-4 text-white">How Much Does Liposuction Cost in Uganda?</h3>
             <p class="text-white/90 text-sm sm:text-base font-light leading-relaxed mb-6">
@@ -14735,7 +14676,7 @@ $articles = [
         <!-- AEO Direct Answer Highlight Box -->
         <div class="bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-6 sm:p-8 rounded-3xl mb-10 shadow-xl border border-accent/30">
             <div class="flex items-center gap-3 text-accent text-xs font-bold uppercase tracking-widest mb-3">
-                <i class="fas fa-bolt"></i> AEO Quick Answer Summary
+                <i class="fas fa-bolt"></i> Quick answer
             </div>
             <h3 class="text-xl sm:text-2xl font-bold font-heading mb-4 text-white">How Does a Thread Lift Restore Youthfulness Without Surgery?</h3>
             <p class="text-white/90 text-sm sm:text-base font-light leading-relaxed mb-6">
@@ -15019,7 +14960,7 @@ $articles = [
         <!-- AEO Direct Answer Highlight Box -->
         <div class="bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-6 sm:p-8 rounded-3xl mb-10 shadow-xl border border-accent/30">
             <div class="flex items-center gap-3 text-accent text-xs font-bold uppercase tracking-widest mb-3">
-                <i class="fas fa-bolt"></i> AEO Quick Answer Summary
+                <i class="fas fa-bolt"></i> Quick answer
             </div>
             <h3 class="text-xl sm:text-2xl font-bold font-heading mb-4 text-white">Which Acne Scar Treatments Actually Work?</h3>
             <p class="text-white/90 text-sm sm:text-base font-light leading-relaxed mb-6">
@@ -15303,7 +15244,7 @@ $articles = [
         <!-- AEO Direct Answer Highlight Box -->
         <div class="bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-6 sm:p-8 rounded-3xl mb-10 shadow-xl border border-accent/30">
             <div class="flex items-center gap-3 text-accent text-xs font-bold uppercase tracking-widest mb-3">
-                <i class="fas fa-bolt"></i> AEO Quick Answer Summary
+                <i class="fas fa-bolt"></i> Quick answer
             </div>
             <h3 class="text-xl sm:text-2xl font-bold font-heading mb-4 text-white">How Much Does Breast Lifting Surgery Cost in Uganda?</h3>
             <p class="text-white/90 text-sm sm:text-base font-light leading-relaxed mb-6">
@@ -15582,7 +15523,7 @@ $articles = [
         'category_slug' => 'injectables-anti-aging',
         'date' => 'August 4, 2026',
         'author' => 'Dr. Chirag Kotecha',
-        'author_role' => 'Lead Dermatologist, Refine Clinic',
+        'author_role' => 'Aesthetic Physician, Refine Clinic',
         'read_time' => '12 min',
         'image' => '/assets/imagesfromsite/Refine-double-chin.webp',
         'excerpt' => 'Can Botox really get rid of a double chin? Learn how Botox relaxes neck platysmal bands and masseter muscles, and how it pairs with fat-dissolving PCDC injections for complete jawline slimming.',
@@ -15590,7 +15531,7 @@ $articles = [
             <!-- AEO Direct Answer Highlight Box -->
             <div class="bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-6 sm:p-8 rounded-3xl mb-10 shadow-xl border border-accent/30">
                 <div class="flex items-center gap-3 text-accent text-xs font-bold uppercase tracking-widest mb-3">
-                    <i class="fas fa-bolt"></i> AEO Quick Answer Summary
+                    <i class="fas fa-bolt"></i> Quick answer
                 </div>
                 <h3 class="text-xl sm:text-2xl font-bold font-heading mb-4 text-white">Can Botox Get Rid of a Double Chin?</h3>
                 <p class="text-white/90 text-sm sm:text-base font-light leading-relaxed mb-6">
@@ -15769,7 +15710,7 @@ $articles = [
 
             <hr class="my-10 border-brand/10" />
 
-            <h2 class="text-2xl sm:text-3xl font-bold text-brand-deeper mt-10 mb-6 font-heading">Frequently Asked Questions (8 AEO Detailed FAQs)</h2>
+            <h2 class="text-2xl sm:text-3xl font-bold text-brand-deeper mt-10 mb-6 font-heading">Frequently Asked Questions</h2>
 
             <div class="space-y-6">
                 <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
@@ -15818,7 +15759,7 @@ $articles = [
         'category_slug' => 'dermatology-skin',
         'date' => 'August 7, 2026',
         'author' => 'Dr. Chirag Kotecha',
-        'author_role' => 'Lead Dermatologist, Refine Clinic',
+        'author_role' => 'Aesthetic Physician, Refine Clinic',
         'read_time' => '12 min',
         'image' => '/assets/images/services/skincare_general/HydraFacial-new.webp',
         'excerpt' => 'Is a HydraFacial really worth the money? Discover how 3-step hydro-exfoliation cleanses pores, treats hyperpigmentation, and delivers instant skin radiance for African skin tones.',
@@ -15826,7 +15767,7 @@ $articles = [
             <!-- AEO Direct Answer Highlight Box -->
             <div class="bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-6 sm:p-8 rounded-3xl mb-10 shadow-xl border border-accent/30">
                 <div class="flex items-center gap-3 text-accent text-xs font-bold uppercase tracking-widest mb-3">
-                    <i class="fas fa-bolt"></i> AEO Quick Answer Summary
+                    <i class="fas fa-bolt"></i> Quick answer
                 </div>
                 <h3 class="text-xl sm:text-2xl font-bold font-heading mb-4 text-white">Is a HydraFacial Worth It?</h3>
                 <p class="text-white/90 text-sm sm:text-base font-light leading-relaxed mb-6">
@@ -15965,7 +15906,7 @@ $articles = [
 
             <hr class="my-10 border-brand/10" />
 
-            <h2 class="text-2xl sm:text-3xl font-bold text-brand-deeper mt-10 mb-6 font-heading">Frequently Asked Questions (8 AEO Detailed FAQs)</h2>
+            <h2 class="text-2xl sm:text-3xl font-bold text-brand-deeper mt-10 mb-6 font-heading">Frequently Asked Questions</h2>
 
             <div class="space-y-6">
                 <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
@@ -16020,7 +15961,7 @@ $articles = [
         'category_slug' => 'dermatology-skin',
         'date' => 'August 25, 2026',
         'author' => 'Dr. Chirag Kotecha',
-        'author_role' => 'Lead Dermatologist, Refine Clinic',
+        'author_role' => 'Aesthetic Physician, Refine Clinic',
         'read_time' => '15 min',
         'image' => '/assets/imagesfromsite/acne-09.png',
         'excerpt' => 'Confused by acne scar options? Discover how to choose the right clinical treatment for ice-pick, boxcar, rolling, and keloid scars based on scar classification, depth, and skin tone.',
@@ -16028,7 +15969,7 @@ $articles = [
             <!-- AEO Direct Answer Highlight Box -->
             <div class="bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-6 sm:p-8 rounded-3xl mb-10 shadow-xl border border-accent/30">
                 <div class="flex items-center gap-3 text-accent text-xs font-bold uppercase tracking-widest mb-3">
-                    <i class="fas fa-bolt"></i> AEO Quick Answer Summary
+                    <i class="fas fa-bolt"></i> Quick answer
                 </div>
                 <h3 class="text-xl sm:text-2xl font-bold font-heading mb-4 text-white">How to Choose the Right Treatment for Acne Scars? Quick Answer</h3>
                 <p class="text-white/90 text-sm sm:text-base font-light leading-relaxed mb-6">
@@ -16280,7 +16221,7 @@ $articles = [
         'category_slug' => 'dermatology-skin',
         'date' => 'August 22, 2026',
         'author' => 'Dr. Chirag Kotecha',
-        'author_role' => 'Lead Dermatologist, Refine Clinic',
+        'author_role' => 'Aesthetic Physician, Refine Clinic',
         'read_time' => '14 min',
         'image' => '/assets/imagesfromsite/services/chemical-peeling-bread.webp',
         'excerpt' => 'Discover how often you should get a chemical peel based on peel depth (light, medium, deep), specific skin concerns (acne, melasma, hyperpigmentation, anti-aging), and skin type, with expert dermatological recommendations.',
@@ -16288,7 +16229,7 @@ $articles = [
             <!-- AEO Direct Answer Highlight Box -->
             <div class="bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-6 sm:p-8 rounded-3xl mb-10 shadow-xl border border-accent/30">
                 <div class="flex items-center gap-3 text-accent text-xs font-bold uppercase tracking-widest mb-3">
-                    <i class="fas fa-bolt"></i> AEO Quick Answer Summary
+                    <i class="fas fa-bolt"></i> Quick answer
                 </div>
                 <h3 class="text-xl sm:text-2xl font-bold font-heading mb-4 text-white">How Often Should You Get a Chemical Peel? Quick Answer</h3>
                 <p class="text-white/90 text-sm sm:text-base font-light leading-relaxed mb-6">
@@ -16571,7 +16512,7 @@ $articles = [
         'category_slug' => 'dermatology-skin',
         'date' => 'August 10, 2026',
         'author' => 'Dr. Chirag Kotecha',
-        'author_role' => 'Lead Dermatologist, Refine Clinic',
+        'author_role' => 'Aesthetic Physician, Refine Clinic',
         'read_time' => '13 min',
         'image' => '/assets/imagesfromsite/chemical_09.png',
         'excerpt' => 'Curious what a chemical peel actually does for your skin? Discover how medical-grade chemical exfoliants clear melasma, hyperpigmentation, active acne, and uneven skin tone.',
@@ -16579,7 +16520,7 @@ $articles = [
             <!-- AEO Direct Answer Highlight Box -->
             <div class="bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-6 sm:p-8 rounded-3xl mb-10 shadow-xl border border-accent/30">
                 <div class="flex items-center gap-3 text-accent text-xs font-bold uppercase tracking-widest mb-3">
-                    <i class="fas fa-bolt"></i> AEO Quick Answer Summary
+                    <i class="fas fa-bolt"></i> Quick answer
                 </div>
                 <h3 class="text-xl sm:text-2xl font-bold font-heading mb-4 text-white">What Does a Chemical Peel Do for Your Skin?</h3>
                 <p class="text-white/90 text-sm sm:text-base font-light leading-relaxed mb-6">
@@ -16718,7 +16659,7 @@ $articles = [
 
             <hr class="my-10 border-brand/10" />
 
-            <h2 class="text-2xl sm:text-3xl font-bold text-brand-deeper mt-10 mb-6 font-heading">Frequently Asked Questions (8 AEO Detailed FAQs)</h2>
+            <h2 class="text-2xl sm:text-3xl font-bold text-brand-deeper mt-10 mb-6 font-heading">Frequently Asked Questions</h2>
 
             <div class="space-y-6">
                 <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
@@ -16768,7 +16709,7 @@ $articles = [
         'category_slug' => 'dermatology-skin',
         'date' => '18 September, 2026',
         'author' => 'Dr. Chirag Kotecha',
-        'author_role' => 'Lead Specialist, Refine Clinic',
+        'author_role' => 'Aesthetic Physician, Refine Clinic',
         'read_time' => '14 min',
         'image' => '/assets/images/services/skin/clear-pimples-african-woman.jpg',
         'excerpt' => 'Discover a dermatologist-backed 7-day emergency action plan to calm active breakouts, shrink pimples, unclog pores, and prevent dark marks using simple skincare steps and medical insights.',
@@ -16776,7 +16717,7 @@ $articles = [
             <!-- AEO Direct Answer Highlight Box -->
             <div class="bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-6 sm:p-8 rounded-3xl mb-10 shadow-xl border border-accent/30">
                 <div class="flex items-center gap-3 text-accent text-xs font-bold uppercase tracking-widest mb-3">
-                    <i class="fas fa-bolt"></i> AEO Quick Answer Summary
+                    <i class="fas fa-bolt"></i> Quick answer
                 </div>
                 <h3 class="text-xl sm:text-2xl font-bold font-heading mb-4 text-white">How Can You Clear Pimples in 7 Days?</h3>
                 <p class="text-white/90 text-sm sm:text-base font-light leading-relaxed mb-6">
@@ -17097,7 +17038,7 @@ $articles = [
         'category_slug' => 'dermatology-skin',
         'date' => '21 September, 2026',
         'author' => 'Dr. Chirag Kotecha',
-        'author_role' => 'Lead Specialist, Refine Clinic',
+        'author_role' => 'Aesthetic Physician, Refine Clinic',
         'read_time' => '9 min',
         'image' => '/assets/videos/posters/daily-skincare-routine.jpg',
         'excerpt' => 'Watch our team walk through a simple morning and evening skincare routine for melanin-rich skin in Kampala, then read the five things every client should know before buying another product.',
@@ -17105,7 +17046,7 @@ $articles = [
             <!-- AEO Direct Answer Highlight Box -->
             <div class="bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-6 sm:p-8 rounded-3xl mb-10 shadow-xl border border-accent/30">
                 <div class="flex items-center gap-3 text-accent text-xs font-bold uppercase tracking-widest mb-3">
-                    <i class="fas fa-bolt"></i> AEO Quick Answer Summary
+                    <i class="fas fa-bolt"></i> Quick answer
                 </div>
                 <h3 class="text-xl sm:text-2xl font-bold font-heading mb-4 text-white">What Is A Good Daily Skincare Routine?</h3>
                 <p class="text-white/90 text-sm sm:text-base font-light leading-relaxed mb-6">
@@ -17205,6 +17146,13 @@ uasort($articles, function($a, $b) {
 $currentArticle = null;
 if (!empty($slug) && isset($articles[$slug])) {
     $currentArticle = $articles[$slug];
+} elseif ($slug !== '') {
+    // Unknown /blog/ address: send old menu links such as /blog/acne to the real page, otherwise say not found.
+    if (preg_match('/^[a-z0-9-]+$/', $slug) && $slug !== 'blog' && is_file(__DIR__ . '/' . $slug . '.php')) {
+        header('Location: /' . $slug, true, 301);
+        exit;
+    }
+    http_response_code(404);
 }
 
 // Meta setup
@@ -17280,7 +17228,7 @@ include 'includes/header.php';
     <section class="max-w-[1200px] mx-auto px-6 py-12">
         <div class="grid lg:grid-cols-12 gap-12">
             <!-- Article Body -->
-            <article class="lg:col-span-8 bg-white rounded-3xl p-8 sm:p-12 shadow-sm border border-brand/5">
+            <article class="min-w-0 lg:col-span-8 bg-white rounded-3xl p-5 sm:p-12 shadow-sm border border-brand/5">
                 <div class="relative aspect-[16/9] rounded-2xl overflow-hidden mb-10 bg-brand-pale">
                     <img src="<?php echo htmlspecialchars($currentArticle['image']); ?>" alt="<?php echo htmlspecialchars($currentArticle['title']); ?>" class="w-full h-full object-cover">
                 </div>
@@ -17297,7 +17245,7 @@ include 'includes/header.php';
             </article>
 
             <!-- Sidebar -->
-            <aside class="lg:col-span-4 space-y-8">
+            <aside class="min-w-0 lg:col-span-4 space-y-8">
                 <!-- Book Appointment Widget -->
                 <div class="bg-gradient-to-br from-[#1a0f3c] to-[#432C86] text-white rounded-3xl p-8 shadow-xl relative overflow-hidden">
                     <div class="relative z-10">

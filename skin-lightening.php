@@ -13,6 +13,7 @@ $metaKeywords = "Skin Lightening Kampala, Skin Lightening treatment in Kampala, 
 
 <main class="pt-20">
     <?php include 'includes/page-hero.php'; ?>
+    <p class="max-w-[1400px] mx-auto px-6 lg:px-10 pt-8 text-brand-muted font-body text-base">Brown patches on both cheeks, the forehead or upper lip? Read about <a href="/melasma" class="text-brand font-medium underline">melasma treatment in Kampala</a>. Want a lighter skin tone? See <a href="/blog/can-skin-be-lightened-permanently" class="text-brand font-medium underline">what skin lightening can and cannot do</a>.</p>
 
     <!-- Skin Lightening Overview Section -->
     <section class="py-16 lg:py-24 bg-[#faf9f6] relative overflow-hidden">

@@ -30,7 +30,7 @@ $pageDescription = "A collective of award-winning dermatologists, elite surgeons
                         <div class="absolute inset-0 bg-brand-deeper/5 group-hover:bg-transparent transition-colors"></div>
                     </div>
                     <h4 class="font-display text-2xl text-brand-deeper mb-1 group-hover:text-accent transition-colors">Dr. Chirag Kotecha</h4>
-                    <p class="font-heading text-xs text-brand-muted font-semibold uppercase tracking-widest mb-4">Lead Dermatologist</p>
+                    <p class="font-heading text-xs text-brand-muted font-semibold uppercase tracking-widest mb-4">Aesthetic Physician</p>
                     <span class="text-xs font-semibold text-brand">View Profile <i class="fas fa-arrow-right ml-1"></i></span>
                 </a>
 

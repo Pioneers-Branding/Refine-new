@@ -271,6 +271,33 @@ if (isset($metaDescription)) {
     <?php if ($bpPath === '/'): ?>
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MedicalClinic", "name": "Refine Skin & Body Clinic", "url": "https://refineskinandbody.com/", "logo": "https://refineskinandbody.com/assets/imagesfromsite/refine-logo.webp", "image": "https://refineskinandbody.com/assets/imagesfromsite/refine-logo.webp", "telephone": "+256758232889", "email": "info@refineskinandbody.com", "medicalSpecialty": "Dermatology", "address": {"@type": "PostalAddress", "streetAddress": "Forest Mall Block B, Lugogo Bypass", "addressLocality": "Kampala", "addressCountry": "UG"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Wednesday", "Friday"], "opens": "09:00", "closes": "18:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Thursday"], "opens": "10:00", "closes": "19:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "17:00"}], "sameAs": ["https://www.facebook.com/refineskinandbodyclinic", "https://www.instagram.com/refineskinandbodyclinic/"]}</script>
     <?php endif; ?>
+    <?php
+    // Breadcrumbs on every inner page, article data on blog posts. Uses only what the page already shows.
+    if ($bpPath !== '/' && http_response_code() !== 404) {
+        $bpPlain = function ($s) { return trim(preg_replace('/\s+/', ' ', html_entity_decode(strip_tags((string) $s), ENT_QUOTES, 'UTF-8'))); };
+        $bpClinic = ['@type' => 'MedicalClinic', 'name' => 'Refine Skin & Body Clinic', 'url' => 'https://refineskinandbody.com/'];
+        $bpArt = (isset($currentArticle) && is_array($currentArticle)) ? $currentArticle : null;
+        $bpLabel = $bpPlain($bpArt ? $bpArt['title'] : ($pageTitle ?? preg_replace('/\s*\|.*$/', '', $metaTitle ?? 'Page')));
+        $bpCrumbs = [['Home', 'https://refineskinandbody.com/']];
+        if ($bpArt) { $bpCrumbs[] = ['Blog', 'https://refineskinandbody.com/blog']; }
+        $bpCrumbs[] = [rtrim($bpLabel, '. '), $canonicalUrl];
+        $bpList = [];
+        foreach ($bpCrumbs as $bpI => $bpC) { $bpList[] = ['@type' => 'ListItem', 'position' => $bpI + 1, 'name' => $bpC[0], 'item' => $bpC[1]]; }
+        $bpGraph = [['@type' => 'BreadcrumbList', 'itemListElement' => $bpList]];
+        if ($bpArt) {
+            $bpTime = strtotime($bpArt['date']);
+            $bpPost = ['@type' => 'BlogPosting', 'headline' => $bpLabel, 'description' => $bpPlain($metaDescription ?? ''),
+                'image' => 'https://refineskinandbody.com' . $bpArt['image'], 'mainEntityOfPage' => $canonicalUrl,
+                'author' => ['@type' => 'Person', 'name' => $bpArt['author'], 'jobTitle' => trim(explode(',', $bpArt['author_role'])[0])],
+                'publisher' => $bpClinic];
+            if ($bpTime) { $bpPost['datePublished'] = date('Y-m-d', $bpTime); $bpPost['dateModified'] = $bpArt['modified'] ?? date('Y-m-d', $bpTime); }
+            $bpGraph[] = $bpPost;
+        } else {
+            $bpGraph[] = ['@type' => 'WebPage', 'name' => $bpPlain($metaTitle ?? $bpLabel), 'url' => $canonicalUrl, 'description' => $bpPlain($metaDescription ?? ''), 'publisher' => $bpClinic];
+        }
+        echo '<script type="application/ld+json">' . json_encode(['@context' => 'https://schema.org', '@graph' => $bpGraph], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) . "</script>\n";
+    }
+    ?>
     <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="<?php echo isset($canonicalUrl) ? $canonicalUrl : "https://refineskinandbody.com/"; ?>">

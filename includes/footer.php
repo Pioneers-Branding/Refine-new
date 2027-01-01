@@ -103,16 +103,16 @@
                 </h4>
                 <ul class="space-y-3">
                     <li><a href="/services" class="text-white/55 hover:text-accent text-sm font-light transition-colors">All Cosmetic</a></li>
-                    <li><a href="botox" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Botox®</a></li>
-                    <li><a href="dermal-fillers" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Dermal Fillers</a></li>
-                    <li><a href="sculptra-face-lift" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Sculptra Face Lift</a></li>
-                    <li><a href="hydrafacial" class="text-white/55 hover:text-accent text-sm font-light transition-colors">HydraFacial</a></li>
-                    <li><a href="chemical-peel" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Chemical Peel</a></li>
+                    <li><a href="/botox" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Botox®</a></li>
+                    <li><a href="/dermal-fillers" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Dermal Fillers</a></li>
+                    <li><a href="/sculptra-face-lift" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Sculptra Face Lift</a></li>
+                    <li><a href="/hydrafacial" class="text-white/55 hover:text-accent text-sm font-light transition-colors">HydraFacial</a></li>
+                    <li><a href="/chemical-peel" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Chemical Peel</a></li>
                     <li><a href="/skincare-products" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Skincare Products</a></li>
                     <li><a href="/dermapen-microneedling" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Dermapen® Microneedling</a></li>
-                    <li><a href="co2-laser-scar-removal" class="text-white/55 hover:text-accent text-sm font-light transition-colors">CO2 Laser</a></li>
-                    <li><a href="laser-hair-removal" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Laser Hair Removal</a></li>
-                    <li><a href="thread-lifting" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Thread Lifting</a></li>
+                    <li><a href="/co2-laser-scar-removal" class="text-white/55 hover:text-accent text-sm font-light transition-colors">CO2 Laser</a></li>
+                    <li><a href="/laser-hair-removal" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Laser Hair Removal</a></li>
+                    <li><a href="/thread-lifting" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Thread Lifting</a></li>
                 </ul>
             </div>
 
@@ -122,13 +122,13 @@
                     <i class="fas fa-stethoscope text-accent text-[10px]"></i> Medical
                 </h4>
                 <ul class="space-y-3">
-                    <li><a href="medical-dermatology" class="text-white/55 hover:text-accent text-sm font-light transition-colors">All Medical Derm</a></li>
-                    <li><a href="acne" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Acne Solutions</a></li>
-                    <li><a href="scar" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Scar Revision</a></li>
-                    <li><a href="hyperpigmentation" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Melasma &amp; Pigmentation</a></li>
-                    <li><a href="eczema" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Eczema</a></li>
-                    <li><a href="hair-loss" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Hair Loss Prevention</a></li>
-                    <li><a href="alopecia-areata" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Alopecia Areata</a></li>
+                    <li><a href="/medical-dermatology" class="text-white/55 hover:text-accent text-sm font-light transition-colors">All Medical Derm</a></li>
+                    <li><a href="/acne" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Acne Solutions</a></li>
+                    <li><a href="/scar" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Scar Revision</a></li>
+                    <li><a href="/hyperpigmentation" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Melasma &amp; Pigmentation</a></li>
+                    <li><a href="/eczema" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Eczema</a></li>
+                    <li><a href="/hair-loss" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Hair Loss Prevention</a></li>
+                    <li><a href="/alopecia-areata" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Alopecia Areata</a></li>
                     <li><a href="/anti-aging" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Anti-Aging</a></li>
                 </ul>
             </div>
@@ -139,14 +139,14 @@
                     <i class="fas fa-head-side text-accent text-[10px]"></i> Hair &amp; Body
                 </h4>
                 <ul class="space-y-3">
-                    <li><a href="hair-transplant" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Hair Transplant</a></li>
-                    <li><a href="prp-hair-restoration" class="text-white/55 hover:text-accent text-sm font-light transition-colors">PRP Hair</a></li>
+                    <li><a href="/hair-transplant" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Hair Transplant</a></li>
+                    <li><a href="/prp-hair-restoration" class="text-white/55 hover:text-accent text-sm font-light transition-colors">PRP Hair</a></li>
                     <li><a href="/hair-transplant" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Beard Transplant</a></li>
                     <li><a href="/hair-transplant" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Eyebrow Transplant</a></li>
                     <li><a href="/body-contouring" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Body Contouring</a></li>
                     <li><a href="/pcdc-fat-dissolving" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Liposuction</a></li>
                     <li><a href="/body-contouring" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Mommy Makeover</a></li>
-                    <li><a href="tummy-tuck" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Tummy Tuck</a></li>
+                    <li><a href="/tummy-tuck" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Tummy Tuck</a></li>
                     <li><a href="/wonder-axon-treatment" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Wonder® Axon Body Contouring</a></li>
                     <li><a href="/allurion-weight-loss" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Allurion® Gastric Balloon</a></li>
                 </ul>
@@ -159,13 +159,13 @@
                 </h4>
                 <ul class="space-y-3">
                     <li><a href="/refine-iv-lounge" class="text-white/55 hover:text-accent text-sm font-light transition-colors">IV Lounge Hub</a></li>
-                    <li><a href="myers-magic-iv-therapy" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Myers' Magic IV</a></li>
-                    <li><a href="nad-iv-therapy" class="text-white/55 hover:text-accent text-sm font-light transition-colors">NAD+ IV</a></li>
-                    <li><a href="inner-beauty-iv-therapy" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Inner Beauty IV</a></li>
-                    <li><a href="immunity-iv-therapy" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Immunity Boost</a></li>
-                    <li><a href="semaglutide-ozempic-weight-loss" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Weight Loss</a></li>
-                    <li><a href="bio-identical-hormone-replacement-therapy" class="text-white/55 hover:text-accent text-sm font-light transition-colors">BHRT</a></li>
-                    <li><a href="m-shot" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Intimate Wellness</a></li>
+                    <li><a href="/myers-magic-iv-therapy" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Myers' Magic IV</a></li>
+                    <li><a href="/nad-iv-therapy" class="text-white/55 hover:text-accent text-sm font-light transition-colors">NAD+ IV</a></li>
+                    <li><a href="/inner-beauty-iv-therapy" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Inner Beauty IV</a></li>
+                    <li><a href="/immunity-iv-therapy" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Immunity Boost</a></li>
+                    <li><a href="/semaglutide-ozempic-weight-loss" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Weight Loss</a></li>
+                    <li><a href="/bio-identical-hormone-replacement-therapy" class="text-white/55 hover:text-accent text-sm font-light transition-colors">BHRT</a></li>
+                    <li><a href="/m-shot" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Intimate Wellness</a></li>
                     <li><a href="/mobile-iv-service" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Mobile IV Service</a></li>
                 </ul>
             </div>
@@ -176,13 +176,13 @@
                     <i class="fas fa-hospital text-accent text-[10px]"></i> The Clinic
                 </h4>
                 <ul class="space-y-3">
-                    <li><a href="about" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Our Philosophy</a></li>
-                    <li><a href="gallery" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Clinic Gallery</a></li>
-                    <li><a href="patient-reviews" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Patient Reviews</a></li>
-                    <li><a href="before-after" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Before & After</a></li>
-                    <li><a href="videos" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Video Library</a></li>
+                    <li><a href="/about" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Our Philosophy</a></li>
+                    <li><a href="/gallery" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Clinic Gallery</a></li>
+                    <li><a href="/patient-reviews" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Patient Reviews</a></li>
+                    <li><a href="/before-after" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Before & After</a></li>
+                    <li><a href="/videos" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Video Library</a></li>
                     <li><a href="/blog" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Blog</a></li>
-                    <li><a href="careers" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Careers</a></li>
+                    <li><a href="/careers" class="text-white/55 hover:text-accent text-sm font-light transition-colors">Careers</a></li>
                 </ul>
             </div>
         </div>
@@ -220,7 +220,7 @@
         <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-6">
             <p class="text-white/40 font-body text-xs">&copy; <?php echo date('Y'); ?> Refine Skin &amp; Body Clinic. All rights reserved. <span class="text-accent/60">Masterfully crafted.</span></p>
             <div class="flex flex-wrap gap-x-6 gap-y-2 text-white/40 font-body text-xs justify-center">
-                <a href="cookie-policy" class="hover:text-accent transition-colors">Privacy Policy</a>
+                <a href="/cookie-policy" class="hover:text-accent transition-colors">Privacy Policy</a>
                 <a href="#" class="hover:text-accent transition-colors">Terms of Service</a>
                 <a href="#" class="hover:text-accent transition-colors">Patient Consent</a>
                 <a href="#" class="hover:text-accent transition-colors">Sitemap</a>
@@ -240,7 +240,7 @@
         <a href="https://api.whatsapp.com/send?phone=256758232889" target="_blank" class="flex items-center justify-center gap-2 py-4 text-white font-heading text-[10px] font-semibold tracking-wider uppercase hover:bg-white/5 transition-colors border-l border-white/5">
             <i class="fa-brands fa-whatsapp text-accent text-sm"></i> WhatsApp
         </a>
-        <a href="book-appointment" class="flex items-center justify-center gap-2 py-4 text-white font-heading text-[10px] font-semibold tracking-wider uppercase hover:bg-accent transition-colors border-l border-white/5 bg-brand">
+        <a href="/book-appointment" class="flex items-center justify-center gap-2 py-4 text-white font-heading text-[10px] font-semibold tracking-wider uppercase hover:bg-accent transition-colors border-l border-white/5 bg-brand">
             <i class="fas fa-calendar-check text-accent"></i> Book
         </a>
     </div>
