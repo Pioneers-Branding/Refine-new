@@ -338,69 +338,6 @@ $metaKeywords = "Skin Clinic in Juba, Dermatologist in Juba, Acne Treatment Juba
          ============================================ -->
     <?php include 'includes/video-testimonials.php'; ?>
 
-    <!-- ============================================
-         PATIENT TESTIMONIALS FROM JUBA
-         ============================================ -->
-    <section class="py-20 lg:py-28 bg-surface-warm">
-        <div class="max-w-[1400px] mx-auto px-6 lg:px-10">
-            
-            <div class="text-center max-w-3xl mx-auto mb-16">
-                <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand/10 text-brand font-body text-xs tracking-wider uppercase font-semibold mb-4">
-                    <i class="fas fa-comments text-accent"></i> Real Patient Stories
-                </span>
-                <h2 class="text-3xl sm:text-4xl font-bold text-brand-deeper font-heading mb-4">
-                    Patient Reviews
-                </h2>
-                <p class="text-gray-600 font-body font-light text-base leading-relaxed">Read how our customized treatments transformed skin confidence for clients visiting from South Sudan.</p>
-            </div>
-
-            <div class="grid md:grid-cols-3 gap-8">
-                
-                <div class="bg-white p-8 rounded-3xl shadow-sm border border-brand/5 flex flex-col">
-                    <div class="flex items-center gap-1 text-accent mb-4 text-sm">
-                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-                    </div>
-                    <p class="text-gray-700 text-sm font-light leading-relaxed mb-6 flex-1">"I suffered from dark melasma patches on my face due to Juba's harsh sun. Dr. Chirag designed a customized chemical peel and homecare plan. My skin is 90% clearer now!"</p>
-                    <div class="pt-4 border-t border-brand/5 flex items-center justify-between">
-                        <div>
-                            <span class="font-bold text-brand-deeper text-sm block">Achol M.</span>
-                            <span class="text-xs text-gray-500 font-light">Juba, South Sudan</span>
-                        </div>
-                        <span class="text-[10px] bg-accent/20 text-brand-deeper font-semibold px-2.5 py-1 rounded-full uppercase">Melasma Care</span>
-                    </div>
-                </div>
-
-                <div class="bg-white p-8 rounded-3xl shadow-sm border border-brand/5 flex flex-col">
-                    <div class="flex items-center gap-1 text-accent mb-4 text-sm">
-                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-                    </div>
-                    <p class="text-gray-700 text-sm font-light leading-relaxed mb-6 flex-1">"Getting my FUE hair transplant at Refine Clinic was the best decision. The doctors took such great care of me during my visit from Juba. My hairline looks completely natural!"</p>
-                    <div class="pt-4 border-t border-brand/5 flex items-center justify-between">
-                        <div>
-                            <span class="font-bold text-brand-deeper text-sm block">Deng K.</span>
-                            <span class="text-xs text-gray-500 font-light">Juba, South Sudan</span>
-                        </div>
-                        <span class="text-[10px] bg-accent/20 text-brand-deeper font-semibold px-2.5 py-1 rounded-full uppercase">Hair Restoration</span>
-                    </div>
-                </div>
-
-                <div class="bg-white p-8 rounded-3xl shadow-sm border border-brand/5 flex flex-col">
-                    <div class="flex items-center gap-1 text-accent mb-4 text-sm">
-                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-                    </div>
-                    <p class="text-gray-700 text-sm font-light leading-relaxed mb-6 flex-1">"The Glutathione IV drips and HydraFacials gave my skin an amazing healthy glow. The clinic team is so professional and welcoming to patients coming from Juba."</p>
-                    <div class="pt-4 border-t border-brand/5 flex items-center justify-between">
-                        <div>
-                            <span class="font-bold text-brand-deeper text-sm block">Grace L.</span>
-                            <span class="text-xs text-gray-500 font-light">Juba, South Sudan</span>
-                        </div>
-                        <span class="text-[10px] bg-accent/20 text-brand-deeper font-semibold px-2.5 py-1 rounded-full uppercase">Skin Glow & IV</span>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
 
     <!-- ============================================
          FREQUENTLY ASKED QUESTIONS (AEO SCHEMA)

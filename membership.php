@@ -94,23 +94,6 @@ $canonicalUrl = "https://refineskinandbody.com/membership";
         </div>
     </section>
 
-    <!-- ============================================
-         VIP TESTIMONIAL
-         ============================================ -->
-    <section class="py-16 lg:py-24 bg-surface-warm">
-        <div class="max-w-[1000px] mx-auto px-6 text-center gs-reveal-fade">
-            <div class="bg-white p-12 rounded-[40px] shadow-sm border border-brand/5 relative overflow-hidden">
-                <i class="fas fa-crown text-6xl text-brand/5 absolute -top-2 -left-2 rotate-[-15deg]"></i>
-                <p class="text-brand-muted font-body text-lg font-light leading-relaxed mb-8 italic relative z-10">
-                    "Reaching the Platinum tier completely changed my skincare routine. The complimentary Hydrafacials and the hefty discount on my ZO Skin Health products practically pay for the membership itself. Plus, having a dedicated concierge makes booking last-minute IV drips a breeze."
-                </p>
-                <div class="relative z-10">
-                    <h4 class="font-heading font-semibold text-brand-deeper text-sm">Grace K.</h4>
-                    <p class="text-xs text-accent font-bold uppercase tracking-widest mt-1">Platinum Member since 2023</p>
-                </div>
-            </div>
-        </div>
-    </section>
 
 
     <?php include 'includes/appointment-form.php'; ?>

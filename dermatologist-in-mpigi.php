@@ -351,69 +351,6 @@ $metaKeywords = "Dermatologist in Mpigi, Skin Doctor Mpigi, Best Dermatologist U
         </div>
     </section>
 
-    <!-- ============================================
-         PATIENT TESTIMONIALS FROM BUKOTO
-         ============================================ -->
-    <section class="py-20 lg:py-28 bg-surface-warm">
-        <div class="max-w-[1400px] mx-auto px-6 lg:px-10">
-            
-            <div class="text-center max-w-3xl mx-auto mb-16">
-                <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand/10 text-brand font-body text-xs tracking-wider uppercase font-semibold mb-4">
-                    <i class="fas fa-comments text-accent"></i> Real Patient Stories
-                </span>
-                <h2 class="text-3xl sm:text-4xl font-bold text-brand-deeper font-heading mb-4">
-                    Patient Reviews in Mpigi
-                </h2>
-                <p class="text-gray-600 font-body font-light text-base leading-relaxed">Read how our dermatologist-led treatments helped patients visiting our Mpigi clinic.</p>
-            </div>
-
-            <div class="grid md:grid-cols-3 gap-8">
-                
-                <div class="bg-white p-8 rounded-3xl shadow-sm border border-brand/5 flex flex-col">
-                    <div class="flex items-center gap-1 text-accent mb-4 text-sm">
-                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-                    </div>
-                    <p class="text-gray-700 text-sm font-light leading-relaxed mb-6 flex-1">"Dr. Chirag Kotecha is an incredible dermatologist. He diagnosed my chronic eczema accurately at the Mpigi clinic and prescribed a customized treatment plan that cleared my skin within 3 weeks!"</p>
-                    <div class="pt-4 border-t border-brand/5 flex items-center justify-between">
-                        <div>
-                            <span class="font-bold text-brand-deeper text-sm block">Mary N.</span>
-                            <span class="text-xs text-gray-500 font-light">Mpigi</span>
-                        </div>
-                        <span class="text-[10px] bg-accent/20 text-brand-deeper font-semibold px-2.5 py-1 rounded-full uppercase">Eczema Care</span>
-                    </div>
-                </div>
-
-                <div class="bg-white p-8 rounded-3xl shadow-sm border border-brand/5 flex flex-col">
-                    <div class="flex items-center gap-1 text-accent mb-4 text-sm">
-                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-                    </div>
-                    <p class="text-gray-700 text-sm font-light leading-relaxed mb-6 flex-1">"I had severe adult acne and dark spots. The chemical peels and Dermapen® Microneedling at Refine Clinic Mpigi completely transformed my skin tone and texture."</p>
-                    <div class="pt-4 border-t border-brand/5 flex items-center justify-between">
-                        <div>
-                            <span class="font-bold text-brand-deeper text-sm block">Emmanuel K.</span>
-                            <span class="text-xs text-gray-500 font-light">Naguru</span>
-                        </div>
-                        <span class="text-[10px] bg-accent/20 text-brand-deeper font-semibold px-2.5 py-1 rounded-full uppercase">Acne Scarring</span>
-                    </div>
-                </div>
-
-                <div class="bg-white p-8 rounded-3xl shadow-sm border border-brand/5 flex flex-col">
-                    <div class="flex items-center gap-1 text-accent mb-4 text-sm">
-                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-                    </div>
-                    <p class="text-gray-700 text-sm font-light leading-relaxed mb-6 flex-1">"The Mpigi branch at UMC Victoria Hospital Annex is so welcoming and clean. My HydraFacial and laser rejuvenation session left my face glowing and radiant."</p>
-                    <div class="pt-4 border-t border-brand/5 flex items-center justify-between">
-                        <div>
-                            <span class="font-bold text-brand-deeper text-sm block">Susan T.</span>
-                            <span class="text-xs text-gray-500 font-light">Ntinda</span>
-                        </div>
-                        <span class="text-[10px] bg-accent/20 text-brand-deeper font-semibold px-2.5 py-1 rounded-full uppercase">Skin Rejuvenation</span>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
 
     <!-- ============================================
          FREQUENTLY ASKED QUESTIONS (AEO SCHEMA)

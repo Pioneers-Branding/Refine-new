@@ -542,65 +542,6 @@ $metaKeywords = "Anti Aging Kampala, Botox Uganda, Dermal Fillers Kampala, Sculp
          ============================================ -->
     <?php include 'includes/video-testimonials.php'; ?>
 
-    <section id="patient-reviews" class="py-16 lg:py-24 bg-surface-cool relative overflow-hidden">
-        <div class="max-w-[1400px] mx-auto px-6 lg:px-10 relative z-10">
-            <div class="text-center max-w-3xl mx-auto mb-16">
-                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand/5 border border-brand/10 mb-4">
-                    <span class="text-accent font-body text-[10px] tracking-[0.25em] uppercase font-semibold">Testimonials</span>
-                </div>
-                <h2 class="font-display text-section text-brand-deeper leading-tight mb-4">
-                    Stories of Renewal & <i class="bg-clip-text text-transparent bg-gradient-to-r from-brand to-brand-light font-light">Confidence.</i>
-                </h2>
-                <p class="text-brand-muted font-body text-base font-light leading-relaxed">
-                    Verified experiences from our anti-aging client family in Kampala & Juba.
-                </p>
-            </div>
-
-            <div class="grid md:grid-cols-3 gap-8">
-                <!-- Review 1 -->
-                <div class="glass-panel p-8 rounded-3xl bg-white border border-brand/5 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
-                    <p class="text-brand-muted font-body text-sm font-light leading-relaxed mb-6 italic">
-                        "I was hesitant about Botox and Fillers, but Dr. Chirag explained everything so thoroughly. The results are incredibly natural—my friends said I look well-rested!"
-                    </p>
-                    <div class="flex items-center gap-4 pt-4 border-t border-brand/5">
-                        <div class="w-10 h-10 rounded-full bg-accent/20 text-brand font-display font-semibold flex items-center justify-center">G</div>
-                        <div>
-                            <h5 class="font-heading font-semibold text-brand-deeper text-sm">Grace K.</h5>
-                            <span class="text-xs text-brand-muted font-light">Kampala Branch</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Review 2 -->
-                <div class="glass-panel p-8 rounded-3xl bg-white border border-brand/5 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
-                    <p class="text-brand-muted font-body text-sm font-light leading-relaxed mb-6 italic">
-                        "The Sculptra treatment exceeded my expectations. Over a few months, my cheeks regained their youthful firmness without any obvious signs of work done."
-                    </p>
-                    <div class="flex items-center gap-4 pt-4 border-t border-brand/5">
-                        <div class="w-10 h-10 rounded-full bg-accent/20 text-brand font-display font-semibold flex items-center justify-center">M</div>
-                        <div>
-                            <h5 class="font-heading font-semibold text-brand-deeper text-sm">Michael N.</h5>
-                            <span class="text-xs text-brand-muted font-light">Bukoto Branch</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Review 3 -->
-                <div class="glass-panel p-8 rounded-3xl bg-white border border-brand/5 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
-                    <p class="text-brand-muted font-body text-sm font-light leading-relaxed mb-6 italic">
-                        "Coolifting and LED Light Therapy before my event gave my skin an instant glowing boost. Refine Clinic is by far the top aesthetic medical clinic in Uganda."
-                    </p>
-                    <div class="flex items-center gap-4 pt-4 border-t border-brand/5">
-                        <div class="w-10 h-10 rounded-full bg-accent/20 text-brand font-display font-semibold flex items-center justify-center">J</div>
-                        <div>
-                            <h5 class="font-heading font-semibold text-brand-deeper text-sm">Josefin A.</h5>
-                            <span class="text-xs text-brand-muted font-light">Kabalagala Branch</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
 
     <!-- ============================================
          FAQS SECTION

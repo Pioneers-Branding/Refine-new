@@ -24,7 +24,6 @@ $canonicalUrl = "https://refineskinandbody.com/";
     <?php include 'includes/services.php'; ?>
     <?php include 'includes/video-testimonials.php'; ?>
     <?php include 'includes/happy-patients.php'; ?>
-    <?php include 'includes/testimonials.php'; ?>
     <?php include 'includes/faq.php'; ?>
     <?php include 'includes/appointment-form.php'; ?>
 </main>

@@ -1,10 +1,10 @@
 <?php
 $metaTitle = "Patient Reviews | Refine Skin & Body Clinic";
-$metaDescription = "Read honest reviews and verified feedback from patients at Refine Skin & Body Clinic in Kampala and Juba.";
+$metaDescription = "Visited Refine Skin & Body Clinic in Kampala or Juba? Leave your feedback on our Google page, or book a consultation with our team.";
 
 $pageCategory = "Client Voices";
 $pageTitle = "Patient <i class='text-brand font-light'>Reviews.</i>";
-$pageDescription = "Read honest feedback and reviews from our verified clients about their journeys at Refine Skin & Body Clinic.";
+$pageDescription = "Have you visited Refine Skin & Body Clinic? Tell us how it went on Google.";
 ?>
 <?php include 'includes/head.php'; ?>
 <?php include 'includes/header.php'; ?>
@@ -53,166 +53,6 @@ $pageDescription = "Read honest feedback and reviews from our verified clients a
         </div>
     </section>
 
-    <!-- ============================================
-         REVIEWS GRID
-         ============================================ -->
-    <section class="py-16 lg:py-24 bg-surface-warm relative">
-        <div class="max-w-[1400px] mx-auto px-6 lg:px-10">
-            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 gs-stagger-bento">
-                
-                <!-- Review 1 -->
-                <div class="glass-panel p-8 rounded-[32px] bg-white border border-brand/5 shadow-sm flex flex-col justify-between">
-                    <div>
-                        <div class="flex justify-between items-center mb-6">
-                            <div class="flex gap-1 text-accent text-sm">
-                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-                            </div>
-                            <span class="px-3 py-1 bg-brand/5 text-[10px] uppercase tracking-widest text-brand font-semibold rounded-full">Cosmetic Derm</span>
-                        </div>
-                        <p class="font-body text-brand-muted text-base font-light leading-relaxed italic mb-8">
-                            "This skin clinic exceeded my expectations! The staff was knowledgeable, friendly, and the treatments were highly effective. I've had multiple HydraFacials here and my skin has never looked so clear."
-                        </p>
-                    </div>
-                    <div class="flex items-center gap-4 border-t border-brand/5 pt-6">
-                        <div class="w-10 h-10 rounded-full bg-brand-deeper flex items-center justify-center text-white font-display text-base">M</div>
-                        <div>
-                            <div class="flex items-center gap-1.5">
-                                <h4 class="font-heading font-semibold text-brand-deeper text-sm">Maria S.</h4>
-                                <i class="fas fa-check-circle text-accent text-[10px]" title="Verified Patient"></i>
-                            </div>
-                            <p class="text-xs text-brand-muted font-body font-light">Verified Client</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Review 2 -->
-                <div class="glass-panel p-8 rounded-[32px] bg-white border border-brand/5 shadow-sm flex flex-col justify-between">
-                    <div>
-                        <div class="flex justify-between items-center mb-6">
-                            <div class="flex gap-1 text-accent text-sm">
-                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-                            </div>
-                            <span class="px-3 py-1 bg-brand/5 text-[10px] uppercase tracking-widest text-brand font-semibold rounded-full">Injectables</span>
-                        </div>
-                        <p class="font-body text-brand-muted text-base font-light leading-relaxed italic mb-8">
-                            "Outstanding skin clinic! Exceptional staff, top-quality treatments, and remarkable results. I was very nervous about dermal fillers, but Dr. Chirag explained everything so clearly and the result is beautifully subtle."
-                        </p>
-                    </div>
-                    <div class="flex items-center gap-4 border-t border-brand/5 pt-6">
-                        <div class="w-10 h-10 rounded-full bg-brand flex items-center justify-center text-white font-display text-base">S</div>
-                        <div>
-                            <div class="flex items-center gap-1.5">
-                                <h4 class="font-heading font-semibold text-brand-deeper text-sm">Sofia K.</h4>
-                                <i class="fas fa-check-circle text-accent text-[10px]" title="Verified Patient"></i>
-                            </div>
-                            <p class="text-xs text-brand-muted font-body font-light">Verified Client</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Review 3 -->
-                <div class="glass-panel p-8 rounded-[32px] bg-white border border-brand/5 shadow-sm flex flex-col justify-between">
-                    <div>
-                        <div class="flex justify-between items-center mb-6">
-                            <div class="flex gap-1 text-accent text-sm">
-                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-                            </div>
-                            <span class="px-3 py-1 bg-brand/5 text-[10px] uppercase tracking-widest text-brand font-semibold rounded-full">Acne Scars</span>
-                        </div>
-                        <p class="font-body text-brand-muted text-base font-light leading-relaxed italic mb-8">
-                            "Refine Clinic has completely transformed my skin. I struggled with acne scars for years, and the combination of CO2 laser and microneedling treatments made such a difference. A true gem in the industry!"
-                        </p>
-                    </div>
-                    <div class="flex items-center gap-4 border-t border-brand/5 pt-6">
-                        <div class="w-10 h-10 rounded-full bg-accent flex items-center justify-center text-brand-deeper font-display text-base">J</div>
-                        <div>
-                            <div class="flex items-center gap-1.5">
-                                <h4 class="font-heading font-semibold text-brand-deeper text-sm">James L.</h4>
-                                <i class="fas fa-check-circle text-accent text-[10px]" title="Verified Patient"></i>
-                            </div>
-                            <p class="text-xs text-brand-muted font-body font-light">Verified Client</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Review 4 -->
-                <div class="glass-panel p-8 rounded-[32px] bg-white border border-brand/5 shadow-sm flex flex-col justify-between">
-                    <div>
-                        <div class="flex justify-between items-center mb-6">
-                            <div class="flex gap-1 text-accent text-sm">
-                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-                            </div>
-                            <span class="px-3 py-1 bg-brand/5 text-[10px] uppercase tracking-widest text-brand font-semibold rounded-full">Weight Loss</span>
-                        </div>
-                        <p class="font-body text-brand-muted text-base font-light leading-relaxed italic mb-8">
-                            "The medical weight loss program here is world-class. From the nutritionist consultations to the continuous tracking, the team kept me motivated and healthy. I lost 22kg and my lifestyle has completely reset."
-                        </p>
-                    </div>
-                    <div class="flex items-center gap-4 border-t border-brand/5 pt-6">
-                        <div class="w-10 h-10 rounded-full bg-brand-light flex items-center justify-center text-white font-display text-base">S</div>
-                        <div>
-                            <div class="flex items-center gap-1.5">
-                                <h4 class="font-heading font-semibold text-brand-deeper text-sm">Sarah A.</h4>
-                                <i class="fas fa-check-circle text-accent text-[10px]" title="Verified Patient"></i>
-                            </div>
-                            <p class="text-xs text-brand-muted font-body font-light">Verified Client</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Review 5 -->
-                <div class="glass-panel p-8 rounded-[32px] bg-white border border-brand/5 shadow-sm flex flex-col justify-between">
-                    <div>
-                        <div class="flex justify-between items-center mb-6">
-                            <div class="flex gap-1 text-accent text-sm">
-                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-                            </div>
-                            <span class="px-3 py-1 bg-brand/5 text-[10px] uppercase tracking-widest text-brand font-semibold rounded-full">IV Lounge</span>
-                        </div>
-                        <p class="font-body text-brand-muted text-base font-light leading-relaxed italic mb-8">
-                            "Loved the IV therapy lounge. The environment is so peaceful and clean, and the nurse who administered my Glutathione drip was incredibly professional and painless. I feel so energized and my skin has a fresh glow!"
-                        </p>
-                    </div>
-                    <div class="flex items-center gap-4 border-t border-brand/5 pt-6">
-                        <div class="w-10 h-10 rounded-full bg-brand-deeper flex items-center justify-center text-white font-display text-base">A</div>
-                        <div>
-                            <div class="flex items-center gap-1.5">
-                                <h4 class="font-heading font-semibold text-brand-deeper text-sm">Anna M.</h4>
-                                <i class="fas fa-check-circle text-accent text-[10px]" title="Verified Patient"></i>
-                            </div>
-                            <p class="text-xs text-brand-muted font-body font-light">Verified Client</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Review 6 -->
-                <div class="glass-panel p-8 rounded-[32px] bg-white border border-brand/5 shadow-sm flex flex-col justify-between">
-                    <div>
-                        <div class="flex justify-between items-center mb-6">
-                            <div class="flex gap-1 text-accent text-sm">
-                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-                            </div>
-                            <span class="px-3 py-1 bg-brand/5 text-[10px] uppercase tracking-widest text-brand font-semibold rounded-full">Hair Transplant</span>
-                        </div>
-                        <p class="font-body text-brand-muted text-base font-light leading-relaxed italic mb-8">
-                            "Excellent clinic for hair transplants. Very professional clinical team led by Dr. Chirag. The aftercare support was outstanding and the recovery was much faster than I anticipated. The results look extremely natural."
-                        </p>
-                    </div>
-                    <div class="flex items-center gap-4 border-t border-brand/5 pt-6">
-                        <div class="w-10 h-10 rounded-full bg-accent flex items-center justify-center text-brand-deeper font-display text-base">D</div>
-                        <div>
-                            <div class="flex items-center gap-1.5">
-                                <h4 class="font-heading font-semibold text-brand-deeper text-sm">David O.</h4>
-                                <i class="fas fa-check-circle text-accent text-[10px]" title="Verified Patient"></i>
-                            </div>
-                            <p class="text-xs text-brand-muted font-body font-light">Verified Client</p>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
 
     <!-- ============================================
          WRITE A REVIEW CTA

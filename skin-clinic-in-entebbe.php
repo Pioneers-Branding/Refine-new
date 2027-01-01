@@ -351,69 +351,6 @@ $metaKeywords = "Skin Clinic in Entebbe, Dermatologist in Entebbe, Acne Treatmen
         </div>
     </section>
 
-    <!-- ============================================
-         PATIENT TESTIMONIALS FROM BUKOTO
-         ============================================ -->
-    <section class="py-20 lg:py-28 bg-surface-warm">
-        <div class="max-w-[1400px] mx-auto px-6 lg:px-10">
-            
-            <div class="text-center max-w-3xl mx-auto mb-16">
-                <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand/10 text-brand font-body text-xs tracking-wider uppercase font-semibold mb-4">
-                    <i class="fas fa-comments text-accent"></i> Real Experiences
-                </span>
-                <h2 class="text-3xl sm:text-4xl font-bold text-brand-deeper font-heading mb-4">
-                    Entebbe Patient Reviews
-                </h2>
-                <p class="text-gray-600 font-body font-light text-base leading-relaxed">See what patients say about their skin transformation at Refine Clinic Entebbe.</p>
-            </div>
-
-            <div class="grid md:grid-cols-3 gap-8">
-                
-                <div class="bg-white p-8 rounded-3xl shadow-sm border border-brand/5 flex flex-col">
-                    <div class="flex items-center gap-1 text-accent mb-4 text-sm">
-                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-                    </div>
-                    <p class="text-gray-700 text-sm font-light leading-relaxed mb-6 flex-1">"Refine Clinic Entebbe has transformed my skin. My stubborn melasma patches have faded significantly after 3 chemical peel sessions."</p>
-                    <div class="pt-4 border-t border-brand/5 flex items-center justify-between">
-                        <div>
-                            <span class="font-bold text-brand-deeper text-sm block">Christine K.</span>
-                            <span class="text-xs text-gray-500 font-light">Entebbe</span>
-                        </div>
-                        <span class="text-[10px] bg-accent/20 text-brand-deeper font-semibold px-2.5 py-1 rounded-full uppercase">Melasma Care</span>
-                    </div>
-                </div>
-
-                <div class="bg-white p-8 rounded-3xl shadow-sm border border-brand/5 flex flex-col">
-                    <div class="flex items-center gap-1 text-accent mb-4 text-sm">
-                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-                    </div>
-                    <p class="text-gray-700 text-sm font-light leading-relaxed mb-6 flex-1">"Extremely professional medical staff and clean clinic at UMC Victoria Hospital Annex. My acne scars are noticeably smoother."</p>
-                    <div class="pt-4 border-t border-brand/5 flex items-center justify-between">
-                        <div>
-                            <span class="font-bold text-brand-deeper text-sm block">David M.</span>
-                            <span class="text-xs text-gray-500 font-light">Naguru</span>
-                        </div>
-                        <span class="text-[10px] bg-accent/20 text-brand-deeper font-semibold px-2.5 py-1 rounded-full uppercase">Scar Revision</span>
-                    </div>
-                </div>
-
-                <div class="bg-white p-8 rounded-3xl shadow-sm border border-brand/5 flex flex-col">
-                    <div class="flex items-center gap-1 text-accent mb-4 text-sm">
-                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-                    </div>
-                    <p class="text-gray-700 text-sm font-light leading-relaxed mb-6 flex-1">"The best skin clinic in Entebbe hands down! The HydraFacial combined with Glutathione IV therapy left my skin feeling hydrated and fresh."</p>
-                    <div class="pt-4 border-t border-brand/5 flex items-center justify-between">
-                        <div>
-                            <span class="font-bold text-brand-deeper text-sm block">Brenda N.</span>
-                            <span class="text-xs text-gray-500 font-light">Ntinda</span>
-                        </div>
-                        <span class="text-[10px] bg-accent/20 text-brand-deeper font-semibold px-2.5 py-1 rounded-full uppercase">HydraFacial Glow</span>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
 
     <!-- ============================================
          FREQUENTLY ASKED QUESTIONS

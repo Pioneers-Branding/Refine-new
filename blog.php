@@ -86,7 +86,7 @@ $articles = [
                 Learning how to get rid of razor bumps starts with understanding why those sharp little hairs curl back into the skin in the first place. Once you stop the cycle of close cutting and irritation, your skin can calm down quickly.
             </p>
             <p class="text-gray-700 leading-relaxed mb-10 font-light">
-                At <a href="https://refineskinandbody.com/" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">Refine Skin &amp; Body Clinic</a>, our doctors help men and women every week with gentle <a href="https://refineskinandbody.com/laser-hair-removal" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">ingrown hair treatment Kampala</a> patients rely on for smooth, even-toned skin. Here is a simple, practical guide to clearing razor bumps for good.
+                At <a href="https://refineskinandbody.com/" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">Refine Skin &amp; Body Clinic</a>, our doctors help men and women every week with gentle <a href="https://refineskinandbody.com/laser-hair-removal" class="text-brand font-semibold hover:text-accent transition-colors underline underline-offset-2">ingrown hair treatment Kampala</a> patients rely on for smooth, even-toned skin. Here is a simple, practical guide to treating and preventing razor bumps.
             </p>
 
             <!-- Section 1 -->
@@ -9010,7 +9010,7 @@ $articles = [
                 <strong>Non-Hydroquinone Maintenance Alternatives:</strong> Because prescription hydroquinone should generally be used in cycles of 3 to 4 months to avoid rare side effects like exogenous ochronosis, dermatologists transition patients onto non-hydroquinone skin brightening agents for long-term maintenance:
             </p>
             <ul class="space-y-3 mb-8 text-brand-muted pl-6 list-disc">
-                <li><strong>Azelaic Acid (15%–20%):</strong> Selectively targets abnormally hyperactive melanocytes without bleaching surrounding healthy skin; completely safe during pregnancy.</li>
+                <li><strong>Azelaic Acid (15%–20%):</strong> Selectively targets abnormally hyperactive melanocytes without bleaching surrounding healthy skin; ask your doctor before you use it in pregnancy.</li>
                 <li><strong>Kojic Acid &amp; Arbutin:</strong> Natural tyrosinase inhibitors that suppress melanin production gently and maintain skin brightness.</li>
                 <li><strong>Cysteamine Hydrochloride:</strong> A novel, potent antioxidant that reduces melanin synthesis without hydroquinone toxicity.</li>
                 <li><strong>Niacinamide (Vitamin B3):</strong> Prevents the transfer of melanosomes (pigment packages) from melanocytes into surrounding keratinocytes.</li>
@@ -12036,9 +12036,9 @@ $articles = [
                 While weight loss is systemic (happening across the whole body), <strong>body contouring</strong> (also known as body sculpting) is a targeted aesthetic approach designed to alter the shape, outline, and proportion of specific body areas.
             </p>
 
-            <h3 class="text-xl font-bold text-brand-deeper mt-8 mb-4 font-heading">Permanent Elimination of Target Fat Cells</h3>
+            <h3 class="text-xl font-bold text-brand-deeper mt-8 mb-4 font-heading">Fewer Fat Cells in the Treated Area</h3>
             <p class="text-gray-700 leading-relaxed mb-6 font-light">
-                Unlike general weight loss which merely shrinks fat cells, non-surgical body sculpting treatments physically <strong>destroy and permanently remove targeted subcutaneous fat cells</strong> from specific problem spots. Once these fat cells are eliminated through apoptosis (controlled cell death) or lipolysis, they cannot regenerate or grow back in that treated zone.
+                Unlike general weight loss which merely shrinks fat cells, non-surgical body sculpting treatments aim to <strong>reduce the number of fat cells</strong> in the treated area. The body clears the treated fat cells over time. Results vary, and the fat cells that remain can still grow if you gain weight.
             </p>
 
             <h3 class="text-xl font-bold text-brand-deeper mt-8 mb-4 font-heading">Advanced Non-Surgical Body Contouring Technologies</h3>
@@ -12087,7 +12087,7 @@ $articles = [
                         <tr class="bg-surface-warm/50">
                             <td class="p-4 font-bold text-brand-deeper">Effect on Fat Cells</td>
                             <td class="p-4">Shrinks fat cells everywhere in the body</td>
-                            <td class="p-4">Permanently destroys fat cells in targeted zones</td>
+                            <td class="p-4">Reduces fat cells in targeted zones</td>
                         </tr>
                         <tr>
                             <td class="p-4 font-bold text-brand-deeper">Types of Fat Addressed</td>
@@ -12163,7 +12163,7 @@ $articles = [
                 </div>
                 <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
                     <h3 class="font-bold text-brand-deeper text-lg font-heading mb-2">Q2: Are body contouring results permanent?</h3>
-                    <p class="text-gray-700 text-sm font-light leading-relaxed"><strong>Yes, the destroyed fat cells are permanently removed.</strong> However, because remaining fat cells in untreated areas can still expand if you gain significant weight, maintaining a stable, healthy lifestyle ensures your sculpted results last indefinitely.</p>
+                    <p class="text-gray-700 text-sm font-light leading-relaxed"><strong>Treated fat cells do not usually come back, but fat can still build up.</strong> The fat cells that remain can grow if you gain weight. A stable weight helps the result last, and results vary from person to person.</p>
                 </div>
                 <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
                     <h3 class="font-bold text-brand-deeper text-lg font-heading mb-2">Q3: Can I get body contouring if I am still overweight?</h3>
@@ -15715,7 +15715,7 @@ $articles = [
             <div class="space-y-6">
                 <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
                     <h3 class="font-bold text-brand-deeper text-base mb-2 font-heading">1. Can Botox melt fat cells under my chin?</h3>
-                    <p class="text-sm text-gray-600 font-light leading-relaxed">No. Botox is a neuromodulator that acts exclusively on muscle tissue to relax contractions. It does not dissolve or break down fat cells. If your double chin consists of thick submental fat, fat-dissolving PCDC injections or submental liposuction are required to destroy fat cells permanently.</p>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">No. Botox is a neuromodulator that acts exclusively on muscle tissue to relax contractions. It does not dissolve or break down fat cells. If your double chin consists of thick submental fat, fat-dissolving PCDC injections or submental liposuction may be discussed with your doctor.</p>
                 </div>
                 <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
                     <h3 class="font-bold text-brand-deeper text-base mb-2 font-heading">2. What is the Nefertiti Lift and how does it reduce a double chin?</h3>
@@ -16680,7 +16680,7 @@ $articles = [
                 </div>
                 <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
                     <h3 class="font-bold text-brand-deeper text-base mb-2 font-heading">5. Can a chemical peel permanently remove melasma and dark spots?</h3>
-                    <p class="text-sm text-gray-600 font-light leading-relaxed">Chemical peels dramatically fade existing melasma and dark hyperpigmentation spots. However, because melasma is triggered by sunlight and internal hormones, maintaining results requires daily SPF 50 sun protection and prescribed topical maintenance serums.</p>
+                    <p class="text-sm text-gray-600 font-light leading-relaxed">No. Peels can fade some dark spots and some melasma, but melasma often comes back, mostly with sun. Daily SPF 50 sunscreen matters, and a peel that is too strong can make dark patches worse.</p>
                 </div>
                 <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
                     <h3 class="font-bold text-brand-deeper text-base mb-2 font-heading">6. How many chemical peel sessions are needed for clear skin?</h3>
