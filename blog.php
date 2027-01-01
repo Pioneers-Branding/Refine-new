@@ -11922,7 +11922,7 @@ $articles = [
             <div class="mt-12 bg-gradient-to-br from-[#1a0f3c] via-[#432C86] to-[#2e1d5e] text-white p-8 sm:p-10 rounded-3xl text-center relative overflow-hidden shadow-2xl border border-accent/20">
                 <h3 class="text-2xl sm:text-3xl font-bold font-heading mb-4 text-white">Restore Your Skin\'s Balance at Refine Clinic</h3>
                 <p class="text-white/85 text-base font-light leading-relaxed max-w-2xl mx-auto mb-8">
-                    Struggling with weather-related breakouts, hyperpigmentation, or a damaged skin barrier? Consult lead dermatologist Dr. Chirag Kotecha and our medical team at Refine Clinic for personalized skin assessments and advanced clinical treatments.
+                    Struggling with weather-related breakouts, hyperpigmentation, or a damaged skin barrier? Consult lead aesthetic physician Dr. Chirag Kotecha and our medical team at Refine Clinic for personalized skin assessments and advanced clinical treatments.
                 </p>
                 <div class="flex flex-wrap items-center justify-center gap-4">
                     <a href="/book-appointment" class="inline-flex items-center gap-3 bg-accent hover:bg-accent-light text-brand-deeper font-bold px-8 py-4 rounded-full text-base transition-all duration-300 shadow-xl">
@@ -15568,7 +15568,7 @@ $articles = [
             </p>
 
             <p class="text-gray-700 leading-relaxed mb-8 font-light">
-                In this exhaustive medical guide, lead dermatologist Dr. Chirag Kotecha breaks down lower facial anatomy, explains how botulinum toxin refines neck and chin contours, compares Botox with fat-dissolving injections, outlines treatment protocols, and answers 8 frequently asked questions.
+                In this exhaustive medical guide, lead aesthetic physician Dr. Chirag Kotecha breaks down lower facial anatomy, explains how botulinum toxin refines neck and chin contours, compares Botox with fat-dissolving injections, outlines treatment protocols, and answers 8 frequently asked questions.
             </p>
 
             <hr class="my-10 border-brand/10" />
@@ -15804,7 +15804,7 @@ $articles = [
             </p>
 
             <p class="text-gray-700 leading-relaxed mb-8 font-light">
-                In this detailed review guide, lead dermatologist Dr. Chirag Kotecha explains the science behind hydro-dermabrasion, breaks down the 3 treatment steps, compares HydraFacial against traditional spa facials, evaluates cost versus value, and answers 8 frequently asked questions.
+                In this detailed review guide, lead aesthetic physician Dr. Chirag Kotecha explains the science behind hydro-dermabrasion, breaks down the 3 treatment steps, compares HydraFacial against traditional spa facials, evaluates cost versus value, and answers 8 frequently asked questions.
             </p>
 
             <hr class="my-10 border-brand/10" />
@@ -16557,7 +16557,7 @@ $articles = [
             </p>
 
             <p class="text-gray-700 leading-relaxed mb-8 font-light">
-                In this definitive guide, lead dermatologist Dr. Chirag Kotecha explains how chemical peels resurface skin tissue, breaks down peel depth levels, discusses safety for melanin-rich African skin, outlines the day-by-day healing timeline, and answers 8 frequently asked questions.
+                In this definitive guide, lead aesthetic physician Dr. Chirag Kotecha explains how chemical peels resurface skin tissue, breaks down peel depth levels, discusses safety for melanin-rich African skin, outlines the day-by-day healing timeline, and answers 8 frequently asked questions.
             </p>
 
             <hr class="my-10 border-brand/10" />

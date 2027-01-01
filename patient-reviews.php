@@ -27,27 +27,12 @@ $pageDescription = "Have you visited Refine Skin & Body Clinic? Tell us how it w
                             <i class="fab fa-google"></i>
                         </div>
                         <div>
-                            <h3 class="font-display text-2xl lg:text-3xl text-white">Google Rating Statistics</h3>
-                            <p class="text-white/60 text-sm font-body font-light mt-1">Based on patient feedback across our branches in Kampala and Juba.</p>
+                            <h3 class="font-display text-2xl lg:text-3xl text-white">Our reviews on Google</h3>
+                            <p class="text-white/60 text-sm font-body font-light mt-1">Read what people have written, in their own words.</p>
                         </div>
                     </div>
                     
-                    <div class="flex items-center gap-8 text-center md:text-right">
-                        <div class="border-r border-white/10 pr-8 hidden md:block">
-                            <span class="block text-4xl font-heading font-bold text-accent">5.0</span>
-                            <span class="text-xs text-white/50 uppercase tracking-widest">Average Stars</span>
-                        </div>
-                        <div class="border-r border-white/10 pr-8 hidden md:block">
-                            <span class="block text-4xl font-heading font-bold text-white">150+</span>
-                            <span class="text-xs text-white/50 uppercase tracking-widest">Verified Reviews</span>
-                        </div>
-                        <div>
-                            <div class="flex gap-1 text-accent text-lg justify-center md:justify-end mb-2">
-                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-                            </div>
-                            <span class="text-xs font-semibold text-white/80 uppercase tracking-wider">100% Satisfaction Rate</span>
-                        </div>
-                    </div>
+                    <a href="https://maps.app.goo.gl/ajUH37p4J33PVfM59" target="_blank" rel="noopener" class="btn-magnetic btn-outline border-white/20 text-white hover:bg-white hover:text-brand-deeper"><span>See our Google listing</span></a>
                 </div>
             </div>
         </div>

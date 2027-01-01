@@ -87,7 +87,7 @@ $metaKeywords = "Dermatologist in Jinja, Skin Doctor Jinja, Best Dermatologist U
                                 <i class="fas fa-user-md text-sm"></i>
                             </div>
                             <div class="text-left">
-                                <span class="block text-xs text-white/70 font-light">Lead Dermatologist</span>
+                                <span class="block text-xs text-white/70 font-light">Lead Aesthetic Physician</span>
                                 <span class="block text-sm font-bold text-white font-heading">Dr. Chirag Kotecha</span>
                             </div>
                         </div>
@@ -173,7 +173,7 @@ $metaKeywords = "Dermatologist in Jinja, Skin Doctor Jinja, Best Dermatologist U
                     </p>
 
                     <p class="text-gray-700 font-body text-base leading-relaxed mb-8 font-light">
-                        At <a href="/" class="text-brand font-semibold underline decoration-accent/40 hover:text-accent">Refine Skin & Body Clinic @ UMC Jinja</a>, lead dermatologist Dr. Chirag Kotecha and our expert medical team provide evidence-based treatments tailored for melanin-rich African skin. We focus on achieving long-term skin health without risking post-inflammatory hyperpigmentation.
+                        At <a href="/" class="text-brand font-semibold underline decoration-accent/40 hover:text-accent">Refine Skin & Body Clinic @ UMC Jinja</a>, lead aesthetic physician Dr. Chirag Kotecha and our expert medical team provide evidence-based treatments tailored for melanin-rich African skin. We focus on achieving long-term skin health without risking post-inflammatory hyperpigmentation.
                     </p>
 
                     <div class="grid sm:grid-cols-2 gap-6 my-8">

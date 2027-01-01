@@ -70,7 +70,7 @@ $metaKeywords = "Dermatologist in Juba, Skin Doctor Juba, Best Dermatologist Sou
                                 <i class="fas fa-user-md text-sm"></i>
                             </div>
                             <div class="text-left">
-                                <span class="block text-xs text-white/70 font-light">Lead Dermatologist</span>
+                                <span class="block text-xs text-white/70 font-light">Lead Aesthetic Physician</span>
                                 <span class="block text-sm font-bold text-white font-heading">Dr. Chirag Kotecha</span>
                             </div>
                         </div>
@@ -156,7 +156,7 @@ $metaKeywords = "Dermatologist in Juba, Skin Doctor Juba, Best Dermatologist Sou
                     </p>
 
                     <p class="text-gray-700 font-body text-base leading-relaxed mb-8 font-light">
-                        At <a href="/" class="text-brand font-semibold underline decoration-accent/40 hover:text-accent">Refine Skin & Body Clinic</a>, lead dermatologist Dr. Chirag Kotecha and our medical team specialize in diagnosing and treating melanin-rich skin. We use gentle, evidence-based therapies that effectively clear skin issues while preventing post-inflammatory darkening.
+                        At <a href="/" class="text-brand font-semibold underline decoration-accent/40 hover:text-accent">Refine Skin & Body Clinic</a>, lead aesthetic physician Dr. Chirag Kotecha and our medical team specialize in diagnosing and treating melanin-rich skin. We use gentle, evidence-based therapies that effectively clear skin issues while preventing post-inflammatory darkening.
                     </p>
 
                     <div class="grid sm:grid-cols-2 gap-6 my-8">
@@ -361,7 +361,7 @@ $metaKeywords = "Dermatologist in Juba, Skin Doctor Juba, Best Dermatologist Sou
                 
                 <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">
                     <h3 class="font-bold text-brand-deeper text-lg font-heading mb-2">Q1: How can I consult a dermatologist if I live in Juba, South Sudan?</h3>
-                    <p class="text-gray-700 text-sm font-light leading-relaxed">You can book a <strong>Virtual Tele-Dermatology Consultation</strong> directly with lead dermatologist Dr. Chirag Kotecha or our medical team. During the video call, your skin condition will be examined, a preliminary medical diagnosis provided, and a treatment itinerary created for your visit.</p>
+                    <p class="text-gray-700 text-sm font-light leading-relaxed">You can book a <strong>Virtual Tele-Dermatology Consultation</strong> directly with lead aesthetic physician Dr. Chirag Kotecha or our medical team. During the video call, your skin condition will be examined, a preliminary medical diagnosis provided, and a treatment itinerary created for your visit.</p>
                 </div>
 
                 <div class="bg-surface-warm p-6 rounded-2xl border border-brand/5">

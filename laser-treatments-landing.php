@@ -162,7 +162,7 @@ $metaKeywords = "Laser Hair Removal Kampala, Laser Tattoo Removal Uganda, CO2 Fr
                         <p class="text-brand-deeper font-body text-base font-light leading-relaxed italic mb-4">
                             "Our FDA-approved laser systems are calibrated specifically for African skin types (Fitzpatrick IV-VI), ensuring painless hair removal and scar reduction with zero risk of hyperpigmentation."
                         </p>
-                        <span class="text-xs uppercase tracking-widest text-accent font-semibold">— Dr. Chirag Kotecha, Lead Dermatologist</span>
+                        <span class="text-xs uppercase tracking-widest text-accent font-semibold">— Dr. Chirag Kotecha, Lead Aesthetic Physician</span>
                     </div>
                 </div>
             </div>

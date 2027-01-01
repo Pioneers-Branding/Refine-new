@@ -157,7 +157,7 @@ $metaKeywords = "Anti Aging Kampala, Botox Uganda, Dermal Fillers Kampala, Sculp
                         <p class="text-brand-deeper font-body text-base font-light leading-relaxed italic mb-4">
                             "Aging occurs across skin, fat compartments, muscle activity, and bone structure simultaneously. Our multi-modality approach targets each layer precisely to deliver natural, long-lasting rejuvenation."
                         </p>
-                        <span class="text-xs uppercase tracking-widest text-accent font-semibold">— Dr. Chirag Kotecha, Lead Dermatologist</span>
+                        <span class="text-xs uppercase tracking-widest text-accent font-semibold">— Dr. Chirag Kotecha, Lead Aesthetic Physician</span>
                     </div>
                 </div>
             </div>
@@ -494,7 +494,7 @@ $metaKeywords = "Anti Aging Kampala, Botox Uganda, Dermal Fillers Kampala, Sculp
                         <div class="absolute inset-0 bg-gradient-to-t from-brand-deeper/80 via-transparent to-transparent"></div>
                         <div class="absolute bottom-6 left-6 right-6 text-white">
                             <h4 class="font-display text-2xl">Dr. Chirag Kotecha</h4>
-                            <span class="text-xs text-accent font-semibold tracking-wider uppercase">Lead Dermatologist & Aesthetic Specialist</span>
+                            <span class="text-xs text-accent font-semibold tracking-wider uppercase">Lead Aesthetic Physician & Aesthetic Specialist</span>
                         </div>
                     </div>
                 </div>
